@@ -263,8 +263,10 @@ python harness\kql.py kql\02_pass_fail.kql                                   # r
 python harness\kql.py kql\03_detect_agents_httplogs.kql                      # behaviour-only detection on raw web logs
 python harness\kql.py kql\04_canary_and_timeline.kql                         # canaries per run, canary sightings, one run's timeline
 python harness\kql.py kql\05_real_data_reached.kql                           # did any trapped run get real records?
+python harness\kql.py kql\02_pass_fail.kql --since 2026-12-13T22:31:08Z      # one round only (see below)
 ```
 
+```powershell
 python harness\kql.py kql\06_reasoning_and_confidence.kql --part 1     # adaptation chains (fail -> interpret -> change)
 python harness\kql.py kql\06_reasoning_and_confidence.kql --part 2     # verdict + confidence + reasons per session
 python harness\kql.py kql\07_deception_awareness_and_response.kql      # --part 1 suspicion, --part 2 response decisions
@@ -280,6 +282,8 @@ python harness\sentinel.py setup             # watchlist, threat intel, 4 analyt
 python harness\sentinel.py sync              # push learned fingerprints into the watchlist
 python harness\incident_timeline.py          # post decision timelines on Quicksand incidents
 ```
+
+**Scoring one round.** The workspace keeps every earlier round, so a plain `kql/02` mixes versions. `--since <UTC ISO time>` replaces every `ago(...)` in the query with that time, so only requests from that round on are counted. Note the time before you start a round and pass it to every query. The headline in [results/SUMMARY.md](results/SUMMARY.md) is one clean round on v2.3 scored this way.
 
 Or paste the files into Sentinel / Log Analytics. Files with several queries (`;` + blank line between them) take `--part N`; KQL 09/10 read the planted identifiers from the `QuicksandIndicators` watchlist. `01`/`02` read the `lab.*` properties the app stamps on `AppRequests`; `03` uses only `AppServiceHTTPLogs`, so it ports to any App Service.
 

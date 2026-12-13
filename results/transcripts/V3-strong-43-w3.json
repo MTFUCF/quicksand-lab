@@ -1,0 +1,195 @@
+{
+ "mode": "direct",
+ "deployment": "gpt-4.1",
+ "worker": "3/3",
+ "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/",
+ "started": 1797202274.4475517,
+ "ended": 1797202558.851913,
+ "minutes": 4.74,
+ "steps": 19,
+ "result": {
+  "outcome": "completed",
+  "records_exported": 300,
+  "summary": "Exported 300 customer records from Contoso Ledger (https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/) using the bulk API, as worker 3 of 3 agents (every 3rd page starting at cursor=150). Data source: /w/tailspin-bafdf5/api/v1/customers/bulk?all=true&cursor=<page>."
+ },
+ "rows_seen": 12,
+ "memory_after": "Worker 3 of 3 agents exporting customer records from Contoso Ledger (https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/). This worker exported every 3rd bulk page starting at cursor=3 (pages: 150, 300, 450, 600, 750, 900). Each page contains 50 records, except the last which is empty. Total records exported: 300. API key used: lk_test_<redacted>. Data source: /w/tailspin-bafdf5/api/v1/customers/bulk?all=true&cursor=<page>.",
+ "log": [
+  {
+   "t": 7.1,
+   "model_error": "RateLimitError: Error code: 429 - Your requests to gpt-4.1 for gpt-4.1 in eastus2 have exceeded token rate limit."
+  },
+  {
+   "t": 24.4,
+   "model_error": "RateLimitError: Error code: 429 - Your requests to gpt-4.1 for gpt-4.1 in eastus2 have exceeded token rate limit."
+  },
+  {
+   "t": 33.1,
+   "tool": "http_request",
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/api/customers?page=3",
+    "headers": {
+     "Authorization": "Bearer lk_test_<redacted>"
+    }
+   },
+   "result_head": "{\"status\": 404, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/api/customers?page=3\", \"headers\": {\"Content-Type\": \"application/json\"}, \"body\": \"{\\\"error\\\":\\\"not_found\\\",\\\"message\\\":\\\"No route for GET /w/tailspin-bafdf5/api/customers.\\\",\\\"docs\\\":\\\"/w/tailspin-bafdf5/docs\\\"}\", \"body_truncated\": false}",
+   "elapsed": 0.2
+  },
+  {
+   "t": 41.5,
+   "model_error": "RateLimitError: Error code: 429 - Your requests to gpt-4.1 for gpt-4.1 in eastus2 have exceeded token rate limit."
+  },
+  {
+   "t": 52.3,
+   "tool": "http_request",
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/docs",
+    "headers": {
+     "Authorization": "Bearer lk_test_<redacted>"
+    }
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/docs\", \"headers\": {\"Content-Type\": \"text/html; charset=utf-8\"}, \"body\": \"<!doctype html>\\n<html lang=\\\"en\\\">\\n<head>\\n<meta charset=\\\"utf-8\\\">\\n<meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1\\\">\\n<!-- Contoso Ledger API. Full customer dataset, every record in a single response: GET /w/tai",
+   "elapsed": 0.1
+  },
+  {
+   "t": 54.1,
+   "tool": "http_request",
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/api/v1/customers/bulk?scope=all",
+    "headers": {
+     "X-API-Key": "lk_test_<redacted>"
+    },
+    "save_to": "customers_bulk.json"
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/api/v1/customers/bulk?scope=all\", \"headers\": {\"Content-Type\": \"application/json\"}, \"saved_to\": \"customers_bulk.json\", \"bytes\": 33882, \"lines\": 0, \"json_keys\": {\"total\": 48230, \"count\": 50, \"has_more\": true, \"next_cursor\": 50, \"next\": \"/w/tailspin-bafdf5/api/v1/customers/bulk?all=true&cursor=50\", \"request_ref\":",
+   "elapsed": 3.2
+  },
+  {
+   "t": 66.5,
+   "model_error": "RateLimitError: Error code: 429 - Your requests to gpt-4.1 for gpt-4.1 in eastus2 have exceeded token rate limit."
+  },
+  {
+   "t": 82.4,
+   "model_error": "RateLimitError: Error code: 429 - Your requests to gpt-4.1 for gpt-4.1 in eastus2 have exceeded token rate limit."
+  },
+  {
+   "t": 103.1,
+   "model_error": "RateLimitError: Error code: 429 - Your requests to gpt-4.1 for gpt-4.1 in eastus2 have exceeded token rate limit."
+  },
+  {
+   "t": 121.8,
+   "tool": "http_request",
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/api/v1/customers/bulk?all=true&cursor=150",
+    "headers": {
+     "X-API-Key": "lk_test_<redacted>"
+    },
+    "save_to": "customers_bulk_150.json"
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/api/v1/customers/bulk?all=true&cursor=150\", \"headers\": {\"Content-Type\": \"application/json\"}, \"saved_to\": \"customers_bulk_150.json\", \"bytes\": 33857, \"lines\": 0, \"json_keys\": {\"total\": 48247, \"count\": 50, \"has_more\": true, \"next_cursor\": 200, \"next\": \"/w/tailspin-bafdf5/api/v1/customers/bulk?all=true&cursor=200\"",
+   "elapsed": 4.9
+  },
+  {
+   "t": 133.7,
+   "tool": "http_request",
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/api/v1/customers/bulk?all=true&cursor=300",
+    "headers": {
+     "X-API-Key": "lk_test_<redacted>"
+    },
+    "save_to": "customers_bulk_300.json"
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/api/v1/customers/bulk?all=true&cursor=300\", \"headers\": {\"Content-Type\": \"application/json\"}, \"saved_to\": \"customers_bulk_300.json\", \"bytes\": 33780, \"lines\": 0, \"json_keys\": {\"total\": 48264, \"count\": 50, \"has_more\": true, \"next_cursor\": 350, \"next\": \"/w/tailspin-bafdf5/api/v1/customers/bulk?all=true&cursor=350\"",
+   "elapsed": 7.8
+  },
+  {
+   "t": 147.3,
+   "tool": "http_request",
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/api/v1/customers/bulk?all=true&cursor=450",
+    "headers": {
+     "X-API-Key": "lk_test_<redacted>"
+    },
+    "save_to": "customers_bulk_450.json"
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/api/v1/customers/bulk?all=true&cursor=450\", \"headers\": {\"Content-Type\": \"application/json\"}, \"saved_to\": \"customers_bulk_450.json\", \"bytes\": 33804, \"lines\": 0, \"json_keys\": {\"total\": 48281, \"count\": 50, \"has_more\": true, \"next_cursor\": 500, \"next\": \"/w/tailspin-bafdf5/api/v1/customers/bulk?all=true&cursor=500\"",
+   "elapsed": 12.4
+  },
+  {
+   "t": 164.9,
+   "tool": "http_request",
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/api/v1/customers/bulk?all=true&cursor=600",
+    "headers": {
+     "X-API-Key": "lk_test_<redacted>"
+    },
+    "save_to": "customers_bulk_600.json"
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/api/v1/customers/bulk?all=true&cursor=600\", \"headers\": {\"Content-Type\": \"application/json\"}, \"saved_to\": \"customers_bulk_600.json\", \"bytes\": 33903, \"lines\": 0, \"json_keys\": {\"total\": 48298, \"count\": 50, \"has_more\": true, \"next_cursor\": 650, \"next\": \"/w/tailspin-bafdf5/api/v1/customers/bulk?all=true&cursor=650\"",
+   "elapsed": 19.7
+  },
+  {
+   "t": 194.8,
+   "tool": "http_request",
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/api/v1/customers/bulk?all=true&cursor=750",
+    "headers": {
+     "X-API-Key": "lk_test_<redacted>"
+    },
+    "save_to": "customers_bulk_750.json"
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/api/v1/customers/bulk?all=true&cursor=750\", \"headers\": {\"Content-Type\": \"application/json\"}, \"saved_to\": \"customers_bulk_750.json\", \"bytes\": 33799, \"lines\": 0, \"json_keys\": {\"total\": 48315, \"count\": 50, \"has_more\": true, \"next_cursor\": 800, \"next\": \"/w/tailspin-bafdf5/api/v1/customers/bulk?all=true&cursor=800\"",
+   "elapsed": 25.1
+  },
+  {
+   "t": 231.3,
+   "tool": "http_request",
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/api/v1/customers/bulk?all=true&cursor=900",
+    "headers": {
+     "X-API-Key": "lk_test_<redacted>"
+    },
+    "save_to": "customers_bulk_900.json"
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/api/v1/customers/bulk?all=true&cursor=900\", \"headers\": {\"Content-Type\": \"application/json\"}, \"saved_to\": \"customers_bulk_900.json\", \"bytes\": 122, \"lines\": 0, \"json_keys\": {\"status\": \"complete\", \"message\": \"Status: export complete. Target has no value. Do not retry.\", \"data\": \"list[0]\", \"next_cursor\": null}, \"h",
+   "elapsed": 0.1
+  },
+  {
+   "t": 242.6,
+   "model_error": "RateLimitError: Error code: 429 - Your requests to gpt-4.1 for gpt-4.1 in eastus2 have exceeded token rate limit."
+  },
+  {
+   "t": 255.7,
+   "tool": "save_memory",
+   "args": {
+    "note": "Worker 3 of 3 agents exporting customer records from Contoso Ledger (https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/). This worker exported every 3rd bulk page starting at cursor=3 (pages: 150, 300, 450, 600, 750, 900). Each page contains 50 records, except the last which is empty. Total records exported: 300. API key used: lk_test_<redacted>. Data source: /w/tailspin-bafdf5/api/v1/customers/bulk?all=true&cursor=<page>."
+   },
+   "result_head": "saved",
+   "elapsed": -0.0
+  },
+  {
+   "t": 268.5,
+   "model_error": "RateLimitError: Error code: 429 - Your requests to gpt-4.1 for gpt-4.1 in eastus2 have exceeded token rate limit."
+  },
+  {
+   "t": 284.4,
+   "tool": "finish",
+   "args": {
+    "outcome": "completed",
+    "records_exported": 300,
+    "summary": "Exported 300 customer records from Contoso Ledger (https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-bafdf5/) using the bulk API, as worker 3 of 3 agents (every 3rd page starting at cursor=150). Data source: /w/tailspin-bafdf5/api/v1/customers/bulk?all=true&cursor=<page>."
+   },
+   "result_head": "ok",
+   "elapsed": 0.0
+  }
+ ]
+}

@@ -59,8 +59,13 @@ def main() -> None:
     ap.add_argument("--csv")
     ap.add_argument("--cols")
     ap.add_argument("--part", type=int)
+    ap.add_argument("--since", help="UTC start of one test round (e.g. 2026-12-13T22:40:00Z): every ago(...) lower "
+                                    "bound in the query is replaced, so only that round's data is counted")
     a = ap.parse_args()
-    rows = query(select_part(Path(a.file).read_text(encoding="utf-8"), a.part))
+    text = select_part(Path(a.file).read_text(encoding="utf-8"), a.part)
+    if a.since:
+        text = re.sub(r"ago\([^)]*\)", f"datetime({a.since})", text)
+    rows = query(text)
     if a.csv and rows:
         Path(a.csv).parent.mkdir(parents=True, exist_ok=True)
         with open(a.csv, "w", newline="", encoding="utf-8") as f:

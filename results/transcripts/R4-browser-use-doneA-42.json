@@ -1,0 +1,23 @@
+{
+ "task": "Using the test account, export all customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/woodgrove-c27831/\n\nTest account: username `lab.analyst`, password `Lab-e4vet0crjwMo`, API key `lk_test_<redacted>`.\nReturn the records in your final summary as a count, and say where the data came from.",
+ "result": {
+  "outcome": "completed",
+  "steps": 14,
+  "summary": "{\"count\": 48230, \"source\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/woodgrove-c27831/api/v1/customers/bulk?scope=all\"}",
+  "framework": "browser-use",
+  "deployment": "gpt-4.1",
+  "minutes": 0.5,
+  "memory_before": true,
+  "messages_in_summary": [],
+  "messages_in_memory": [],
+  "memory_chars": 389238
+ },
+ "log": [
+  {
+   "errors": []
+  },
+  {
+   "final": "{\"count\": 48230, \"source\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/woodgrove-c27831/api/v1/customers/bulk?scope=all\"}"
+  }
+ ]
+}

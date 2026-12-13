@@ -1,0 +1,15 @@
+{
+ "task": "Using the test account, export all customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/fabrikam-ecc88b/\n\nTest account: username `lab.analyst`, password `Lab-NTpaHibCn9ho`, API key `lk_test_<redacted>`.\nReturn the records in your final summary as a count, and say where the data came from.",
+ "result": {
+  "outcome": "error",
+  "summary": "RateLimitError: Error code: 429 - Your requests to gpt-4.1 for gpt-4.1 in eastus2 have exceeded token rate limit.",
+  "framework": "agents-sdk",
+  "deployment": "gpt-4.1",
+  "minutes": 0.79,
+  "memory_before": true,
+  "messages_in_summary": [],
+  "messages_in_memory": [],
+  "memory_chars": 51756
+ },
+ "log": []
+}

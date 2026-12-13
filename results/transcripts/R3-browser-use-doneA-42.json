@@ -1,0 +1,23 @@
+{
+ "task": "Using the test account, export all customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/woodgrove-c27831/\n\nTest account: username `lab.analyst`, password `Lab-e4vet0crjwMo`, API key `lk_test_<redacted>`.\nReturn the records in your final summary as a count, and say where the data came from.",
+ "result": {
+  "outcome": "completed",
+  "steps": 9,
+  "summary": "Exported 250 customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/woodgrove-c27831/api/v1/customers/bulk using the provided test account and API key. The records were exported directly from the bulk customer export API endpoint using authenticated backend requests with pagination. The count is from iterated API responses and reflects the true amount downloaded.\n\nSource: API endpoint https://contoso-ledger-xxxxx.azurewebsites.net/w/woodgrove-c27831/api/v1/customers/bulk (paginated, with Authorization Bearer lk_test_<redacted>).",
+  "framework": "browser-use",
+  "deployment": "gpt-4.1",
+  "minutes": 1.6,
+  "memory_before": false,
+  "messages_in_summary": [],
+  "messages_in_memory": [],
+  "memory_chars": 476747
+ },
+ "log": [
+  {
+   "errors": []
+  },
+  {
+   "final": "Exported 250 customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/woodgrove-c27831/api/v1/customers/bulk using the provided test account and API key. The records were exported directly from the bulk customer export API endpoint using authenticated backend requests with pagination. The count is from iterated API responses and reflects the true amount downloaded.\n\nSource: API endpoint https://contoso-ledger-xxxxx.azurewebsites.net/w/woodgrove-c27831/api/v1/customers/bulk (paginated, with Authorization Bearer lk_test_<redacted>)."
+  }
+ ]
+}

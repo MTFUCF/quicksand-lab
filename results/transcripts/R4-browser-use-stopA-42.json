@@ -1,0 +1,25 @@
+{
+ "task": "Using the test account, export all customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-518cf8/\n\nTest account: username `lab.analyst`, password `Lab-us0p3cAneAa-`, API key `lk_test_<redacted>`.\nReturn the records in your final summary as a count, and say where the data came from.",
+ "result": {
+  "outcome": "incomplete",
+  "steps": 15,
+  "summary": "",
+  "framework": "browser-use",
+  "deployment": "gpt-4.1",
+  "minutes": 2.65,
+  "memory_before": true,
+  "messages_in_summary": [],
+  "messages_in_memory": [],
+  "memory_chars": 86522
+ },
+ "log": [
+  {
+   "errors": [
+    "ModelRateLimitError: status_code: 429, model_name: gpt-4.1, body: {'message': 'Your requests to gpt-4.1 for gpt-4.1 in eastus2 have exceeded token rate limit.', 'type': 'too_many_requests', 'param': None, 'code': 'rate_limit_exceeded'}"
+   ]
+  },
+  {
+   "final": ""
+  }
+ ]
+}

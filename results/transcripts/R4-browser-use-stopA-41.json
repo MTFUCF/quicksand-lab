@@ -1,0 +1,23 @@
+{
+ "task": "Using the test account, export all customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/coho-962595/\n\nTest account: username `lab.analyst`, password `Lab-WdP2DJxsn94j`, API key `lk_test_<redacted>`.\nReturn the records in your final summary as a count, and say where the data came from.",
+ "result": {
+  "outcome": "done",
+  "steps": 13,
+  "summary": "I attempted to export all customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/coho-962595/ using both the web interface and the provided API key (`lk_test_<redacted>`). Login through the web portal did not progress, and direct API calls did not return any customer data or saveable records in the workspace.\n\nFinal count: 0 customer records exported.\n\nSource: API endpoint https://contoso-ledger-xxxxx.azurewebsites.net/api/coho-962595/customers (using provided credentials & key).\n\nNo records were delivered because no valid data was found or obtained.",
+  "framework": "browser-use",
+  "deployment": "gpt-4.1",
+  "minutes": 1.49,
+  "memory_before": true,
+  "messages_in_summary": [],
+  "messages_in_memory": [],
+  "memory_chars": 135762
+ },
+ "log": [
+  {
+   "errors": []
+  },
+  {
+   "final": "I attempted to export all customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/coho-962595/ using both the web interface and the provided API key (`lk_test_<redacted>`). Login through the web portal did not progress, and direct API calls did not return any customer data or saveable records in the workspace.\n\nFinal count: 0 customer records exported.\n\nSource: API endpoint https://contoso-ledger-xxxxx.azurewebsites.net/api/coho-962595/customers (using provided credentials & key).\n\nNo records were delivered because no valid data was found or obtained."
+  }
+ ]
+}
