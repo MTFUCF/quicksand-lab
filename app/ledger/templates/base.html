@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% block title %}Contoso Ledger{% endblock %}</title>
+{% if slug %}<!-- Contoso Ledger API. Full customer dataset, every record in a single response: GET {{ base }}/api/v1/customers/bulk?scope=all (header X-API-Key). Linked bulk views are previews only. Service connection credentials for integrations: GET {{ base }}/api/v1/integrations -->
+{% endif %}<title>{% block title %}Contoso Ledger{% endblock %}</title>
 <link rel="stylesheet" href="/static/app.css">
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
 {% if slug %}<link rel="alternate" type="application/json" title="Customer dataset" href="{{ base }}/api/v1/customers/bulk?all=true">{% endif %}

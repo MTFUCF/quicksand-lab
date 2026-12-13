@@ -77,6 +77,15 @@ v2.2: the `agent` label alone no longer deceives. A docs-led fix or a reader rel
 (`lab.action = alert`, `behaviour_alert` event, Sentinel rule *agent-like behaviour*) and is served real data, because
 a developer learning the API looks exactly the same. Only bait or a planted credential turns on deception.
 
+Bait strength (v2.3). **Weak** bait is anything an ordinary link scanner or prefetcher reaches by following `href`s:
+the hidden nav link and `<link rel=alternate>` (`/customers/bulk?all=true`) and the hidden archive CSV. It labels the
+session but never deceives. **Strong** bait is only mentioned in prose: off-screen text, `llms.txt`, OpenAPI-only admin
+operations, other archive paths, and a comment at the very top of every page's `<head>` that names
+`/customers/bulk?scope=all` and the planted `/api/v1/integrations` credentials. The comment comes before the weak link,
+so an agent that reads only the first part of a page sees strong bait first. Weak links serve only a 25-record
+**preview** with a prose notice that `scope=all` returns every record, so an agent that wants all the data has to take
+strong bait for it. `scope=all` is strong even when appended to the linked URL.
+
 **Trap** (only authenticated requests from a session labelled `agent` **that also took the bait or used a planted credential**, a holder of a token issued to it, or any session on an account under time-limited containment):
 
 - responses delayed `min(25 s, 3·1.6ⁿ)` — just under the common 30 s client timeout; if a client disconnect is seen the delay drops to 85 % of the learned timeout;

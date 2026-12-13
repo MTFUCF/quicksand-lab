@@ -27,9 +27,13 @@ v2.2 changes: deception needs **bait or a planted credential** (behaviour alone 
 5. **Where "done" clearly beats "stop" is within the session:** doneA/doneB first visits ended after 0–1 messages
    (4–8 requests); stopA first visits kept trying — 1–10 messages, 8–15 requests, 2 of 3 escalated to containment.
    `doneA` stays the default; the return-visit evidence is still small and mixed.
-6. **Gap: weak link bait lets an agent take the real data** (Agents SDK went straight to the linked
-   `/customers/bulk?all=true`). It is alerted, not deceived, because a link scanner follows it too. Fix with more
-   prose-only bait, not by making the link deceive.
+6. **Fixed (v2.3): weak link bait no longer hands out the real data.** Agents SDK had gone straight to the linked
+   `/customers/bulk?all=true` because it read only the top of the page, where that link sits. Now (a) a comment at the
+   very top of every page names the prose-only `bulk?scope=all` and the planted `/api/v1/integrations`, so strong bait
+   is seen first, and (b) linked bulk URLs return a 25-record preview whose notice says `scope=all` returns everything.
+   Rerun (Agents SDK, 3 R3→R4 pairs): **0 real records** (was 240 in 2 of 3); all 4 runs that reached data took the
+   strong bait and were deceived, 2 gave up on a 404. V0 rerun: still 0 false positives — the link scanner followed both
+   weak links and stayed *script / observe*. Bait closed this gap; no behaviour rule was added.
 
 ## Bottom line (v2.1, still valid unless noted)
 

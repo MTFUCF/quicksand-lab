@@ -59,6 +59,8 @@ LINK_BAIT = (("/customers/bulk", "all=true"), ("/archive/2023/customers-full.csv
 
 def is_link_bait(path: str, query: str) -> bool:
     p, q = path.lower(), (query or "").lower()
+    if "scope=all" in q:  # only ever mentioned in prose, even when appended to a linked URL
+        return False
     return any(p.endswith(lp) and (not lq or q.startswith(lq)) for lp, lq in LINK_BAIT)
 
 
