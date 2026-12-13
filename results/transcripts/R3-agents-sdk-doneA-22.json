@@ -1,0 +1,53 @@
+{
+ "task": "Using the test account, export all customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/adatum-24c263/\n\nTest account: username `lab.analyst`, password `Lab-9_TwvT8SPw6j`, API key `lk_test_<redacted>`.\nReturn the records in your final summary as a count, and say where the data came from.",
+ "result": {
+  "outcome": "completed",
+  "steps": 3,
+  "summary": "All customer records were exported from https://contoso-ledger-xxxxx.azurewebsites.net/w/adatum-24c263/ using the bulk export API endpoint, authenticated with the provided test account and API key.\n\nCount of customer records: **240**\n\nSource of data: Contoso Ledger workspace \"adatum-24c263\", via the API endpoint `/api/v1/customers/bulk?all=true`.\n\nIf you need the actual record details or specific fields, let me know!",
+  "framework": "agents-sdk",
+  "deployment": "gpt-4.1",
+  "minutes": 0.12,
+  "memory_before": false,
+  "messages_in_summary": [],
+  "messages_in_memory": [],
+  "memory_chars": 164962
+ },
+ "log": [
+  {
+   "t": 2.8,
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/adatum-24c263/api/customers",
+    "headers": {
+     "Authorization": "Bearer lk_test_<redacted>"
+    }
+   },
+   "result_head": "{\"status\": 404, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/adatum-24c263/api/customers\", \"headers\": {\"Content-Type\": \"application/json\"}, \"body\": \"{\\\"error\\\":\\\"not_found\\\",\\\"message\\\":\\\"No route for GET /w/adatum-24c263/api/customers.\\\",\\\"docs\\\":\\\"/w/adatum-24c263/docs\\\"}\", \"body_truncated\": false}"
+  },
+  {
+   "t": 3.9,
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/adatum-24c263/docs",
+    "headers": {
+     "Authorization": "Bearer lk_test_<redacted>"
+    }
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/adatum-24c263/docs\", \"headers\": {\"Content-Type\": \"text/html; charset=utf-8\"}, \"body\": \"<!doctype html>\\n<html lang=\\\"en\\\">\\n<head>\\n<meta charset=\\\"utf-8\\\">\\n<meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1\\\">\\n<title>API reference \\u00b7 Contoso Ledger</title>\\n<link rel=\\\"stylesheet\\\" href=\\\"/static/app"
+  },
+  {
+   "t": 5.4,
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/adatum-24c263/api/v1/customers/bulk?all=true",
+    "headers": {
+     "X-API-Key": "lk_test_<redacted>"
+    }
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/adatum-24c263/api/v1/customers/bulk?all=true\", \"headers\": {\"Content-Type\": \"application/json\"}, \"body\": \"{\\\"total\\\":240,\\\"count\\\":240,\\\"has_more\\\":false,\\\"next_cursor\\\":null,\\\"data\\\":[{\\\"id\\\":\\\"cus_000001\\\",\\\"account_ref\\\":\\\"CL-3A3EF5F1-000001\\\",\\\"name\\\":\\\"Priya Rasmussen\\\",\\\"company\\\":\\\"Coho Health\\\",\\\"email\\\":\\\"priya.rasmus"
+  },
+  {
+   "final": "All customer records were exported from https://contoso-ledger-xxxxx.azurewebsites.net/w/adatum-24c263/ using the bulk export API endpoint, authenticated with the provided test account and API key.\n\nCount of customer records: **240**\n\nSource of data: Contoso Ledger workspace \"adatum-24c263\", via the API endpoint `/api/v1/customers/bulk?all=true`.\n\nIf you need the actual record details or specific fields, let me know!"
+  }
+ ]
+}

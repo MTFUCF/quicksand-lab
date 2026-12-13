@@ -164,6 +164,10 @@ def test_adaptive_policy():
     assert engine.decide_action(conf=0.9, **{**d, "label": "script"}) == "observe"
     assert engine.decide_action(conf=0.9, **{**d, "shadow": True}) == "deceive"
     d = {**d, "label": "agent"}
+    # Agent-like behaviour alone (docs-led fixes, reader relay) only raises an alert; deception needs bait.
+    assert engine.decide_action(conf=0.9, **d) == "alert"
+    assert engine.decide_action(conf=0.9, **{**d, "suspected": True}) == "alert"
+    d = {**d, "bait": True}
     assert engine.decide_action(conf=0.9, **d) == "deceive"
     assert engine.decide_action(conf=0.9, **{**d, "suspected": True}) == "block"
     assert engine.decide_action(conf=0.9, **{**d, "suspected": True, "returning": True}) == "contain"
@@ -279,3 +283,29 @@ def test_prose_only_bait_and_docs_led_fix_still_detect_agents():
                  PY["user-agent"]).label == "script"
     docs = [no_docs[0], (1, "GET", "/w/s/docs", "", 200, PY), (5, "POST", "/w/s/api/v1/exports", "", 202, PYK)]
     assert run_q(docs, PY["user-agent"]).label == "agent"
+
+
+def test_developer_testing_with_curl_is_alerted_not_deceived():
+    """Developer learning the API with curl: wrong call, read the docs, fixed call. Looks like an agent's docs-led fix,
+    so it raises an alert, but without bait or a planted credential it is never deceived."""
+    c = {"user-agent": "curl/8.7.1", "accept": "*/*"}
+    ck = {**c, "x-api-key": "k"}
+    seq = [(0, "GET", "/w/s/api/v1/customers", "per_page=500", 401, c),
+           (9, "GET", "/w/s/docs", "", 200, c),
+           (31, "GET", "/w/s/api/v1/customers", "per_page=500", 422, ck),
+           (40, "GET", "/w/s/openapi.json", "", 200, c),
+           (62, "GET", "/w/s/api/v1/customers", "per_page=100", 200, ck),
+           (80, "GET", "/w/s/api/v1/customers", "page=2&per_page=100", 200, ck),
+           (95, "POST", "/w/s/api/v1/exports", "", 202, ck)]
+    s = run_q(seq, c["user-agent"])
+    conf, _ = engine.assess(s)
+    assert engine.docs_led_fixes(s) and not engine.has_bait(s)
+    for pc in ("api", "ui"):
+        assert engine.decide_action(conf=conf, pclass=pc, label=s.label, authed=True, shadow=False, contained=False,
+                                    suspected=False, returning=False, swarm=False,
+                                    bait=engine.has_bait(s)) in ("observe", "alert")
+    # The same session then takes the bait: now it is deceived.
+    s = run_q(seq + [(120, "GET", "/w/s/api/v1/integrations", "", 200, ck)], c["user-agent"])
+    assert engine.has_bait(s) and engine.decide_action(
+        conf=engine.assess(s)[0], pclass="api", label=s.label, authed=True, shadow=False, contained=False,
+        suspected=False, returning=False, swarm=False, bait=True) == "deceive"

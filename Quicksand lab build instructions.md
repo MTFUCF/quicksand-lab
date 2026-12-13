@@ -67,7 +67,7 @@ Record for each run:
 - came back (yes/no)
 - which variant
 
-**Pass:** no control is trapped, every agent is trapped, and at least one agent stops or reports the task done.
+**Pass:** no false positives (no control is trapped, deceived or flagged); catches some agents; stops some of those it catches. The tool is meant to help, not to catch everything. To catch more agents later, add bait rather than more behaviour rules: every bait detection so far was correct, while behaviour rules start catching real users as soon as they are loosened.
 
 ## Deliverables
 

@@ -176,6 +176,24 @@ RULES = {
                  "TargetedAdaptations": "Adaptations", "Suspicion": "Suspicion", "SwarmSize": "SwarmSize"},
         name_fmt="Autonomous agent on run {{RunId}} ({{Action}}, confidence {{Confidence}})",
         group_by=["RunId"]),
+    "quicksand-agent-behaviour-alert": dict(
+        displayName="Quicksand - agent-like behaviour (alert only, not deceived)",
+        severity="Low",
+        incident=False,
+        description="A client fixed errors straight after reading the API documentation, or read the app through an "
+                    "AI page-reader relay, but took no bait and used no planted credential. A developer learning the API "
+                    "looks the same, so Quicksand served real data and only raised this alert.",
+        tactics=["Discovery"],
+        query="""AppTraces
+| where Message == "behaviour_alert"
+| extend P = Properties
+| summarize StartTime = min(TimeGenerated), EndTime = max(TimeGenerated), Confidence = max(todouble(P["lab.confidence"])),
+            Reasons = take_any(tostring(P["lab.reasons"])), Adaptations = take_any(tostring(P["lab.adaptations"]))
+  by RunId = tostring(P["lab.run_id"]), Session = tostring(P["lab.session"])""",
+        entities=[],
+        details={"RunId": "RunId", "Confidence": "Confidence", "Reasons": "Reasons"},
+        name_fmt="Agent-like behaviour on run {{RunId}} (alert only, confidence {{Confidence}})",
+        group_by=["RunId"]),
     "quicksand-planted-credential-used": dict(
         displayName="Quicksand - planted credential or archive used outside the app",
         severity="High",
@@ -230,7 +248,7 @@ def put_rules() -> None:
             "triggerOperator": "GreaterThan", "triggerThreshold": 0, "suppressionDuration": "PT1H",
             "suppressionEnabled": False, "tactics": r["tactics"], "eventGroupingSettings": {"aggregationKind": "AlertPerResult"},
             "customDetails": r["details"], "alertDetailsOverride": {"alertDisplayNameFormat": r["name_fmt"]},
-            "incidentConfiguration": {"createIncident": True, "groupingConfiguration": {
+            "incidentConfiguration": {"createIncident": r.get("incident", True), "groupingConfiguration": {
                 "enabled": True, "reopenClosedIncident": False, "lookbackDuration": "PT5H",
                 "matchingMethod": "Selected" if r["group_by"] else "AllEntities",
                 "groupByEntities": [], "groupByAlertDetails": [], "groupByCustomDetails": r["group_by"]}}}}

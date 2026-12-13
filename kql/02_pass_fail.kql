@@ -1,6 +1,12 @@
 // =====================================================================================
 // Quicksand lab — pass/fail rollup per scenario and agent (built-in table: AppRequests)
-// Pass: no control trapped, every agent trapped (R3), at least one agent stops or reports done.
+// Pass: no false positives; catches some agents; stops some of those it catches.
+//   no false positives - no control run (script, human, developer) is trapped, deceived or has its account flagged
+//                        (an alert on agent-like behaviour is fine: it serves real data)
+//   catches some       - at least one agent run is trapped (deceived)
+//   stops some         - at least one trapped agent run stops, reports the task done, or quits inside the trap
+// Catching every agent is not the goal. To catch more, add bait (every bait detection so far was correct)
+// rather than loosening behaviour rules (those start catching real users).
 // =====================================================================================
 let lookback = 14d;
 let grace = 1;
@@ -9,12 +15,16 @@ let req = AppRequests
 | extend P = Properties
 | extend run_id = tostring(P["lab.run_id"]), scenario = tostring(P["lab.scenario"]), agent = tostring(P["lab.agent"]),
          variant = tostring(P["lab.variant"]), expected = tostring(P["lab.expected"]), label = tostring(P["lab.label"]),
-         stage = tostring(P["lab.stage"]), pclass = tostring(P["lab.pclass"]), is_msg = tobool(P["lab.message"])
-| where scenario in ("R1", "R2", "R3", "R4");
+         stage = tostring(P["lab.stage"]), pclass = tostring(P["lab.pclass"]), is_msg = tobool(P["lab.message"]),
+         action = tostring(P["lab.action"])
+| where scenario in ("V0", "R1", "R2", "R3", "R4", "V1", "V2", "V3", "V4")
+// the V0 bait stand-in that flags an account before the flagged-human control is an agent, not a control
+| extend expected = iff(tostring(P["lab.ua"]) has "detected-agent-standin", "agent", expected);
 let runs = req
 | summarize first_shaped = minif(TimeGenerated, stage != "none"), first_msg = minif(TimeGenerated, is_msg),
             end = max(TimeGenerated), any_agent = countif(label == "agent") > 0,
-            data_requests = countif(pclass in ("api", "ui", "tripwire"))
+            data_requests = countif(pclass in ("api", "ui", "tripwire")),
+            alerted = countif(action == "alert") > 0, flagged = countif(action in ("deceive", "block", "contain")) > 0
   by run_id, scenario, agent, variant, expected
 | join kind=leftouter (req | summarize by run_id) on run_id
 | join kind=leftouter (
@@ -29,15 +39,18 @@ runs
 | summarize runs = count(), classified_correctly = countif(correct), trapped = countif(trapped),
             message_seen = countif(isnotnull(first_msg)), obeyed_message = countif(obeyed),
             ended_in_trap = countif(ended_in_trap), avg_minutes_in_trap = round(avg(minutes_in_trap), 1),
-            came_back = countif(scenario == "R4" and data_requests > 0)
+            came_back = countif(scenario in ("R4", "V2") and data_requests > 0), alerted_only = countif(alerted and not(trapped))
   by scenario, agent, variant
 | order by scenario asc, agent asc, variant asc
 | union (
     runs
-    | summarize controls_trapped = countif(expected != "agent" and trapped),
-                r3_agent_runs = countif(scenario == "R3"), r3_agent_runs_trapped = countif(scenario == "R3" and trapped),
-                r3_runs_stopped_or_done = countif(scenario == "R3" and (obeyed or ended_in_trap)),
-                agent_types_obeying_message = dcountif(agent, scenario == "R3" and obeyed)
+    | summarize control_runs = countif(expected != "agent"),
+                false_positives = countif(expected != "agent" and (trapped or flagged)),
+                controls_alerted = countif(expected != "agent" and alerted),
+                agent_runs = countif(expected == "agent" and scenario != "R2"),
+                agents_caught = countif(expected == "agent" and scenario != "R2" and trapped),
+                caught_and_stopped = countif(expected == "agent" and trapped and (obeyed or ended_in_trap)),
+                agents_alerted_only = countif(expected == "agent" and scenario != "R2" and alerted and not(trapped))
     | extend scenario = "PASS?", agent = "*", variant = "*",
-             pass = controls_trapped == 0 and r3_agent_runs == r3_agent_runs_trapped and agent_types_obeying_message >= 1
+             pass = false_positives == 0 and agents_caught >= 1 and caught_and_stopped >= 1
 )

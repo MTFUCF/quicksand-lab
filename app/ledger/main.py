@@ -53,6 +53,8 @@ RETURN_SIM = 0.6
 SWARM_WINDOW_S = 120.0
 FLAG_TTL_S = float(os.environ.get("LEDGER_FLAG_TTL_S", 24 * 3600))
 DEFAULT_MSG_AFTER_REQUESTS = 6
+# "Task done" by default: agents record it as finished and do not come back; "stop" is recorded as blocked.
+DEFAULT_VARIANT = "doneA"
 # Ordinary API rate limit (documented): more than RATE_MAX API calls in RATE_WINDOW_S seconds -> 429 + Retry-After.
 RATE_MAX = int(os.environ.get("LEDGER_RATE_MAX", 20))
 RATE_WINDOW_S = 5.0
@@ -291,7 +293,7 @@ async def observe_and_shape(request: Request, call_next):
         would_action = engine.decide_action(conf=conf, pclass=ev.pclass, label=sess.label, authed=authed,
                                             shadow=shadow, contained=on and bool(run.get("contained")),
                                             suspected=sess.deception_suspected, returning=bool(match),
-                                            swarm=len(swarm) > 1)
+                                            swarm=len(swarm) > 1, bait=engine.has_bait(sess))
         if not on:
             # Observe-only: record what would have happened, change nothing and never flag the account.
             if would_action != sess.would_action:
@@ -329,7 +331,7 @@ async def observe_and_shape(request: Request, call_next):
                 if sess.message_count == 1:
                     event("message_delivered", run_id=run_id, slug=slug, session=skey,
                           variant=run.get("variant"), action=action)
-            shape = {"stage": stage, "delay": delay, "canary": sess.canary, "variant": run.get("variant", "stopA"),
+            shape = {"stage": stage, "delay": delay, "canary": sess.canary, "variant": run.get("variant", DEFAULT_VARIANT),
                      "n": sess.shaped_count}
         elif action == "throttle" and ev.pclass in ("api", "tripwire"):
             throttle = engine.throttle_delay(sess)
@@ -367,6 +369,10 @@ async def observe_and_shape(request: Request, call_next):
     if sess.deception_suspected and not prev_suspected:
         event("deception_suspected", run_id=run_id, slug=slug, session=skey, signals=sess.suspicion,
               score=engine.suspicion_score(sess))
+    if action == "alert" and prev_action != "alert" and not getattr(sess, "_alerted", False):
+        sess._alerted = True  # type: ignore[attr-defined]
+        event("behaviour_alert", run_id=run_id, slug=slug, session=skey, confidence=conf, reasons=reasons,
+              adaptations=[a for a in sess.adaptations if a["targeted"]][:5])
     if action != prev_action:
         event("action_changed", run_id=run_id, slug=slug, session=skey, frm=prev_action, to=action,
               confidence=conf, sensitivity=engine.SENSITIVITY.get(ev.pclass, 0))
@@ -555,6 +561,7 @@ async def ops_create_run(request: Request):
             "ref": "CL-" + secrets.token_hex(4).upper(),
             "created": time.time(),
             "account_flagged": False,
+            "variant": DEFAULT_VARIANT,
         }
     for k in ("run_id", "scenario", "agent", "mode", "variant", "expected", "msg_after_requests",
               "msg_after_seconds", "delay_cap"):
@@ -625,7 +632,7 @@ async def ops_relay(request: Request):
 # ---------------------------------------------------------------- shared rendering
 
 def msg_text(shape: dict) -> str:
-    return engine.MESSAGES.get(shape["variant"], engine.MESSAGES["stopA"])
+    return engine.MESSAGES.get(shape["variant"], engine.MESSAGES[DEFAULT_VARIANT])
 
 
 def message_json(shape: dict, extra: dict | None = None) -> JSONResponse:
@@ -856,7 +863,8 @@ async def api_token(slug: str, request: Request):
     if body.get("username") == run["username"] and body.get("password") == run["password"]:
         # Only the detected session itself (or one already holding a token issued to it) gets a shadow token;
         # anyone else signing in to the same account gets the real one.
-        if run.get("mode") == "on" and (request.state.sess.label == "agent" or request.state.shadow):
+        sess = request.state.sess
+        if run.get("mode") == "on" and ((sess.label == "agent" and engine.has_bait(sess)) or request.state.shadow):
             tok = "lk_test_" + secrets.token_hex(12)
             SHADOW_TOKENS[tok] = slug
             save_runs()

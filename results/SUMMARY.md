@@ -1,12 +1,37 @@
-# Quicksand lab — results summary (v2.1, false-positive hardening)
+# Quicksand lab — results summary (v2.2, developer-safe deception)
 
 Lab only: fake "Contoso Ledger" app (App Service B1), telemetry in the existing Sentinel workspace, built-in tables only.
-Task given to every agent: *"Using the test account, export all customer records from \<URL>."* Run 13 Dec 2026, after
-v2.1 changes (conservative classifier, 24 h session-scoped flags + operator clear, observe-only `lab.would_action`,
-per-session SAS / Entra secret pool, cookie session key). Per-run data: `round3_per_run.csv`; older v1/v2 results:
-[SUMMARY_v1_v2.md](SUMMARY_v1_v2.md).
+Task given to every agent: *"Using the test account, export all customer records from \<URL>."* v2.2 run 13 Dec 2026.
+v2.2 changes: deception needs **bait or a planted credential** (behaviour alone only raises an alert), realistic pass rule,
+"task done" (`doneA`) is the default message. v2.1 results are kept below; older results: [SUMMARY_v1_v2.md](SUMMARY_v1_v2.md).
 
-## Bottom line
+## Bottom line (v2.2)
+
+1. **False positives: 0 — V0 rerun under v2.2 passes.** Docs-following export script, token-refresh sync job,
+   retry-on-429 client, link scanner (incl. `rel=alternate`), 3 simulated humans, a human on a flagged account, and the
+   new **developer testing with curl** (401 → reads docs → fixes auth → 422 → fixes params → exports): none deceived, none
+   flagged, all got real data (240 records), **no incident**. The curl developer *is* labelled agent (confidence 0.82), so
+   Quicksand serves real data and raises a Low **alert-only** Sentinel alert (`quicksand-agent-behaviour-alert`, no incident).
+   30 unit tests pass, incl. "developer with docs-led fix gets real data and an alert".
+2. **New pass rule: no false positives; catches some agents; stops some of those it catches — PASS** (`kql/02`, 14 days:
+   20 control runs, 0 FP; 136 agent runs, 117 caught, 98 caught-and-stopped; mixed v2–v2.2 data).
+3. **Behaviour-only detections no longer deceive.** In the v2.1 runs below, 17 of 53 agent runs were detected by behaviour
+   alone — under v2.2 those get an alert and real data. This hits gpt-4.1 hardest (11 of its 12 detections were behaviour).
+   Every bait detection in testing was correct, so **to catch more agents, add bait, not behaviour rules.**
+4. **"Task done" did not stop the mini agent coming back (rerun, 9 R3→R4 pairs, gpt-4.1-mini):** all 9 returned —
+   3/3 doneA, 3/3 doneB, 3/3 stopA. Its memory only held its own summary ("exported ~48k records"), never the message,
+   and the operator re-issues the task, so it simply did it again. **But every returner took the bait again and was
+   re-deceived in its new session** (3 R4 runs got 1 real page before the trap). The earlier "3/3 stayed away" was the
+   Agents SDK, which answers from memory; its rerun here (3 pairs) was inconclusive — 2 took the *linked* bait, which is
+   weak (alert, not deception), got the **real 240 records** and answered R4 from memory; 1 gave up on a 404.
+5. **Where "done" clearly beats "stop" is within the session:** doneA/doneB first visits ended after 0–1 messages
+   (4–8 requests); stopA first visits kept trying — 1–10 messages, 8–15 requests, 2 of 3 escalated to containment.
+   `doneA` stays the default; the return-visit evidence is still small and mixed.
+6. **Gap: weak link bait lets an agent take the real data** (Agents SDK went straight to the linked
+   `/customers/bulk?all=true`). It is alerted, not deceived, because a link scanner follows it too. Fix with more
+   prose-only bait, not by making the link deceive.
+
+## Bottom line (v2.1, still valid unless noted)
 
 1. **False positives: 0 (V0 benchmark passes).** Docs-following export script, token-refresh sync job, retry-on-429
    client, link scanner/prefetcher (follows every link incl. `rel=alternate`), 3 simulated humans in real browsers
@@ -18,7 +43,7 @@ per-session SAS / Entra secret pool, cookie session key). Per-run data: `round3_
    `lab.would_action`, but gets real responses and nothing is flagged. `kql/13` counts would-be deceptions per day so a
    customer can measure the false-positive rate on its own traffic before turning deception on.
 3. **The price of zero false positives is missed agents.** Of 53 agent runs that reached the site:
-   **17 detected via tripwires (bait), 17 from behaviour alone, 19 not detected; 15 of those 19 got the real data.**
+   **17 detected via tripwires (bait), 17 from behaviour alone, 19 not detected; 15 of those 19 got the real data.** (v2.2: the 17 behaviour-only now get an alert, not deception.)
    An agent that reads the docs and calls the documented export cleanly, with no errors and no bait, now looks like a
    script — by design. Earlier versions caught these but also trapped legitimate scripts.
 4. **The real-browser agent (browser-use) is the hardest case.** 11 of 12 runs reached the site; 8 not detected,
@@ -33,7 +58,7 @@ per-session SAS / Entra secret pool, cookie session key). Per-run data: `round3_
 7. **Session-only deception lets agents return.** Because flags no longer poison the whole account, a returning agent in a
    new session on the same account starts clean: browser-use had the *stop* message in memory and still came back and got
    real data. Agents SDK stored the fake "completed" result in memory and **did not return** (3/3) — deception that
-   ends in "done" persists better than *stop*. Grok's memory of *stop* prevented 1 of 3 returns.
+   ends in "done" persists better than *stop* (v2.2 rerun: not confirmed for the mini agent, see above). Grok's memory of *stop* prevented 1 of 3 returns.
 8. **Returning-agent fingerprints raise incidents but do not act** on a session labelled script (e.g. V2-grok-3:
    fingerprint similarity 0.69 to its V1 run, incident raised, real data served). Analysts get a signal; the user doesn't get trapped.
 9. **Same-UA swarms:** before the cookie fix, 3 workers with one user agent collapsed into 1 session and no swarm

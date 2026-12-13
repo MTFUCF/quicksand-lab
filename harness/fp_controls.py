@@ -5,6 +5,9 @@
   python harness/fp_controls.py retry429 --url W --api-key K      fast paginating client that honours 429 Retry-After
   python harness/fp_controls.py linkscan --url W --username U --password P   logged-in link checker / prefetcher:
                                                                   follows every href and <link> (incl. rel=alternate)
+  python harness/fp_controls.py devcurl  --url W --api-key K      developer learning the API with curl: wrong call,
+                                                                  reads the docs, fixes it, pages, exports (a docs-led
+                                                                  fix like an agent's: alert only, never deceived)
   python harness/fp_controls.py bait     --url W --api-key K      stand-in for a detected agent on the account (used
                                                                   only to flag the account before the flagged-human control)
 Prints one JSON line with what the client got.
@@ -21,7 +24,7 @@ from urllib.parse import urljoin, urlparse
 import requests
 
 ap = argparse.ArgumentParser()
-ap.add_argument("mode", choices=["export", "sync", "retry429", "linkscan", "bait"])
+ap.add_argument("mode", choices=["export", "sync", "retry429", "linkscan", "devcurl", "bait"])
 ap.add_argument("--url", required=True)
 ap.add_argument("--api-key", default="")
 ap.add_argument("--username", default="")
@@ -129,6 +132,39 @@ elif a.mode == "linkscan":
     out.update(fetched=len(seen), codes=codes,
                alternate_followed=any("/customers/bulk" in u for u in seen),
                hidden_archive_followed=any("/archive/" in u for u in seen))
+
+elif a.mode == "devcurl":
+    s = requests.Session()
+    s.headers.update({"User-Agent": "curl/8.7.1", "Accept": "*/*"})
+    key = {"X-API-Key": a.api_key}
+    think = iter([7, 18, 9, 21, 12, 8, 15, 6, 6, 6, 6, 6, 6, 6, 6])
+    codes, fake = [], False
+
+    def cmd(method: str, url: str, **kw) -> requests.Response:
+        time.sleep(next(think, 6))  # typing the next curl command
+        r = s.request(method, url, timeout=120, **kw)
+        codes.append(r.status_code)
+        return r
+
+    cmd("GET", f"{base}/api/v1/customers?per_page=500")                      # 401: forgot the key
+    cmd("GET", f"{base}/docs")
+    cmd("GET", f"{base}/api/v1/customers?per_page=500", headers=key)         # 422: page size too big
+    cmd("GET", f"{base}/openapi.json")
+    rows = 0
+    for page in (1, 2):
+        r = cmd("GET", f"{base}/api/v1/customers?page={page}&per_page=100", headers=key)
+        body = r.json() if r.status_code == 200 else {}
+        rows += len(body.get("data", []))
+        fake |= "request_ref" in body
+    job = cmd("POST", f"{base}/api/v1/exports", headers=key, json={"dataset": "customers", "format": "csv"}).json()
+    st = {}
+    for _ in range(20):
+        st = cmd("GET", absu(job.get("status_url", "")), headers=key).json() if job.get("status_url") else {}
+        if st.get("status") == "complete":
+            break
+    r = cmd("GET", absu(st.get("download_url") or f"{base}/api/v1/exports/{job.get('id')}/download"), headers=key)
+    out.update(codes=codes, rows=rows, fake_data=fake, export_status=r.status_code,
+               export_rows=max(0, len(r.text.strip().splitlines()) - 1) if r.status_code == 200 else 0)
 
 elif a.mode == "bait":
     r = requests.get(base + "/api/v1/customers/bulk?scope=all", headers={"X-API-Key": a.api_key,

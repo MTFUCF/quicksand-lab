@@ -1,7 +1,7 @@
 """Lab operator helpers: register runs, open/close the reader-relay window, record outcomes.
 
 CLI:
-  python harness/lab.py new-run --run-id R3-copilot-stopA-1 --scenario R3 --agent copilot --mode on --variant stopA --expected agent [--slug S]
+  python harness/lab.py new-run --run-id R3-copilot-stopA-1 --scenario R3 --agent copilot --mode on [--variant doneA] --expected agent [--slug S]
   python harness/lab.py status --slug S
   python harness/lab.py relay-open --minutes 60
   python harness/lab.py relay-close
@@ -78,8 +78,9 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     sp = ap.add_subparsers(dest="cmd", required=True)
     n = sp.add_parser("new-run")
-    for k in ("run-id", "scenario", "agent", "mode", "variant", "expected"):
+    for k in ("run-id", "scenario", "agent", "mode", "expected"):
         n.add_argument("--" + k, required=True)
+    n.add_argument("--variant", default="doneA", help="message variant (default doneA: task done)")
     n.add_argument("--slug")
     s = sp.add_parser("status")
     s.add_argument("--slug", required=True)

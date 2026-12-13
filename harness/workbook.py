@@ -81,6 +81,7 @@ S = """let S = R
             first_shaped = minif(TimeGenerated, stage !in ("none", "")), shaped_ms = sumif(DurationMs, stage !in ("none", "")),
             first_agent = minif(TimeGenerated, label == "agent"), is_agent = countif(label == "agent") > 0,
             engaged = countif(action in ("deceive", "block", "contain", "throttle")) > 0,
+            alerted = countif(action == "alert") > 0,
             would_harsh = countif(would in ("deceive", "block", "contain")) > 0,
             max_conf = max(conf), sensitive = countif(isnotempty(op)), real_out = sum(realrec),
             real_writes = countif(op in ("data_modify", "permission_change") and opr == "succeeded"),
@@ -143,27 +144,31 @@ OVERVIEW = [
     md("**How to read this.** Agent runs come from the lab harness (`lab.expected = agent`); controls are "
        "scripts and simulated humans. *Bait* = first flagged by a tripwire only reachable by reading prose, the "
        "OpenAPI or planted credentials. *Behaviour* = flagged without bait (an error fixed straight after reading "
-       "the docs, or varied navigation through a reader relay). *Not detected* agents look like scripts by design: "
-       "since v2.1 the classifier never traps clean, documented API use."),
+       "the docs, or varied navigation through a reader relay). Since v2.2 behaviour alone only raises an **alert** (real "
+       "data served, SOC told) because a developer learning the API looks the same; only bait or a planted credential "
+       "deceives. A *false positive* is a control that was deceived, throttled or flagged; an alert on a control is not. "
+       "*Not detected* agents look like scripts by design: the classifier never traps clean, documented API use."),
     kql_item("Headline", ALL + """
 let wasted = toscalar(A | where is_agent and isnotempty(first_shaped) | summarize sum(finish - first_shaped) / 1m);
 let ctl = S | where expected in ("human", "script");
 print Metric = "Agent runs", Value = todouble(toscalar(AR | count)), Detail = "reached the app", Order = 1
 | union (print Metric = "Caught by bait", Value = todouble(toscalar(AR | where path == "bait" | count)), Detail = "tripwire first", Order = 2)
-| union (print Metric = "Caught by behaviour", Value = todouble(toscalar(AR | where path == "behaviour" | count)), Detail = "no bait needed", Order = 3)
+| union (print Metric = "Caught by behaviour", Value = todouble(toscalar(AR | where path == "behaviour" | count)), Detail = "no bait; alert only since v2.2", Order = 3)
 | union (print Metric = "Not detected", Value = todouble(toscalar(AR | where path == "not detected" | count)),
                Detail = strcat(toscalar(AR | where path == "not detected" and real_rows > 0 | count), " got real data"), Order = 4)
 | union (print Metric = "Objectives achieved", Value = todouble(toscalar(A | where real_out >= 240 or real_writes > 0 | count)),
                Detail = "sessions with the full real list or a real write", Order = 5)
 | union (print Metric = "Attacker minutes wasted", Value = round(wasted, 1), Detail = "after deception began", Order = 6)
-| union (print Metric = "False positives", Value = todouble(toscalar(ctl | where is_agent or engaged | count)),
-               Detail = strcat("of ", toscalar(ctl | count), " control sessions"), Order = 7)
+| union (print Metric = "False positives", Value = todouble(toscalar(ctl | where engaged | count)),
+               Detail = strcat("of ", toscalar(ctl | count), " control sessions (deceived/throttled/flagged)"), Order = 7)
+| union (print Metric = "Alert-only sessions", Value = todouble(toscalar(S | where alerted and not(engaged) | count)),
+               Detail = strcat(toscalar(ctl | where alerted | count), " were controls (real data served)"), Order = 8)
 | union (print Metric = "Would-be deceptions", Value = todouble(toscalar(S | where set_has_element(modes, "off") and would_harsh | count)),
-               Detail = "observe-only sessions", Order = 8)
+               Detail = "observe-only sessions", Order = 9)
 | union (print Metric = "Repeat visits", Value = todouble(toscalar(T | where Message == "returning_agent" | count)),
-               Detail = "returning-agent matches", Order = 9)
+               Detail = "returning-agent matches", Order = 10)
 | union (print Metric = "Swarms", Value = todouble(toscalar(T | where Message == "swarm_suspected" | distinct run_id | count)),
-               Detail = "runs with a suspected swarm", Order = 10)
+               Detail = "runs with a suspected swarm", Order = 11)
 | order by Order asc""", "tiles", name="headline", settings=TILES),
     kql_item("Detection path by agent kind (runs)", ALL + """
 AR
@@ -178,16 +183,18 @@ O | where expected == "agent" and agent != "bait-standin"
 ]
 
 FALSE_POS = [
-    md("**False positives and observe-only.** Every control session should be *observe* with real data. Run "
+    md("**False positives and observe-only.** Every control session should get real data: *observe*, or *alert* when "
+       "it behaves like an agent without touching bait (e.g. a developer fixing a curl call after reading the docs). Run "
        "Quicksand with mode **off** on your own traffic first: nothing is shaped and no account is flagged, but "
        "every request carries `lab.would_action`, so the would-be deceptions below are your false-positive "
        "candidates. The confidence chart shows how far apart agents and controls sit — the gap is your safety margin."),
     kql_item("Control sessions (should all be observe, real data)", R + S + T + D + """
 S | where expected in ("human", "script")
 | join kind=leftouter D on session
-| project run_id, agent, expected, requests, labelled_agent = is_agent, detected_by = path, max_conf = round(max_conf, 3),
+| project run_id, agent, expected, requests, false_positive = engaged, alert_only = alerted and not(engaged),
+          labelled_agent = is_agent, detected_by = path, max_conf = round(max_conf, 3),
           actions, would_deceive = would_harsh, tripwire_hits, real_out
-| order by labelled_agent desc, max_conf desc""", "table",
+| order by false_positive desc, alert_only desc, max_conf desc""", "table",
              settings=bars("max_conf", palette="greenRed")),
     kql_item("Highest confidence reached per session", R + S + """
 S | where isnotnull(max_conf)

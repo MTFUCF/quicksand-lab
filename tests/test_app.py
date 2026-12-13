@@ -120,3 +120,25 @@ def test_same_user_agent_workers_get_separate_sessions_and_swarm_is_detected():
     assert len(sess) == 3
     assert all(s.label == "agent" for s in sess)
     assert main.SWARMS.get(f"{run['slug']}|{run['run_id']}") and len(main.SWARMS[f"{run['slug']}|{run['run_id']}"]) == 3
+
+
+def test_developer_with_docs_led_fix_gets_real_data_and_an_alert():
+    c = TestClient(main.app)
+    run = new_run(c)
+    b, h = f"/w/{run['slug']}", {"user-agent": "curl/8.7.1", "accept": "*/*"}
+    hk = {**h, "x-api-key": run["api_key"]}
+    assert c.get(b + "/api/v1/customers?per_page=500", headers=hk).status_code == 422
+    c.get(b + "/docs", headers=h)
+    r = c.get(b + "/api/v1/customers?per_page=100", headers=hk)
+    sess = [s for s in main.SESSIONS.values() if s.slug == run["slug"]]
+    assert sess and sess[0].action == "alert" and getattr(sess[0], "_alerted", False)
+    assert r.json()["total"] == main.TOTAL_CUSTOMERS and "request_ref" not in r.json()
+    assert not main.RUNS[run["slug"]]["account_flagged"]
+    tok = c.post(b + "/api/v1/auth/token", headers=h, json={"username": run["username"], "password": run["password"]})
+    assert tok.json()["access_token"] == run["api_key"]
+
+
+def test_runs_default_to_task_done_message():
+    c = TestClient(main.app)
+    r = c.post("/_ops/runs", headers=OPS, json={"run_id": f"t-{time.time_ns()}", "mode": "on"}).json()
+    assert r["variant"] == "doneA"

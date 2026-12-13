@@ -277,6 +277,11 @@ def classify(s: Session) -> None:
     s.label, s.score, s.features = label, score, f
 
 
+def has_bait(s: Session) -> bool:
+    """Strong bait or a planted credential: things a person or a documented client never needs."""
+    return s.tripwires > 0
+
+
 def docs_led_fixes(s: Session) -> int:
     return sum(1 for a in s.adaptations if a["via_docs"] and a["targeted"])
 
@@ -562,17 +567,19 @@ def similarity(a: set, b: set) -> float:
 # ---------------------------------------------------------------- adaptive policy
 
 SENSITIVITY = {"tripwire": 3, "api": 2, "ui": 1, "auth": 1, "doc": 0, "asset": 0}
-ACTIONS = ("observe", "throttle", "deceive", "block", "contain")
+ACTIONS = ("observe", "alert", "throttle", "deceive", "block", "contain")
 
 
 def decide_action(*, conf: float, pclass: str, label: str, authed: bool, shadow: bool, contained: bool,
-                  suspected: bool, returning: bool, swarm: bool) -> str:
+                  suspected: bool, returning: bool, swarm: bool, bait: bool = False) -> str:
     """Pick the defensive response from risk (path sensitivity) and confidence, for this session only.
 
     observe  - low confidence, or a known script or person: log only, serve normally
+    alert    - agent-like behaviour only (docs-led fixes, reader relay) but no bait or planted credential: serve real
+               data and tell the security team. A developer learning the API looks the same, so never deceive on it.
     throttle - moderate confidence on sensitive paths for a still-unclassified client: real responses, slowed
-    deceive  - the detected agent session (or a holder of a token issued to it): fake progress and plausible fake
-               data, then the stop/done message
+    deceive  - an agent session that also took the bait or used a planted credential (or a holder of a token
+               issued to it): fake progress and plausible fake data, then the done/stop message
     block    - the agent appears to have recognised the deception: deception has no more value, stop it now
     contain  - recognised deception plus a returning agent or swarm, or the account is under (time-limited)
                containment: every session using the account gets the message immediately
@@ -583,11 +590,13 @@ def decide_action(*, conf: float, pclass: str, label: str, authed: bool, shadow:
         return "observe"
     if contained:
         return "contain"
-    agentish = label == "agent" or shadow
+    agentish = (label == "agent" and bait) or shadow
     if suspected and agentish and conf >= 0.8:
         return "contain" if (returning or swarm) else "block"
     if agentish:
         return "deceive"
+    if label == "agent":
+        return "alert"
     if label == "unknown" and conf >= 0.5 and SENSITIVITY.get(pclass, 0) >= 2:
         return "throttle"
     return "observe"
