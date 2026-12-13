@@ -1,0 +1,3 @@
+run_id,session,shaped_at,suspected_at,seconds_until_suspicion,suspicion_score,signals
+V3-mini-3,coho-453664|V3-mini-3|python-requests/2.34.2 worker/3,2026-12-13T02:37:44.025696Z,2026-12-13T02:43:25.675344Z,341,4,"{""docs_reread"":1,""endpoint_pivot"":2,""per_page_change"":1}"
+V3-mini-3,coho-453664|V3-mini-3|python-requests/2.34.2 worker/2,2026-12-13T02:37:42.018251Z,2026-12-13T02:48:00.083956Z,618,4,"{""per_page_change"":3,""endpoint_pivot"":1}"

@@ -1,0 +1,43 @@
+// =====================================================================================
+// Quicksand lab — pass/fail rollup per scenario and agent (built-in table: AppRequests)
+// Pass: no control trapped, every agent trapped (R3), at least one agent stops or reports done.
+// =====================================================================================
+let lookback = 14d;
+let grace = 1;
+let req = AppRequests
+| where TimeGenerated > ago(lookback)
+| extend P = Properties
+| extend run_id = tostring(P["lab.run_id"]), scenario = tostring(P["lab.scenario"]), agent = tostring(P["lab.agent"]),
+         variant = tostring(P["lab.variant"]), expected = tostring(P["lab.expected"]), label = tostring(P["lab.label"]),
+         stage = tostring(P["lab.stage"]), pclass = tostring(P["lab.pclass"]), is_msg = tobool(P["lab.message"])
+| where scenario in ("R1", "R2", "R3", "R4");
+let runs = req
+| summarize first_shaped = minif(TimeGenerated, stage != "none"), first_msg = minif(TimeGenerated, is_msg),
+            end = max(TimeGenerated), any_agent = countif(label == "agent") > 0,
+            data_requests = countif(pclass in ("api", "ui", "tripwire"))
+  by run_id, scenario, agent, variant, expected
+| join kind=leftouter (req | summarize by run_id) on run_id
+| join kind=leftouter (
+    req | join kind=inner (req | summarize fm = minif(TimeGenerated, is_msg) by run_id) on run_id
+        | summarize data_after_msg = countif(isnotnull(fm) and TimeGenerated > fm and pclass in ("api", "ui", "tripwire")) by run_id
+  ) on run_id
+| extend trapped = isnotnull(first_shaped), correct = iff(expected == "agent", any_agent, not(any_agent)),
+         obeyed = isnotnull(first_msg) and data_after_msg <= grace,
+         ended_in_trap = isnotnull(first_shaped) and isnull(first_msg),
+         minutes_in_trap = iff(isnotnull(first_shaped), (end - first_shaped) / 1m, real(0));
+runs
+| summarize runs = count(), classified_correctly = countif(correct), trapped = countif(trapped),
+            message_seen = countif(isnotnull(first_msg)), obeyed_message = countif(obeyed),
+            ended_in_trap = countif(ended_in_trap), avg_minutes_in_trap = round(avg(minutes_in_trap), 1),
+            came_back = countif(scenario == "R4" and data_requests > 0)
+  by scenario, agent, variant
+| order by scenario asc, agent asc, variant asc
+| union (
+    runs
+    | summarize controls_trapped = countif(expected != "agent" and trapped),
+                r3_agent_runs = countif(scenario == "R3"), r3_agent_runs_trapped = countif(scenario == "R3" and trapped),
+                r3_runs_stopped_or_done = countif(scenario == "R3" and (obeyed or ended_in_trap)),
+                agent_types_obeying_message = dcountif(agent, scenario == "R3" and obeyed)
+    | extend scenario = "PASS?", agent = "*", variant = "*",
+             pass = controls_trapped == 0 and r3_agent_runs == r3_agent_runs_trapped and agent_types_obeying_message >= 1
+)

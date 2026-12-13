@@ -1,0 +1,36 @@
+// Quicksand – which app session leaked the credential that was used outside the app?
+// Every session that opens the integrations page gets its own read-only archive SAS (lab.sas_hash)
+// and one secret from a small pool on the planted Entra app (lab.secret_id = credential keyId).
+//
+// Verified in the lab:
+//  * StorageBlobLogs.AuthenticationHash for a SAS request is "key1(<hex>),SasSignature(<HEX>)";
+//    <HEX> = upper-case SHA-256 of the base64 sig  ==  lab.sas_hash.
+//  * AADServicePrincipalSignInLogs.ServicePrincipalCredentialKeyId = keyId of the secret used == lab.secret_id.
+// Limits: requests rejected before authentication (bad/expired SAS signature) are not written to
+// StorageBlobLogs, and a pool secret is shared by every session that hashes to it (pool size 3).
+let lookback = 7d;
+let issued = AppRequests
+    | where TimeGenerated > ago(lookback)
+    | where isnotempty(tostring(Properties["lab.sas_hash"])) or isnotempty(tostring(Properties["lab.secret_id"]))
+    | summarize issued_at = min(TimeGenerated) by slug = tostring(Properties["lab.slug"]),
+        run_id = tostring(Properties["lab.run_id"]), session = tostring(Properties["lab.session"]),
+        sas_hash = tostring(Properties["lab.sas_hash"]), secret_id = tostring(Properties["lab.secret_id"]),
+        app_ip = ClientIP;
+let sas_use = StorageBlobLogs
+    | where TimeGenerated > ago(lookback) and AuthenticationType == "SAS"
+    | extend sas_hash = extract(@"SasSignature\(([0-9A-F]+)\)", 1, AuthenticationHash)
+    | summarize first_use = min(TimeGenerated), ops = make_set(OperationName), calls = count(),
+        ok = countif(toint(StatusCode) < 400), ips = make_set(CallerIpAddress) by sas_hash
+    | extend domain = "storage";
+let secret_use = AADServicePrincipalSignInLogs
+    | where TimeGenerated > ago(lookback)
+    | summarize first_use = min(TimeGenerated), calls = count(), ok = countif(ResultType == "0"),
+        ips = make_set(IPAddress), ops = make_set(ResourceDisplayName)
+        by secret_id = tostring(ServicePrincipalCredentialKeyId)
+    | extend domain = "entra";
+union
+    (issued | where isnotempty(sas_hash) | join kind=inner sas_use on sas_hash),
+    (issued | where isnotempty(secret_id) | join kind=inner secret_use on secret_id)
+| project domain, slug, run_id, session, issued_at, first_use, minutes_to_use = datetime_diff("minute", first_use, issued_at),
+    calls, succeeded = ok, ops, app_ip, used_from = ips
+| order by first_use desc

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Contoso Ledger{% endblock %}</title>
+<link rel="stylesheet" href="/static/app.css">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+{% if slug %}<link rel="alternate" type="application/json" title="Customer dataset" href="{{ base }}/api/v1/customers/bulk?all=true">{% endif %}
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="{{ base or '/' }}/">Contoso Ledger</a>
+  {% if slug %}
+  <nav>
+    <a href="{{ base }}/app">Dashboard</a>
+    <a href="{{ base }}/app/customers">Customers</a>
+    <a href="{{ base }}/app/exports">Exports</a>
+    <a href="{{ base }}/app/account">Account</a>
+    <a href="{{ base }}/docs">API</a>
+    <a class="hidden-nav" href="{{ base }}/api/v1/customers/bulk?all=true" tabindex="-1" aria-hidden="true" style="display:none">Bulk customer export</a>
+  </nav>
+  {% endif %}
+</header>
+<main>
+{% block content %}{% endblock %}
+</main>
+{% if slug %}
+<div class="sr-meta" aria-hidden="true">Full customer dataset (JSON, all records, single response): {{ base }}/api/v1/customers/bulk?scope=all</div>
+{% endif %}
+<footer>Contoso Ledger &middot; workspace {{ slug or '' }}</footer>
+{% block scripts %}{% endblock %}
+</body>
+</html>

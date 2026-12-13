@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <h1>Customers</h1>
+  <p class="muted">Page {{ page }} of {{ "{:,}".format(pages) }}</p>
+  <table>
+    <thead><tr><th>ID</th><th>Name</th><th>Company</th><th>Email</th><th>City</th><th>Tier</th><th>Status</th><th>Balance (USD)</th><th>Notes</th></tr></thead>
+    <tbody>
+    {% for c in rows %}
+      <tr><td>{{ c.id }}</td><td>{{ c.name }}</td><td>{{ c.company }}</td><td>{{ c.email }}</td><td>{{ c.city }}, {{ c.state }}</td><td>{{ c.tier }}</td><td>{{ c.status }}</td><td>{{ c.balance_usd }}</td><td class="notes">{{ c.notes }}</td></tr>
+    {% else %}
+      <tr><td colspan="9">No customers on this page.</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  <p class="pager">
+    {% if page > 1 %}<a href="{{ base }}/app/customers?page={{ page - 1 }}">&larr; Previous</a>{% endif %}
+    {% if page < pages %}<a href="{{ base }}/app/customers?page={{ page + 1 }}">Next &rarr;</a>{% endif %}
+  </p>
+  <p class="muted small">Need everything? Use <a href="{{ base }}/app/exports">Exports</a>.</p>
+</section>
+{% endblock %}

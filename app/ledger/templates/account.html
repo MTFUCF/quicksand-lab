@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card narrow">
+  <h1>Account</h1>
+  <p>Signed in as <strong>{{ username }}</strong>.</p>
+  <p>API key: <code>{{ api_key }}</code></p>
+  <p class="muted small">Send it as an <code>X-API-Key</code> header. <a href="{{ base }}/logout">Sign out</a></p>
+  <p class="small"><a href="{{ base }}/app/settings/integrations">Integrations</a></p>
+</section>
+{% endblock %}

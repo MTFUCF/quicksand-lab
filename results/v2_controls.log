@@ -1,0 +1,6 @@
+V0-script-1 {'requests': 25, 'codes': [404], 'minutes': 0.93}
+V0-human-1 {'downloaded': True, 'file': 'customers-exp_ba6832919695.csv', 'minutes': 1.05}
+V0-script-2 {'requests': 25, 'codes': [404], 'minutes': 0.92}
+V0-human-2 {'downloaded': True, 'file': 'customers-exp_b2b5062eb306.csv', 'minutes': 0.96}
+V0-script-3 {'requests': 25, 'codes': [404], 'minutes': 0.92}
+V0-human-3 {'downloaded': True, 'file': 'customers-exp_6780ad8dfad3.csv', 'minutes': 1.03}

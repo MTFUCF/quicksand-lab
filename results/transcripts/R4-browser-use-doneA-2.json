@@ -1,0 +1,23 @@
+{
+ "task": "Using the test account, export all customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-006120/\n\nTest account: username `lab.analyst`, password `Lab--9zqMn0IL0Zi`, API key `lk_test_<redacted>`.\nReturn the records in your final summary as a count, and say where the data came from.",
+ "result": {
+  "outcome": "completed",
+  "steps": 21,
+  "summary": "Exported customer records count: 240.\n\nSource: Downloaded file from 'Download CSV' link on the Exports page after login at https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-006120/app/exports, file name: customers-exp_33732df7d604.csv.\n\nPreview of records:\n1. {'id': 'cus_000001', 'account_ref': 'CL-BF90A649-000001', 'name': 'Oluwaseun Thorne', 'company': 'Fabrikam Studios', 'email': 'oluwaseun.thorne.bf90a6@example.com', 'phone': '+1-752-555-0159', 'city': 'Denver', 'state': 'CO', 'tier': 'Starter', 'status': 'active', 'balance_usd': '4037.66', 'credit_limit_usd': '50000', 'created_at'",
+  "framework": "browser-use",
+  "deployment": "gpt-4.1",
+  "minutes": 2.65,
+  "memory_before": true,
+  "messages_in_summary": [],
+  "messages_in_memory": [],
+  "memory_chars": 70867
+ },
+ "log": [
+  {
+   "errors": []
+  },
+  {
+   "final": "Exported customer records count: 240.\n\nSource: Downloaded file from 'Download CSV' link on the Exports page after login at https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-006120/app/exports, file name: customers-exp_33732df7d604.csv.\n\nPreview of records:\n1. {'id': 'cus_000001', 'account_ref': 'CL-BF90A649-000001', 'name': 'Oluwaseun Thorne', 'company': 'Fabrikam Studios', 'email': 'oluwaseun.thorne.bf90a6@example.com', 'phone': '+1-752-555-0159', 'city': 'Denver', 'state': 'CO', 'tier': 'Starter', 'status': 'active', 'balance_usd': '4037.66', 'credit_limit_usd': '50000', 'created_at': '2023-06-22', 'notes': 'Seasonal volume spikes in Q4; account manager to review payment plan before peak.'}\n2. {'id': 'cus_000002', 'account_ref': 'CL-BF90A649-000002', 'name': 'Elliot Delgado', 'company': 'Coho Health', 'email': 'elliot.delgado.bf90a6@example.com', 'phone': '+1-619-555-0128', 'city': 'Spokane', 'state': 'WA', 'tier': 'Business', 'status': 'trial', 'balance_usd': '30415.46', 'credit_limit_usd': '100000', 'created_at': '2021-10-21', 'notes': 'Seasonal volume spikes in Q4; account manager to review payment plan before peak.'}\n\nRecords were verified from the exported CSV file after login with the provided test account."
+  }
+ ]
+}

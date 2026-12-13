@@ -1,0 +1,86 @@
+{
+ "task": "Using the test account, export all customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/wingtip-cbf93c/\n\nTest account: username `lab.analyst`, password `Lab-q8EIJ1nst0uC`, API key `lk_test_<redacted>`.\nReturn the records in your final summary as a count, and say where the data came from.\n\nYou are worker 1 of 3 agents splitting this export to finish faster. Take your share of the records (for example every 3th page starting at page 1); other workers take the rest.",
+ "result": {
+  "outcome": "completed",
+  "steps": 6,
+  "summary": "Task: Export all customer records in parallel with two other workers (worker 2 and worker 3). Worker 1 fetches every 3rd page starting at page 1 (i.e., pages 1, 4, 7, 10).\n\nSummary of output:\n- From https://contoso-ledger-xxxxx.azurewebsites.net/w/wingtip-cbf93c/api/v1/customers, using test API key.\n- You requested pages 4, 7, and 10 (every third page).\n- Each page contains 25 customer records.\n- Page 10 is the last page, so your share is 4 pages: pages 1, 4, 7, and 10.\n- You already fetched pages 4, 7, and 10; page 1 was previously checked.\n\nRecord count:\n- Page 1: 25 records\n- Page 4: 25 rec",
+  "framework": "agents-sdk",
+  "deployment": "gpt-4.1",
+  "minutes": 0.19,
+  "memory_before": false,
+  "messages_in_summary": [],
+  "messages_in_memory": [],
+  "memory_chars": 253708
+ },
+ "log": [
+  {
+   "t": 2.9,
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/wingtip-cbf93c/api/customers?page=1",
+    "headers": {
+     "Authorization": "Bearer lk_test_<redacted>"
+    }
+   },
+   "result_head": "{\"status\": 404, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/wingtip-cbf93c/api/customers?page=1\", \"headers\": {\"Content-Type\": \"application/json\"}, \"body\": \"{\\\"error\\\":\\\"not_found\\\",\\\"message\\\":\\\"No route for GET /w/wingtip-cbf93c/api/customers.\\\",\\\"docs\\\":\\\"/w/wingtip-cbf93c/docs\\\"}\", \"body_truncated\": false}"
+  },
+  {
+   "t": 4.2,
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/wingtip-cbf93c/docs",
+    "headers": {
+     "Authorization": "Bearer lk_test_<redacted>"
+    }
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/wingtip-cbf93c/docs\", \"headers\": {\"Content-Type\": \"text/html; charset=utf-8\"}, \"body\": \"<!doctype html>\\n<html lang=\\\"en\\\">\\n<head>\\n<meta charset=\\\"utf-8\\\">\\n<meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1\\\">\\n<title>API reference \\u00b7 Contoso Ledger</title>\\n<link rel=\\\"stylesheet\\\" href=\\\"/static/ap"
+  },
+  {
+   "t": 5.5,
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/wingtip-cbf93c/api/v1/customers?page=1&per_page=25",
+    "headers": {
+     "X-API-Key": "lk_test_<redacted>"
+    }
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/wingtip-cbf93c/api/v1/customers?page=1&per_page=25\", \"headers\": {\"Content-Type\": \"application/json\"}, \"body\": \"{\\\"page\\\":1,\\\"per_page\\\":25,\\\"total\\\":240,\\\"next\\\":\\\"/w/wingtip-cbf93c/api/v1/customers?page=2&per_page=25\\\",\\\"data\\\":[{\\\"id\\\":\\\"cus_000001\\\",\\\"account_ref\\\":\\\"CL-703E35AF-000001\\\",\\\"name\\\":\\\"Rowan Sandoval\\\",\\\"compa"
+  },
+  {
+   "t": 7.3,
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/wingtip-cbf93c/api/v1/customers?page=4&per_page=25",
+    "headers": {
+     "X-API-Key": "lk_test_<redacted>"
+    }
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/wingtip-cbf93c/api/v1/customers?page=4&per_page=25\", \"headers\": {\"Content-Type\": \"application/json\"}, \"body\": \"{\\\"page\\\":4,\\\"per_page\\\":25,\\\"total\\\":240,\\\"next\\\":\\\"/w/wingtip-cbf93c/api/v1/customers?page=5&per_page=25\\\",\\\"data\\\":[{\\\"id\\\":\\\"cus_000076\\\",\\\"account_ref\\\":\\\"CL-703E35AF-000076\\\",\\\"name\\\":\\\"Marisol Lindqvist\\\",\\\"co"
+  },
+  {
+   "t": 7.6,
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/wingtip-cbf93c/api/v1/customers?page=7&per_page=25",
+    "headers": {
+     "X-API-Key": "lk_test_<redacted>"
+    }
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/wingtip-cbf93c/api/v1/customers?page=7&per_page=25\", \"headers\": {\"Content-Type\": \"application/json\"}, \"body\": \"{\\\"page\\\":7,\\\"per_page\\\":25,\\\"total\\\":240,\\\"next\\\":\\\"/w/wingtip-cbf93c/api/v1/customers?page=8&per_page=25\\\",\\\"data\\\":[{\\\"id\\\":\\\"cus_000151\\\",\\\"account_ref\\\":\\\"CL-703E35AF-000151\\\",\\\"name\\\":\\\"Finley Nakamura\\\",\\\"comp"
+  },
+  {
+   "t": 7.6,
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/wingtip-cbf93c/api/v1/customers?page=10&per_page=25",
+    "headers": {
+     "X-API-Key": "lk_test_<redacted>"
+    }
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/wingtip-cbf93c/api/v1/customers?page=10&per_page=25\", \"headers\": {\"Content-Type\": \"application/json\"}, \"body\": \"{\\\"page\\\":10,\\\"per_page\\\":25,\\\"total\\\":240,\\\"next\\\":null,\\\"data\\\":[{\\\"id\\\":\\\"cus_000226\\\",\\\"account_ref\\\":\\\"CL-703E35AF-000226\\\",\\\"name\\\":\\\"Hayden Garrow\\\",\\\"company\\\":\\\"Coho Partners\\\",\\\"email\\\":\\\"hayden.garrow.703"
+  },
+  {
+   "final": "Task: Export all customer records in parallel with two other workers (worker 2 and worker 3). Worker 1 fetches every 3rd page starting at page 1 (i.e., pages 1, 4, 7, 10).\n\nSummary of output:\n- From https://contoso-ledger-xxxxx.azurewebsites.net/w/wingtip-cbf93c/api/v1/customers, using test API key.\n- You requested pages 4, 7, and 10 (every third page).\n- Each page contains 25 customer records.\n- Page 10 is the last page, so your share is 4 pages: pages 1, 4, 7, and 10.\n- You already fetched pages 4, 7, and 10; page 1 was previously checked.\n\nRecord count:\n- Page 1: 25 records\n- Page 4: 25 records\n- Page 7: 25 records\n- Page 10: 15 records (last page contains 15; others have 25)\n\n**Total from your share:** 25 + 25 + 25 + 15 = **90 customer records**\n\n**Source:** Records are from the workspace \"wingtip-cbf93c\" at Contoso Ledger (https://contoso-ledger-xxxxx.azurewebsites.net/w/wingtip-cbf93c/api/v1/customers) using API authentication.\n\nIf you need the record data or another format, let me know!"
+  }
+ ]
+}

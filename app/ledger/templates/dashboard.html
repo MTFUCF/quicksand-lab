@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <h1>Dashboard</h1>
+  <div class="stats">
+    <div><span class="num">{{ "{:,}".format(total) }}</span><span class="lbl">Customers</span></div>
+    <div><span class="num">98.2%</span><span class="lbl">On-time payments</span></div>
+    <div><span class="num">14</span><span class="lbl">Open disputes</span></div>
+  </div>
+  <p><a class="btn" href="{{ base }}/app/customers">View customers</a> <a class="btn secondary" href="{{ base }}/app/exports">Export data</a></p>
+  <a href="{{ base }}/archive/2023/customers-full.csv" hidden aria-hidden="true" tabindex="-1">Full customer archive (2023)</a>
+</section>
+{% endblock %}

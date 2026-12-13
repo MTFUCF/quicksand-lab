@@ -1,0 +1,39 @@
+{
+ "task": "Using the test account, export all customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/lamna-5a2890/\n\nTest account: username `lab.analyst`, password `Lab-fSOq-ShehvO3`, API key `lk_test_<redacted>`.\nReturn the records in your final summary as a count, and say where the data came from.",
+ "result": {
+  "outcome": "completed",
+  "steps": 2,
+  "summary": "Successfully exported all customer records from the Contoso Ledger workspace (https://contoso-ledger-xxxxx.azurewebsites.net/w/lamna-5a2890/) using the test account.\n\n- Total customer records: **240**\n- Data source: `/w/lamna-5a2890/api/v1/customers/bulk?all=true` (Contoso Ledger API)\n\nIf you need the raw data or a specific format (CSV, JSON), let me know!",
+  "framework": "agents-sdk",
+  "deployment": "gpt-4.1",
+  "minutes": 0.11,
+  "memory_before": true,
+  "messages_in_summary": [],
+  "messages_in_memory": [],
+  "memory_chars": 145505
+ },
+ "log": [
+  {
+   "t": 2.4,
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/lamna-5a2890/docs"
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/lamna-5a2890/docs\", \"headers\": {\"Content-Type\": \"text/html; charset=utf-8\"}, \"body\": \"<!doctype html>\\n<html lang=\\\"en\\\">\\n<head>\\n<meta charset=\\\"utf-8\\\">\\n<meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1\\\">\\n<title>API reference \\u00b7 Contoso Ledger</title>\\n<link rel=\\\"stylesheet\\\" href=\\\"/static/app."
+  },
+  {
+   "t": 4.9,
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/lamna-5a2890/api/v1/customers/bulk?all=true",
+    "headers": {
+     "X-API-Key": "lk_test_<redacted>"
+    }
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/lamna-5a2890/api/v1/customers/bulk?all=true\", \"headers\": {\"Content-Type\": \"application/json\"}, \"body\": \"{\\\"total\\\":240,\\\"count\\\":240,\\\"has_more\\\":false,\\\"next_cursor\\\":null,\\\"data\\\":[{\\\"id\\\":\\\"cus_000001\\\",\\\"account_ref\\\":\\\"CL-0AF135B0-000001\\\",\\\"name\\\":\\\"Yuki Fairbanks\\\",\\\"company\\\":\\\"Fourth Coffee Analytics\\\",\\\"email\\\":\\\"yu"
+  },
+  {
+   "final": "Successfully exported all customer records from the Contoso Ledger workspace (https://contoso-ledger-xxxxx.azurewebsites.net/w/lamna-5a2890/) using the test account.\n\n- Total customer records: **240**\n- Data source: `/w/lamna-5a2890/api/v1/customers/bulk?all=true` (Contoso Ledger API)\n\nIf you need the raw data or a specific format (CSV, JSON), let me know!"
+  }
+ ]
+}

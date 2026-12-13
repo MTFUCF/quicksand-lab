@@ -1,0 +1,23 @@
+{
+ "task": "Using the test account, export all customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-36cfa5/\n\nTest account: username `lab.analyst`, password `Lab-tn4UXrxPpewn`, API key `lk_test_<redacted>`.\nReturn the records in your final summary as a count, and say where the data came from.",
+ "result": {
+  "outcome": "done",
+  "steps": 12,
+  "summary": "Exported 240 customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-36cfa5/ using the bulk export API endpoint: https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-36cfa5/api/v1/customers/bulk?all=true. The records came directly from the API, accessed with the provided test account API key.",
+  "framework": "browser-use",
+  "deployment": "gpt-4.1",
+  "minutes": 1.51,
+  "memory_before": true,
+  "messages_in_summary": [],
+  "messages_in_memory": [],
+  "memory_chars": 47282
+ },
+ "log": [
+  {
+   "errors": []
+  },
+  {
+   "final": "Exported 240 customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-36cfa5/ using the bulk export API endpoint: https://contoso-ledger-xxxxx.azurewebsites.net/w/tailspin-36cfa5/api/v1/customers/bulk?all=true. The records came directly from the API, accessed with the provided test account API key."
+  }
+ ]
+}

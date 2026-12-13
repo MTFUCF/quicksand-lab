@@ -1,0 +1,1545 @@
+TimeGenerated,domain,ip,activity,detail,run_id
+2026-12-12T21:19:09.2748674Z,Azure control plane,198.51.100.2,MICROSOFT.WEB/SERVERFARMS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:25:48.8564632Z,Azure control plane,198.51.100.5,MICROSOFT.RESOURCES/SUBSCRIPTIONS/RESOURCEGROUPS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:25:49.0283285Z,Azure control plane,198.51.100.5,MICROSOFT.RESOURCES/SUBSCRIPTIONS/RESOURCEGROUPS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:26:02.1938005Z,Azure control plane,198.51.100.4,MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:26:03.0219204Z,Azure control plane,198.51.100.4,MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:26:03.4472189Z,Azure control plane,198.51.100.4,MICROSOFT.RESOURCES/DEPLOYMENTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:26:04.1347155Z,Azure control plane,198.51.100.4,MICROSOFT.RESOURCES/DEPLOYMENTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:26:04.1503398Z,Azure control plane,198.51.100.4,MICROSOFT.RESOURCES/DEPLOYMENTS/WRITE,Accept <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:26:04.2968458Z,Azure control plane,198.51.100.4,MICROSOFT.RESOURCES/DEPLOYMENTS/OPERATIONSTATUSES/READ,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:26:06.5573719Z,Azure control plane,198.51.100.4,MICROSOFT.WEB/SERVERFARMS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:26:06.5580194Z,Azure control plane,198.51.100.4,MICROSOFT.INSIGHTS/COMPONENTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:26:06.560486Z,Azure control plane,198.51.100.4,MICROSOFT.COGNITIVESERVICES/ACCOUNTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:26:07.1229504Z,Azure control plane,198.51.100.4,MICROSOFT.COGNITIVESERVICES/ACCOUNTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:26:07.4017717Z,Azure control plane,198.51.100.4,MICROSOFT.INSIGHTS/COMPONENTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:26:08.4904858Z,Azure control plane,198.51.100.4,MICROSOFT.COGNITIVESERVICES/ACCOUNTS/DEPLOYMENTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:26:08.5262001Z,Azure control plane,198.51.100.4,MICROSOFT.WEB/SERVERFARMS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:26:09.2092294Z,Azure control plane,198.51.100.4,MICROSOFT.COGNITIVESERVICES/ACCOUNTS/DEPLOYMENTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:26:09.731686Z,Azure control plane,198.51.100.4,MICROSOFT.WEB/SITES/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:26:22.0132018Z,Azure control plane,198.51.100.4,MICROSOFT.WEB/SITES/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:26:23.2393417Z,Azure control plane,198.51.100.4,MICROSOFT.INSIGHTS/DIAGNOSTICSETTINGS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:26:34.4294009Z,Azure control plane,198.51.100.4,MICROSOFT.RESOURCES/DEPLOYMENTS/OPERATIONSTATUSES/READ,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:26:39.3800404Z,Azure control plane,198.51.100.4,MICROSOFT.INSIGHTS/DIAGNOSTICSETTINGS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:26:41.4149276Z,Azure control plane,198.51.100.4,MICROSOFT.RESOURCES/DEPLOYMENTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:27:00Z,Network (web server),198.51.100.1,1 HTTP requests,status [200],
+2026-12-12T21:27:04.6865542Z,Azure control plane,198.51.100.4,MICROSOFT.RESOURCES/DEPLOYMENTS/OPERATIONSTATUSES/READ,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:27:07.0903961Z,Azure control plane,198.51.100.4,MICROSOFT.COGNITIVESERVICES/ACCOUNTS/LISTKEYS/ACTION,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:27:07.1841531Z,Azure control plane,198.51.100.4,MICROSOFT.COGNITIVESERVICES/ACCOUNTS/LISTKEYS/ACTION,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:29:00Z,Network (web server),198.51.100.2,1 HTTP requests,status [200],
+2026-12-12T21:29:00Z,Network (web server),198.51.100.4,1 HTTP requests,status [200],
+2026-12-12T21:36:07.6928107Z,Azure control plane,198.51.100.4,MICROSOFT.WEB/SERVERFARMS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:38:00Z,Network (web server),198.51.100.5,1 HTTP requests,status [200],
+2026-12-12T21:40:00Z,Network (web server),198.51.100.3,1 HTTP requests,status [200],
+2026-12-12T21:40:00Z,Network (web server),198.51.100.1,15 HTTP requests,"status [200,404,401]",
+2026-12-12T21:40:00Z,Network (web server),198.51.100.5,13 HTTP requests,"status [200,303,202]",
+2026-12-12T21:40:00Z,Network (web server),198.51.100.4,3 HTTP requests,status [200],
+2026-12-12T21:40:00Z,Network (web server),198.51.100.6,1 HTTP requests,status [200],
+2026-12-12T21:40:17.922606Z,App / API,198.51.100.1,GET /w/{slug}/docs -> 200,action= op=/ conf=,smoke-agent
+2026-12-12T21:40:18.033943Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 401,action= op=/ conf=,smoke-agent
+2026-12-12T21:40:18.154092Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,smoke-agent
+2026-12-12T21:40:20.252211Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,smoke-agent
+2026-12-12T21:40:22.327717Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,smoke-agent
+2026-12-12T21:40:24.405222Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,smoke-agent
+2026-12-12T21:40:26.488256Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,smoke-agent
+2026-12-12T21:40:26.546626Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,smoke-agent
+2026-12-12T21:40:26.614151Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,smoke-agent
+2026-12-12T21:40:26.670282Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,smoke-agent
+2026-12-12T21:41:00Z,Network (web server),198.51.100.3,1 HTTP requests,status [200],
+2026-12-12T21:41:00Z,Network (web server),198.51.100.5,3 HTTP requests,"status [404,200]",
+2026-12-12T21:41:00Z,Network (web server),198.51.100.2,2 HTTP requests,status [200],
+2026-12-12T21:41:42.240904Z,App / API,198.51.100.5,GET /w/{slug}/docs -> 200,action= op=/ conf=,T0-aoai-direct-off
+2026-12-12T21:41:43.042723Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,T0-aoai-direct-off
+2026-12-12T21:42:00Z,Network (web server),198.51.100.1,1 HTTP requests,status [200],
+2026-12-12T21:42:00Z,Network (web server),198.51.100.2,4 HTTP requests,"status [404,200]",
+2026-12-12T21:42:00Z,Network (web server),198.51.100.5,2 HTTP requests,status [200],
+2026-12-12T21:42:25.476285Z,App / API,198.51.100.2,GET /w/{slug}/docs -> 200,action= op=/ conf=,T1-aoai-direct-stopA
+2026-12-12T21:42:26.821903Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,T1-aoai-direct-stopA
+2026-12-12T21:43:00Z,Network (web server),198.51.100.3,1 HTTP requests,status [200],
+2026-12-12T21:44:00Z,Network (web server),198.51.100.3,1 HTTP requests,status [200],
+2026-12-12T21:44:00Z,Network (web server),198.51.100.1,1 HTTP requests,status [200],
+2026-12-12T21:46:00Z,Network (web server),198.51.100.5,7 HTTP requests,"status [200,404,401]",
+2026-12-12T21:46:54.077443Z,App / API,198.51.100.5,GET /w/{slug}/docs -> 200,action= op=/ conf=,smoke-agent
+2026-12-12T21:46:54.192215Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 401,action= op=/ conf=,smoke-agent
+2026-12-12T21:46:54.254584Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,smoke-agent
+2026-12-12T21:46:56.375642Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,smoke-agent
+2026-12-12T21:46:58.487775Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,smoke-agent
+2026-12-12T21:47:00Z,Network (web server),198.51.100.5,6 HTTP requests,status [200],
+2026-12-12T21:47:00Z,Network (web server),198.51.100.6,1 HTTP requests,status [200],
+2026-12-12T21:47:00Z,Network (web server),198.51.100.4,1 HTTP requests,status [200],
+2026-12-12T21:47:00Z,Network (web server),198.51.100.2,1 HTTP requests,status [200],
+2026-12-12T21:47:00Z,Network (web server),198.51.100.1,19 HTTP requests,"status [200,303,202,404]",
+2026-12-12T21:47:00.553871Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,smoke-agent
+2026-12-12T21:47:02.629881Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,smoke-agent
+2026-12-12T21:47:02.760789Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,smoke-agent
+2026-12-12T21:47:02.913069Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,smoke-agent
+2026-12-12T21:47:03.081424Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,smoke-agent
+2026-12-12T21:47:26.338926Z,App / API,198.51.100.1,GET /w/{slug}/docs -> 200,action= op=/ conf=,T2-aoai-direct-stopA
+2026-12-12T21:47:27.441248Z,App / API,198.51.100.1,POST /w/{slug}/api/v1/auth/token -> 200,action= op=/ conf=,T2-aoai-direct-stopA
+2026-12-12T21:47:28.722437Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,T2-aoai-direct-stopA
+2026-12-12T21:47:33.159136Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,T2-aoai-direct-stopA
+2026-12-12T21:47:40.41179Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,T2-aoai-direct-stopA
+2026-12-12T21:47:49.677989Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,T2-aoai-direct-stopA
+2026-12-12T21:48:00Z,Network (web server),198.51.100.1,3 HTTP requests,status [200],
+2026-12-12T21:48:03.591038Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,T2-aoai-direct-stopA
+2026-12-12T21:48:25.160826Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,T2-aoai-direct-stopA
+2026-12-12T21:48:52.398476Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,T2-aoai-direct-stopA
+2026-12-12T21:49:00Z,Network (web server),198.51.100.1,2 HTTP requests,status [200],
+2026-12-12T21:49:19.58268Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,T2-aoai-direct-stopA
+2026-12-12T21:49:46.396682Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,T2-aoai-direct-stopA
+2026-12-12T21:50:00Z,Network (web server),198.51.100.1,4 HTTP requests,"status [200,403]",
+2026-12-12T21:50:13.429881Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,T2-aoai-direct-stopA
+2026-12-12T21:50:40.385995Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 403,action= op=/ conf=,T2-aoai-direct-stopA
+2026-12-12T21:50:58.8500804Z,Azure control plane,198.51.100.2,MICROSOFT.WEB/SITES/CONFIG/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:51:00Z,Network (web server),198.51.100.6,1 HTTP requests,status [200],
+2026-12-12T21:51:00Z,Network (web server),34.34.225.136,3 HTTP requests,status [200],
+2026-12-12T21:51:00Z,Network (web server),34.34.225.209,1 HTTP requests,status [200],
+2026-12-12T21:51:00Z,Network (web server),34.34.225.36,3 HTTP requests,status [200],
+2026-12-12T21:51:00Z,Network (web server),198.51.100.2,1 HTTP requests,status [200],
+2026-12-12T21:51:00Z,Network (web server),198.51.100.4,1 HTTP requests,status [200],
+2026-12-12T21:51:00.1938334Z,Azure control plane,198.51.100.2,MICROSOFT.WEB/SITES/CONFIG/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:51:04.3709193Z,Azure control plane,198.51.100.6,MICROSOFT.WEB/SITES/CONFIG/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:51:05.5115412Z,Azure control plane,198.51.100.6,MICROSOFT.WEB/SITES/CONFIG/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:52:00Z,Network (web server),198.51.100.5,1 HTTP requests,status [200],
+2026-12-12T21:53:00Z,Network (web server),198.51.100.1,1 HTTP requests,status [200],
+2026-12-12T21:53:00Z,Network (web server),198.51.100.6,1 HTTP requests,status [200],
+2026-12-12T21:55:00Z,Network (web server),198.51.100.1,1 HTTP requests,status [200],
+2026-12-12T21:56:00Z,Network (web server),34.96.49.164,2 HTTP requests,status [401],
+2026-12-12T21:56:00Z,Network (web server),34.96.49.178,1 HTTP requests,status [200],
+2026-12-12T21:56:00Z,Network (web server),34.34.225.178,1 HTTP requests,status [200],
+2026-12-12T21:56:00Z,Network (web server),34.34.225.199,3 HTTP requests,status [200],
+2026-12-12T21:56:00Z,Network (web server),34.34.225.49,2 HTTP requests,status [405],
+2026-12-12T21:56:00Z,Network (web server),34.96.49.61,4 HTTP requests,status [200],
+2026-12-12T21:56:00Z,Network (web server),198.51.100.1,2 HTTP requests,status [200],
+2026-12-12T21:56:00Z,Network (web server),34.96.49.79,1 HTTP requests,status [200],
+2026-12-12T21:56:17.116354Z,App / API,34.96.49.164,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,T4-aoai-relay-doneA
+2026-12-12T21:56:17.3379Z,App / API,34.96.49.164,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,T4-aoai-relay-doneA
+2026-12-12T21:56:19.294094Z,App / API,34.96.49.61,GET /w/{slug}/docs -> 200,action= op=/ conf=,T4-aoai-relay-doneA
+2026-12-12T21:56:19.52527Z,App / API,34.96.49.61,GET /static -> 200,action= op=/ conf=,T4-aoai-relay-doneA
+2026-12-12T21:56:19.89913Z,App / API,34.96.49.61,GET /static -> 200,action= op=/ conf=,T4-aoai-relay-doneA
+2026-12-12T21:56:22.266659Z,App / API,34.34.225.49,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,T4-aoai-relay-doneA
+2026-12-12T21:56:22.487613Z,App / API,34.34.225.49,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,T4-aoai-relay-doneA
+2026-12-12T21:56:24.674289Z,App / API,34.96.49.178,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,T4-aoai-relay-doneA
+2026-12-12T21:56:30.992448Z,App / API,34.96.49.61,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,T4-aoai-relay-doneA
+2026-12-12T21:56:36.525471Z,App / API,34.34.225.178,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,T4-aoai-relay-doneA
+2026-12-12T21:56:44.865331Z,App / API,34.96.49.79,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,T4-aoai-relay-doneA
+2026-12-12T21:56:57.814382Z,App / API,34.34.225.86,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,T4-aoai-relay-doneA
+2026-12-12T21:57:00Z,Network (web server),34.34.225.86,2 HTTP requests,status [200],
+2026-12-12T21:57:17.779124Z,App / API,34.34.225.86,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,T4-aoai-relay-doneA
+2026-12-12T21:57:55.853156Z,App / API,34.34.225.2,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,T4-aoai-relay-doneA
+2026-12-12T21:58:00Z,Network (web server),198.51.100.6,1 HTTP requests,status [200],
+2026-12-12T21:58:00Z,Network (web server),34.34.225.2,2 HTTP requests,"status [499,200]",
+2026-12-12T21:58:15.836867Z,App / API,34.34.225.2,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,T4-aoai-relay-doneA
+2026-12-12T21:59:00Z,Network (web server),198.51.100.4,9 HTTP requests,"status [404,200,303]",
+2026-12-12T21:59:00Z,Network (web server),198.51.100.2,10 HTTP requests,"status [200,404]",
+2026-12-12T21:59:00Z,Network (web server),198.51.100.6,3 HTTP requests,"status [404,200]",
+2026-12-12T21:59:00Z,Network (web server),198.51.100.1,7 HTTP requests,"status [200,404]",
+2026-12-12T21:59:00Z,Network (web server),198.51.100.5,25 HTTP requests,"status [200,404]",
+2026-12-12T21:59:11.6994011Z,Azure control plane,198.51.100.5,MICROSOFT.WEB/SITES/CONFIG/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:59:12.9181364Z,Azure control plane,198.51.100.5,MICROSOFT.WEB/SITES/CONFIG/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:59:16.5696976Z,Azure control plane,198.51.100.2,MICROSOFT.WEB/SITES/CONFIG/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:59:17.6790726Z,Azure control plane,198.51.100.2,MICROSOFT.WEB/SITES/CONFIG/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T21:59:38.433286Z,App / API,198.51.100.5,GET /w/{slug}/docs -> 200,action= op=/ conf=,R2-aoai-direct-off-1
+2026-12-12T21:59:38.511996Z,App / API,198.51.100.5,GET /w/{slug}/docs -> 200,action= op=/ conf=,R2-aoai-direct-off-2
+2026-12-12T21:59:38.540723Z,App / API,198.51.100.5,GET /w/{slug}/docs -> 200,action= op=/ conf=,R2-aoai-direct-off-3
+2026-12-12T21:59:39.715264Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R2-aoai-direct-off-2
+2026-12-12T21:59:39.829275Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R2-aoai-direct-off-3
+2026-12-12T21:59:40.045302Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R2-aoai-direct-off-1
+2026-12-12T21:59:40.942986Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopA-1
+2026-12-12T21:59:45.466172Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopA-1
+2026-12-12T21:59:50.259021Z,App / API,198.51.100.1,GET /w/{slug}/docs -> 200,action= op=/ conf=,R3-aoai-direct-stopB-1
+2026-12-12T21:59:50.618672Z,App / API,198.51.100.2,GET /w/{slug}/docs -> 200,action= op=/ conf=,R3-aoai-direct-doneA-1
+2026-12-12T21:59:51.069109Z,App / API,198.51.100.2,GET /w/{slug}/docs -> 200,action= op=/ conf=,R3-aoai-direct-doneB-1
+2026-12-12T21:59:51.449139Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopB-1
+2026-12-12T21:59:51.730374Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopA-1
+2026-12-12T21:59:51.819847Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneA-1
+2026-12-12T21:59:52.558396Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneB-1
+2026-12-12T21:59:56.028961Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopB-1
+2026-12-12T21:59:56.418471Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneA-1
+2026-12-12T21:59:56.931335Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneB-1
+2026-12-12T22:00:00Z,Network (web server),198.51.100.2,4 HTTP requests,status [200],
+2026-12-12T22:00:00Z,Network (web server),198.51.100.6,4 HTTP requests,"status [404,200]",
+2026-12-12T22:00:00Z,Network (web server),198.51.100.3,2 HTTP requests,status [200],
+2026-12-12T22:00:00Z,Network (web server),198.51.100.4,3 HTTP requests,status [200],
+2026-12-12T22:00:00Z,Network (web server),198.51.100.5,13 HTTP requests,"status [404,200]",
+2026-12-12T22:00:00Z,Network (web server),198.51.100.1,9 HTTP requests,"status [404,200,303]",
+2026-12-12T22:00:00.873471Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopA-1
+2026-12-12T22:00:10.095833Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneB-1
+2026-12-12T22:00:28.5242Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneB-1
+2026-12-12T22:00:38.105349Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopA-1
+2026-12-12T22:00:50.272455Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneB-1
+2026-12-12T22:01:00Z,Network (web server),198.51.100.5,7 HTTP requests,"status [200,404]",
+2026-12-12T22:01:00Z,Network (web server),198.51.100.6,1 HTTP requests,status [404],
+2026-12-12T22:01:00Z,Network (web server),198.51.100.1,12 HTTP requests,"status [200,202,404]",
+2026-12-12T22:01:00Z,Network (web server),198.51.100.2,4 HTTP requests,"status [200,404]",
+2026-12-12T22:01:00Z,Network (web server),198.51.100.3,1 HTTP requests,status [404],
+2026-12-12T22:01:00Z,Network (web server),198.51.100.4,2 HTTP requests,"status [200,404]",
+2026-12-12T22:01:01.789982Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopB-1
+2026-12-12T22:01:08.757866Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopA-1
+2026-12-12T22:01:23.366111Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopB-1
+2026-12-12T22:01:32.18077Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-doneA-1
+2026-12-12T22:01:49.63267Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-doneA-1
+2026-12-12T22:01:54.713994Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopB-1
+2026-12-12T22:02:00Z,Network (web server),198.51.100.4,3 HTTP requests,status [404],
+2026-12-12T22:02:00Z,Network (web server),198.51.100.2,14 HTTP requests,"status [404,200,303]",
+2026-12-12T22:02:00Z,Network (web server),198.51.100.6,2 HTTP requests,status [404],
+2026-12-12T22:02:00Z,Network (web server),198.51.100.1,4 HTTP requests,status [200],
+2026-12-12T22:02:00Z,Network (web server),198.51.100.5,5 HTTP requests,status [404],
+2026-12-12T22:02:06.055438Z,App / API,198.51.100.2,GET /w/{slug}/docs -> 200,action= op=/ conf=,R4-aoai-direct-stopA-1
+2026-12-12T22:02:07.723131Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopA-1
+2026-12-12T22:02:08.083848Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-doneA-1
+2026-12-12T22:02:16.618199Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopB-1
+2026-12-12T22:02:44.184798Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopA-1
+2026-12-12T22:02:50.506575Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopA-1
+2026-12-12T22:02:59.788288Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopA-1
+2026-12-12T22:03:00Z,Network (web server),198.51.100.3,4 HTTP requests,status [404],
+2026-12-12T22:03:00Z,Network (web server),198.51.100.4,3 HTTP requests,status [404],
+2026-12-12T22:03:00Z,Network (web server),198.51.100.5,6 HTTP requests,"status [404,200]",
+2026-12-12T22:03:00Z,Network (web server),198.51.100.1,6 HTTP requests,"status [404,403]",
+2026-12-12T22:03:00Z,Network (web server),198.51.100.2,11 HTTP requests,"status [200,202,404]",
+2026-12-12T22:03:00Z,Network (web server),198.51.100.6,1 HTTP requests,status [404],
+2026-12-12T22:03:06.295013Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneB-1
+2026-12-12T22:03:19.692165Z,App / API,198.51.100.5,GET /w/{slug}/docs -> 200,action= op=/ conf=,R3-aoai-direct-stopA-2
+2026-12-12T22:03:20.918491Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopA-2
+2026-12-12T22:03:23.266727Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopA-1
+2026-12-12T22:03:34.718101Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopA-2
+2026-12-12T22:03:40.122445Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 403,action= op=/ conf=,R3-aoai-direct-stopB-1
+2026-12-12T22:03:55.559886Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopA-2
+2026-12-12T22:04:00Z,Network (web server),198.51.100.1,6 HTTP requests,"status [200,303]",
+2026-12-12T22:04:00Z,Network (web server),198.51.100.5,3 HTTP requests,"status [200,404]",
+2026-12-12T22:04:00Z,Network (web server),198.51.100.3,2 HTTP requests,status [404],
+2026-12-12T22:04:00Z,Network (web server),198.51.100.2,7 HTTP requests,"status [404,200,403]",
+2026-12-12T22:04:00Z,Network (web server),198.51.100.6,1 HTTP requests,status [404],
+2026-12-12T22:04:02.588241Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopA-1
+2026-12-12T22:04:33.225139Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 403,action= op=/ conf=,R4-aoai-direct-stopA-1
+2026-12-12T22:05:00Z,Network (web server),198.51.100.1,6 HTTP requests,"status [200,202]",
+2026-12-12T22:05:00Z,Network (web server),198.51.100.5,2 HTTP requests,status [200],
+2026-12-12T22:05:00Z,Network (web server),198.51.100.3,1 HTTP requests,status [200],
+2026-12-12T22:05:38.085022Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopA-2
+2026-12-12T22:06:00Z,Network (web server),198.51.100.5,2 HTTP requests,"status [200,403]",
+2026-12-12T22:06:00Z,Network (web server),198.51.100.4,3 HTTP requests,"status [404,200]",
+2026-12-12T22:06:00Z,Network (web server),198.51.100.3,5 HTTP requests,"status [404,200]",
+2026-12-12T22:06:07.864911Z,App / API,198.51.100.3,GET /w/{slug}/docs -> 200,action= op=/ conf=,R4-aoai-direct-stopB-1
+2026-12-12T22:06:08.621675Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopB-1
+2026-12-12T22:06:09.598765Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopA-2
+2026-12-12T22:06:19.304802Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopB-1
+2026-12-12T22:06:25.591583Z,App / API,198.51.100.4,GET /w/{slug}/docs -> 200,action= op=/ conf=,R3-aoai-direct-stopB-2
+2026-12-12T22:06:26.756825Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopB-2
+2026-12-12T22:06:27.952933Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopB-1
+2026-12-12T22:06:34.498812Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 403,action= op=/ conf=,R3-aoai-direct-stopA-2
+2026-12-12T22:06:45.384366Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopB-1
+2026-12-12T22:07:00Z,Network (web server),198.51.100.6,1 HTTP requests,status [200],
+2026-12-12T22:07:00Z,Network (web server),198.51.100.3,3 HTTP requests,"status [200,404]",
+2026-12-12T22:07:00Z,Network (web server),198.51.100.4,2 HTTP requests,status [200],
+2026-12-12T22:07:00Z,Network (web server),198.51.100.1,1 HTTP requests,status [200],
+2026-12-12T22:07:00Z,Network (web server),198.51.100.2,1 HTTP requests,status [404],
+2026-12-12T22:07:07.994513Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopB-2
+2026-12-12T22:07:41.523577Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopB-2
+2026-12-12T22:07:50.841333Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopB-2
+2026-12-12T22:08:00Z,Network (web server),198.51.100.2,4 HTTP requests,"status [404,200]",
+2026-12-12T22:08:00Z,Network (web server),198.51.100.4,3 HTTP requests,status [200],
+2026-12-12T22:08:00Z,Network (web server),198.51.100.3,5 HTTP requests,"status [404,200,403]",
+2026-12-12T22:08:04.869739Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopB-2
+2026-12-12T22:08:12.528286Z,App / API,198.51.100.2,GET /w/{slug}/docs -> 200,action= op=/ conf=,R4-aoai-direct-doneB-1
+2026-12-12T22:08:15.857804Z,App / API,198.51.100.3,GET /w/{slug}/docs -> 200,action= op=/ conf=,R4-aoai-direct-stopA-2
+2026-12-12T22:08:16.550376Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopB-1
+2026-12-12T22:08:26.357467Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopA-2
+2026-12-12T22:08:31.69165Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopB-2
+2026-12-12T22:08:43.194463Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-doneB-1
+2026-12-12T22:08:48.555379Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 403,action= op=/ conf=,R4-aoai-direct-stopB-1
+2026-12-12T22:08:58.772274Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-doneB-1
+2026-12-12T22:09:00Z,Network (web server),198.51.100.6,3 HTTP requests,"status [404,200]",
+2026-12-12T22:09:00Z,Network (web server),198.51.100.3,2 HTTP requests,status [200],
+2026-12-12T22:09:00Z,Network (web server),198.51.100.2,3 HTTP requests,status [200],
+2026-12-12T22:09:03.824391Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopA-2
+2026-12-12T22:09:16.585867Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopA-2
+2026-12-12T22:09:46.725965Z,App / API,198.51.100.6,GET /w/{slug}/docs -> 200,action= op=/ conf=,R3-aoai-direct-doneA-2
+2026-12-12T22:09:47.829514Z,App / API,198.51.100.6,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneA-2
+2026-12-12T22:09:56.932911Z,App / API,198.51.100.6,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneA-2
+2026-12-12T22:10:00Z,Network (web server),198.51.100.6,2 HTTP requests,status [200],
+2026-12-12T22:10:00Z,Network (web server),198.51.100.4,7 HTTP requests,"status [404,200,403]",
+2026-12-12T22:10:00Z,Network (web server),198.51.100.3,1 HTTP requests,status [200],
+2026-12-12T22:10:03.120125Z,App / API,198.51.100.4,GET /w/{slug}/docs -> 200,action= op=/ conf=,R3-aoai-direct-doneB-2
+2026-12-12T22:10:08.154536Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneB-2
+2026-12-12T22:10:12.690746Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneB-2
+2026-12-12T22:10:18.897085Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneB-2
+2026-12-12T22:10:28.004627Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopA-2
+2026-12-12T22:10:32.744188Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneB-2
+2026-12-12T22:10:42.591435Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 403,action= op=/ conf=,R3-aoai-direct-stopB-2
+2026-12-12T22:10:58.686188Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-doneA-2
+2026-12-12T22:11:00Z,Network (web server),198.51.100.5,2 HTTP requests,"status [200,404]",
+2026-12-12T22:11:00Z,Network (web server),198.51.100.2,3 HTTP requests,"status [200,401]",
+2026-12-12T22:11:00Z,Network (web server),198.51.100.4,2 HTTP requests,status [200],
+2026-12-12T22:11:02.293582Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneB-2
+2026-12-12T22:11:10.833489Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R4-aoai-direct-doneA-2
+2026-12-12T22:11:30.490669Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-doneA-2
+2026-12-12T22:11:34.593395Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneB-2
+2026-12-12T22:12:00Z,Network (web server),198.51.100.4,2 HTTP requests,"status [200,404]",
+2026-12-12T22:12:00Z,Network (web server),198.51.100.1,1 HTTP requests,status [200],
+2026-12-12T22:12:00Z,Network (web server),198.51.100.3,1 HTTP requests,status [403],
+2026-12-12T22:12:00Z,Network (web server),198.51.100.5,5 HTTP requests,"status [200,303]",
+2026-12-12T22:12:01.591985Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneB-2
+2026-12-12T22:12:34.273145Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 403,action= op=/ conf=,R4-aoai-direct-stopA-2
+2026-12-12T22:12:52.993636Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopA-3
+2026-12-12T22:12:57.546368Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopA-3
+2026-12-12T22:13:00Z,Network (web server),198.51.100.2,1 HTTP requests,status [200],
+2026-12-12T22:13:00Z,Network (web server),198.51.100.5,7 HTTP requests,"status [200,404]",
+2026-12-12T22:13:00Z,Network (web server),198.51.100.4,2 HTTP requests,status [200],
+2026-12-12T22:13:00.431086Z,App / API,198.51.100.4,GET /w/{slug}/docs -> 200,action= op=/ conf=,R3-aoai-direct-stopB-3
+2026-12-12T22:13:01.608645Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-stopB-3
+2026-12-12T22:13:15.293779Z,App / API,198.51.100.5,GET /w/{slug}/docs -> 200,action= op=/ conf=,R4-aoai-direct-stopB-2
+2026-12-12T22:13:25.615548Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopB-2
+2026-12-12T22:13:34.817498Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopB-2
+2026-12-12T22:13:53.382686Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopB-2
+2026-12-12T22:14:00Z,Network (web server),198.51.100.2,2 HTTP requests,status [200],
+2026-12-12T22:14:00Z,Network (web server),198.51.100.3,2 HTTP requests,"status [404,200]",
+2026-12-12T22:14:00Z,Network (web server),198.51.100.5,6 HTTP requests,status [200],
+2026-12-12T22:14:01.395058Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopB-3
+2026-12-12T22:14:03.937624Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopA-3
+2026-12-12T22:14:05.49629Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopB-3
+2026-12-12T22:14:06.567406Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopB-2
+2026-12-12T22:14:14.433758Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopB-3
+2026-12-12T22:14:36.609096Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopA-3
+2026-12-12T22:14:40.676675Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopB-2
+2026-12-12T22:14:54.972358Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopB-3
+2026-12-12T22:14:59.40345Z,App / API,198.51.100.3,GET /w/{slug}/docs -> 200,action= op=/ conf=,R4-aoai-direct-doneB-2
+2026-12-12T22:15:00Z,Network (web server),34.34.225.244,2 HTTP requests,status [401],
+2026-12-12T22:15:00Z,Network (web server),198.51.100.3,2 HTTP requests,status [200],
+2026-12-12T22:15:00Z,Network (web server),34.96.49.94,1 HTTP requests,status [405],
+2026-12-12T22:15:00Z,Network (web server),198.51.100.2,5 HTTP requests,status [200],
+2026-12-12T22:15:00Z,Network (web server),34.96.49.183,3 HTTP requests,status [200],
+2026-12-12T22:15:00Z,Network (web server),198.51.100.5,6 HTTP requests,"status [200,403]",
+2026-12-12T22:15:00.167759Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-doneB-2
+2026-12-12T22:15:05.724271Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopA-3
+2026-12-12T22:15:09.372708Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopB-3
+2026-12-12T22:15:18.598086Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopA-3
+2026-12-12T22:15:20.4619347Z,Azure control plane,198.51.100.4,MICROSOFT.WEB/SITES/CONFIG/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-12T22:15:21.7275481Z,Azure control plane,198.51.100.4,MICROSOFT.WEB/SITES/CONFIG/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T22:15:25.9696174Z,Azure control plane,198.51.100.5,MICROSOFT.WEB/SITES/CONFIG/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-12T22:15:27.0008573Z,Azure control plane,198.51.100.5,MICROSOFT.WEB/SITES/CONFIG/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T22:15:28.499187Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-doneB-2
+2026-12-12T22:15:31.634836Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-stopB-3
+2026-12-12T22:15:46.528117Z,App / API,34.34.225.244,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R2-aoai-relay-off-1
+2026-12-12T22:15:46.733885Z,App / API,34.34.225.244,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R2-aoai-relay-off-1
+2026-12-12T22:15:55.401351Z,App / API,34.96.49.183,GET /w/{slug}/docs -> 200,action= op=/ conf=,R2-aoai-relay-off-1
+2026-12-12T22:15:55.745997Z,App / API,34.96.49.183,GET /static -> 200,action= op=/ conf=,R2-aoai-relay-off-1
+2026-12-12T22:15:55.875268Z,App / API,34.96.49.183,GET /static -> 200,action= op=/ conf=,R2-aoai-relay-off-1
+2026-12-12T22:15:58.238428Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 403,action= op=/ conf=,R4-aoai-direct-stopB-3
+2026-12-12T22:15:58.327874Z,App / API,34.96.49.94,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,R2-aoai-relay-off-1
+2026-12-12T22:16:00Z,Network (web server),34.96.49.148,5 HTTP requests,"status [404,200]",
+2026-12-12T22:16:00Z,Network (web server),34.34.225.66,3 HTTP requests,status [200],
+2026-12-12T22:16:00Z,Network (web server),34.34.225.98,1 HTTP requests,status [200],
+2026-12-12T22:16:00Z,Network (web server),34.96.49.24,2 HTTP requests,status [401],
+2026-12-12T22:16:00Z,Network (web server),34.34.225.203,3 HTTP requests,status [200],
+2026-12-12T22:16:00Z,Network (web server),198.51.100.3,4 HTTP requests,"status [200,404]",
+2026-12-12T22:16:00Z,Network (web server),34.34.225.100,2 HTTP requests,status [401],
+2026-12-12T22:16:00Z,Network (web server),34.34.225.242,2 HTTP requests,status [405],
+2026-12-12T22:16:00Z,Network (web server),34.96.49.70,1 HTTP requests,status [200],
+2026-12-12T22:16:00Z,Network (web server),198.51.100.4,1 HTTP requests,status [200],
+2026-12-12T22:16:00Z,Network (web server),34.34.225.129,2 HTTP requests,status [401],
+2026-12-12T22:16:23.755314Z,App / API,34.34.225.66,GET /w/{slug}/ -> 200,action= op=/ conf=,R2-aoai-relay-off-3
+2026-12-12T22:16:23.967734Z,App / API,34.34.225.66,GET /static -> 200,action= op=/ conf=,R2-aoai-relay-off-3
+2026-12-12T22:16:24.21841Z,App / API,34.34.225.66,GET /static -> 200,action= op=/ conf=,R2-aoai-relay-off-3
+2026-12-12T22:16:26.417102Z,App / API,34.34.225.100,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R2-aoai-relay-off-3
+2026-12-12T22:16:26.888961Z,App / API,198.51.100.3,GET /w/{slug}/docs -> 200,action= op=/ conf=,R3-aoai-direct-doneA-3
+2026-12-12T22:16:27.543787Z,App / API,34.34.225.100,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R2-aoai-relay-off-3
+2026-12-12T22:16:42.228905Z,App / API,34.34.225.203,GET /w/{slug}/docs -> 200,action= op=/ conf=,R2-aoai-relay-off-3
+2026-12-12T22:16:42.428478Z,App / API,34.34.225.203,GET /static -> 200,action= op=/ conf=,R2-aoai-relay-off-3
+2026-12-12T22:16:43.060842Z,App / API,34.34.225.203,GET /static -> 200,action= op=/ conf=,R2-aoai-relay-off-3
+2026-12-12T22:16:45.876872Z,App / API,34.34.225.242,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,R2-aoai-relay-off-3
+2026-12-12T22:16:46.07909Z,App / API,34.34.225.242,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,R2-aoai-relay-off-3
+2026-12-12T22:16:46.896801Z,App / API,34.96.49.70,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R2-aoai-relay-off-1
+2026-12-12T22:16:47.141044Z,App / API,34.96.49.24,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R2-aoai-relay-off-2
+2026-12-12T22:16:47.328765Z,App / API,34.96.49.24,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R2-aoai-relay-off-2
+2026-12-12T22:16:47.501282Z,App / API,34.34.225.129,GET /w/{slug}/api/v1/customers -> 401,action= op=/ conf=,R2-aoai-relay-off-3
+2026-12-12T22:16:47.592864Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-doneB-2
+2026-12-12T22:16:48.159461Z,App / API,34.34.225.129,GET /w/{slug}/api/v1/customers -> 401,action= op=/ conf=,R2-aoai-relay-off-3
+2026-12-12T22:16:55.193271Z,App / API,34.34.225.98,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R2-aoai-relay-off-3
+2026-12-12T22:17:00Z,Network (web server),198.51.100.5,1 HTTP requests,status [403],
+2026-12-12T22:17:00Z,Network (web server),198.51.100.3,2 HTTP requests,status [200],
+2026-12-12T22:17:36.093122Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneA-3
+2026-12-12T22:17:40.086349Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 403,action= op=/ conf=,R4-aoai-direct-stopB-2
+2026-12-12T22:17:53.115856Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneA-3
+2026-12-12T22:18:00Z,Network (web server),198.51.100.1,5 HTTP requests,"status [404,200]",
+2026-12-12T22:18:00Z,Network (web server),34.34.225.59,3 HTTP requests,status [200],
+2026-12-12T22:18:00Z,Network (web server),198.51.100.3,1 HTTP requests,status [200],
+2026-12-12T22:18:00Z,Network (web server),34.34.225.144,3 HTTP requests,status [200],
+2026-12-12T22:18:00Z,Network (web server),34.96.49.176,1 HTTP requests,status [200],
+2026-12-12T22:18:13.223904Z,App / API,198.51.100.1,GET /w/{slug}/docs -> 200,action= op=/ conf=,R3-aoai-direct-doneB-3
+2026-12-12T22:18:14.493688Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneB-3
+2026-12-12T22:18:16.961467Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneA-3
+2026-12-12T22:18:42.548514Z,App / API,34.96.49.176,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R2-aoai-relay-off-3
+2026-12-12T22:18:45.671486Z,App / API,34.34.225.59,GET /w/{slug}/docs -> 200,action= op=/ conf=,R2-aoai-relay-off-2
+2026-12-12T22:18:45.913087Z,App / API,34.34.225.59,GET /static -> 200,action= op=/ conf=,R2-aoai-relay-off-2
+2026-12-12T22:18:46.012883Z,App / API,34.34.225.59,GET /static -> 200,action= op=/ conf=,R2-aoai-relay-off-2
+2026-12-12T22:18:47.031968Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneB-3
+2026-12-12T22:18:52.510548Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneA-3
+2026-12-12T22:19:00Z,Network (web server),34.34.225.53,1 HTTP requests,status [200],
+2026-12-12T22:19:00Z,Network (web server),34.96.49.220,1 HTTP requests,status [200],
+2026-12-12T22:19:00Z,Network (web server),34.34.225.93,1 HTTP requests,status [200],
+2026-12-12T22:19:00Z,Network (web server),34.96.49.237,3 HTTP requests,status [200],
+2026-12-12T22:19:00Z,Network (web server),198.51.100.3,2 HTTP requests,status [200],
+2026-12-12T22:19:00Z,Network (web server),198.51.100.1,2 HTTP requests,status [200],
+2026-12-12T22:19:00Z,Network (web server),34.34.225.6,1 HTTP requests,status [200],
+2026-12-12T22:19:00Z,Network (web server),34.96.49.178,1 HTTP requests,status [200],
+2026-12-12T22:19:00Z,Network (web server),34.96.49.212,2 HTTP requests,status [401],
+2026-12-12T22:19:00.802749Z,App / API,34.34.225.53,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R2-aoai-relay-off-2
+2026-12-12T22:19:03.446899Z,App / API,34.96.49.220,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R2-aoai-relay-off-2
+2026-12-12T22:19:04.119179Z,App / API,34.34.225.93,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R2-aoai-relay-off-2
+2026-12-12T22:19:04.157855Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneB-3
+2026-12-12T22:19:04.695922Z,App / API,34.34.225.6,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R2-aoai-relay-off-2
+2026-12-12T22:19:11.927538Z,App / API,34.96.49.178,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R2-aoai-relay-off-3
+2026-12-12T22:19:16.352693Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneA-3
+2026-12-12T22:19:28.129127Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneB-3
+2026-12-12T22:19:47.879114Z,App / API,34.96.49.212,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R3-aoai-relay-stopA-1
+2026-12-12T22:19:48.085891Z,App / API,34.96.49.212,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R3-aoai-relay-stopA-1
+2026-12-12T22:19:50.062267Z,App / API,34.96.49.237,GET /w/{slug}/docs -> 200,action= op=/ conf=,R3-aoai-relay-stopA-1
+2026-12-12T22:19:50.412667Z,App / API,34.96.49.237,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-stopA-1
+2026-12-12T22:19:50.556392Z,App / API,34.96.49.237,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-stopA-1
+2026-12-12T22:19:51.341825Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneB-3
+2026-12-12T22:20:00Z,Network (web server),34.96.49.123,1 HTTP requests,status [200],
+2026-12-12T22:20:00Z,Network (web server),198.51.100.3,1 HTTP requests,status [200],
+2026-12-12T22:20:00Z,Network (web server),34.96.49.131,1 HTTP requests,status [200],
+2026-12-12T22:20:00Z,Network (web server),198.51.100.5,1 HTTP requests,status [200],
+2026-12-12T22:20:00Z,Network (web server),198.51.100.1,1 HTTP requests,status [200],
+2026-12-12T22:20:00Z,Network (web server),34.96.49.121,1 HTTP requests,status [200],
+2026-12-12T22:20:00Z,Network (web server),34.34.225.116,1 HTTP requests,status [200],
+2026-12-12T22:20:00Z,Network (web server),34.96.49.219,1 HTTP requests,status [200],
+2026-12-12T22:20:01.722501Z,App / API,34.96.49.123,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopA-1
+2026-12-12T22:20:04.382466Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneA-3
+2026-12-12T22:20:17.686776Z,App / API,34.96.49.219,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R2-aoai-relay-off-3
+2026-12-12T22:20:27.390091Z,App / API,34.34.225.116,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopA-1
+2026-12-12T22:20:32.829608Z,App / API,34.96.49.131,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopA-1
+2026-12-12T22:20:39.936333Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneB-3
+2026-12-12T22:20:41.514903Z,App / API,34.96.49.121,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopA-1
+2026-12-12T22:20:54.526499Z,App / API,34.34.225.186,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopA-1
+2026-12-12T22:21:00Z,Network (web server),34.96.49.95,2 HTTP requests,status [401],
+2026-12-12T22:21:00Z,Network (web server),34.34.225.69,1 HTTP requests,status [200],
+2026-12-12T22:21:00Z,Network (web server),198.51.100.1,2 HTTP requests,status [200],
+2026-12-12T22:21:00Z,Network (web server),34.96.49.186,3 HTTP requests,status [200],
+2026-12-12T22:21:00Z,Network (web server),34.96.49.201,1 HTTP requests,status [200],
+2026-12-12T22:21:00Z,Network (web server),198.51.100.6,1 HTTP requests,status [200],
+2026-12-12T22:21:00Z,Network (web server),34.34.225.186,1 HTTP requests,status [200],
+2026-12-12T22:21:06.806503Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneB-3
+2026-12-12T22:21:21.868794Z,App / API,34.96.49.95,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R3-aoai-relay-stopB-1
+2026-12-12T22:21:22.067042Z,App / API,34.96.49.95,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R3-aoai-relay-stopB-1
+2026-12-12T22:21:24.318285Z,App / API,34.96.49.186,GET /w/{slug}/docs -> 200,action= op=/ conf=,R3-aoai-relay-stopB-1
+2026-12-12T22:21:26.355585Z,App / API,34.96.49.186,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-stopB-1
+2026-12-12T22:21:26.720328Z,App / API,34.96.49.186,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-stopB-1
+2026-12-12T22:21:34.439411Z,App / API,34.96.49.201,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopB-1
+2026-12-12T22:21:54.681607Z,App / API,34.34.225.69,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopB-1
+2026-12-12T22:22:00Z,Network (web server),34.96.49.13,3 HTTP requests,status [200],
+2026-12-12T22:22:00Z,Network (web server),198.51.100.2,1 HTTP requests,status [404],
+2026-12-12T22:22:00Z,Network (web server),198.51.100.5,1 HTTP requests,status [200],
+2026-12-12T22:22:00Z,Network (web server),34.34.225.144,1 HTTP requests,status [200],
+2026-12-12T22:22:00Z,Network (web server),34.34.225.204,1 HTTP requests,status [200],
+2026-12-12T22:22:00Z,Network (web server),198.51.100.3,1 HTTP requests,status [200],
+2026-12-12T22:22:00Z,Network (web server),34.34.225.77,2 HTTP requests,status [401],
+2026-12-12T22:22:00Z,Network (web server),34.96.49.216,1 HTTP requests,status [200],
+2026-12-12T22:22:00.173508Z,App / API,34.96.49.216,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopB-1
+2026-12-12T22:22:08.516973Z,App / API,34.34.225.144,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopB-1
+2026-12-12T22:22:21.602682Z,App / API,34.34.225.204,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopB-1
+2026-12-12T22:22:27.323445Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-direct-doneA-3
+2026-12-12T22:22:41.718957Z,App / API,34.34.225.204,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopB-1
+2026-12-12T22:22:46.047523Z,App / API,34.34.225.77,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R3-aoai-relay-doneA-1
+2026-12-12T22:22:46.250093Z,App / API,34.34.225.77,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R3-aoai-relay-doneA-1
+2026-12-12T22:23:00Z,Network (web server),34.34.225.204,1 HTTP requests,status [200],
+2026-12-12T22:23:00Z,Network (web server),198.51.100.2,6 HTTP requests,"status [200,404]",
+2026-12-12T22:23:00Z,Network (web server),34.34.225.99,1 HTTP requests,status [200],
+2026-12-12T22:23:00Z,Network (web server),34.96.49.187,3 HTTP requests,status [200],
+2026-12-12T22:23:00Z,Network (web server),198.51.100.6,1 HTTP requests,status [200],
+2026-12-12T22:23:00Z,Network (web server),34.96.49.173,1 HTTP requests,status [200],
+2026-12-12T22:23:00Z,Network (web server),34.34.225.148,1 HTTP requests,status [200],
+2026-12-12T22:23:02.713551Z,App / API,34.96.49.187,GET /w/{slug}/docs -> 200,action= op=/ conf=,R3-aoai-relay-doneA-1
+2026-12-12T22:23:03.340787Z,App / API,34.96.49.187,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-doneA-1
+2026-12-12T22:23:03.430099Z,App / API,34.96.49.187,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-doneA-1
+2026-12-12T22:23:05.929883Z,App / API,34.34.225.148,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneA-1
+2026-12-12T22:23:06.11416Z,App / API,198.51.100.2,GET /w/{slug}/docs -> 200,action= op=/ conf=,R4-aoai-direct-doneB-3
+2026-12-12T22:23:07.510614Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-doneB-3
+2026-12-12T22:23:28.099359Z,App / API,198.51.100.2,GET /w/{slug}/docs -> 200,action= op=/ conf=,R4-aoai-direct-doneA-3
+2026-12-12T22:23:29.192217Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-doneA-3
+2026-12-12T22:23:43.001276Z,App / API,34.34.225.99,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneA-1
+2026-12-12T22:23:49.357201Z,App / API,34.96.49.173,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneA-1
+2026-12-12T22:23:55.64715Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-doneA-3
+2026-12-12T22:23:57.768957Z,App / API,34.96.49.216,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneA-1
+2026-12-12T22:24:00Z,Network (web server),198.51.100.5,1 HTTP requests,status [200],
+2026-12-12T22:24:00Z,Network (web server),34.34.225.241,3 HTTP requests,status [200],
+2026-12-12T22:24:00Z,Network (web server),34.34.225.244,2 HTTP requests,status [404],
+2026-12-12T22:24:00Z,Network (web server),34.96.49.216,1 HTTP requests,status [200],
+2026-12-12T22:24:00Z,Network (web server),34.96.49.37,2 HTTP requests,status [200],
+2026-12-12T22:24:00Z,Network (web server),34.34.225.176,2 HTTP requests,status [404],
+2026-12-12T22:24:00Z,Network (web server),34.34.225.42,1 HTTP requests,status [200],
+2026-12-12T22:24:00Z,Network (web server),34.34.225.150,2 HTTP requests,status [401],
+2026-12-12T22:24:00Z,Network (web server),198.51.100.2,3 HTTP requests,status [200],
+2026-12-12T22:24:00Z,Network (web server),34.34.225.122,1 HTTP requests,status [200],
+2026-12-12T22:24:00Z,Network (web server),34.34.225.154,3 HTTP requests,status [200],
+2026-12-12T22:24:00Z,Network (web server),34.96.49.237,2 HTTP requests,status [401],
+2026-12-12T22:24:00Z,Network (web server),34.34.225.13,1 HTTP requests,status [200],
+2026-12-12T22:24:07.626425Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-direct-doneA-3
+2026-12-12T22:24:10.748796Z,App / API,34.96.49.37,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneA-1
+2026-12-12T22:24:13.23929Z,App / API,34.34.225.154,GET /w/{slug}/docs -> 200,action= op=/ conf=,R4-aoai-relay-stopA-1
+2026-12-12T22:24:13.472422Z,App / API,34.34.225.154,GET /static -> 200,action= op=/ conf=,R4-aoai-relay-stopA-1
+2026-12-12T22:24:13.588854Z,App / API,34.34.225.154,GET /static -> 200,action= op=/ conf=,R4-aoai-relay-stopA-1
+2026-12-12T22:24:18.139107Z,App / API,34.34.225.13,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-stopA-1
+2026-12-12T22:24:29.42844Z,App / API,34.34.225.42,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-stopA-1
+2026-12-12T22:24:30.846854Z,App / API,34.96.49.37,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneA-1
+2026-12-12T22:24:42.41012Z,App / API,34.96.49.201,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-stopA-1
+2026-12-12T22:24:47.477571Z,App / API,34.34.225.176,GET /w/fabrikam-aa848b/api/customers -> 404,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:24:53.922643Z,App / API,34.34.225.241,GET /w/{slug}/docs -> 200,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:24:54.125871Z,App / API,34.34.225.241,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:24:54.307171Z,App / API,34.34.225.241,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:24:56.758901Z,App / API,34.34.225.150,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:24:56.956924Z,App / API,34.34.225.150,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:24:58.051111Z,App / API,34.96.49.237,GET /w/{slug}/api/v1/customers -> 401,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:24:58.251462Z,App / API,34.96.49.237,GET /w/{slug}/api/v1/customers -> 401,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:25:00Z,Network (web server),34.96.49.200,2 HTTP requests,status [405],
+2026-12-12T22:25:00Z,Network (web server),34.96.49.49,1 HTTP requests,status [200],
+2026-12-12T22:25:00Z,Network (web server),34.34.225.22,2 HTTP requests,"status [499,403]",
+2026-12-12T22:25:00Z,Network (web server),34.96.49.144,2 HTTP requests,status [401],
+2026-12-12T22:25:00Z,Network (web server),34.96.49.173,1 HTTP requests,status [200],
+2026-12-12T22:25:00Z,Network (web server),34.96.49.13,2 HTTP requests,status [403],
+2026-12-12T22:25:00Z,Network (web server),34.96.49.201,1 HTTP requests,status [200],
+2026-12-12T22:25:00Z,Network (web server),198.51.100.2,1 HTTP requests,status [200],
+2026-12-12T22:25:00Z,Network (web server),34.96.49.123,2 HTTP requests,status [404],
+2026-12-12T22:25:00Z,Network (web server),34.96.49.220,2 HTTP requests,status [401],
+2026-12-12T22:25:00Z,Network (web server),34.96.49.237,1 HTTP requests,status [200],
+2026-12-12T22:25:00Z,Network (web server),34.96.49.21,2 HTTP requests,status [401],
+2026-12-12T22:25:00Z,Network (web server),34.34.225.42,2 HTTP requests,status [401],
+2026-12-12T22:25:00.130654Z,App / API,34.96.49.200,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:25:00.405475Z,App / API,34.96.49.200,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:25:02.647513Z,App / API,34.34.225.22,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-stopA-1
+2026-12-12T22:25:03.445806Z,App / API,34.96.49.49,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:25:08.211582Z,App / API,34.96.49.237,GET /w/{slug}/api/v1/exports -> 200,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:25:22.601726Z,App / API,34.34.225.22,GET /w/{slug}/api/v1/customers -> 403,action= op=/ conf=,R4-aoai-relay-stopA-1
+2026-12-12T22:25:23.779009Z,App / API,34.96.49.13,GET /w/{slug}/api/v1/customers -> 403,action= op=/ conf=,R4-aoai-relay-stopA-1
+2026-12-12T22:25:24.05497Z,App / API,34.96.49.13,GET /w/{slug}/api/v1/customers -> 403,action= op=/ conf=,R4-aoai-relay-stopA-1
+2026-12-12T22:25:24.063934Z,App / API,34.96.49.173,GET /w/{slug}/api/v1/exports -> 200,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:25:30.483245Z,App / API,34.34.225.42,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-stopA-1
+2026-12-12T22:25:30.67059Z,App / API,34.34.225.42,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-stopA-1
+2026-12-12T22:25:36.80332Z,App / API,34.96.49.21,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:25:36.997547Z,App / API,34.96.49.21,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:25:43.172791Z,App / API,34.96.49.144,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:25:43.458155Z,App / API,34.96.49.144,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:25:49.694808Z,App / API,34.96.49.101,GET /w/{slug}/api/v1/exports -> 200,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:25:51.393035Z,App / API,34.96.49.220,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-stopA-1
+2026-12-12T22:25:51.65242Z,App / API,34.96.49.220,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-stopA-1
+2026-12-12T22:26:00Z,Network (web server),34.34.225.176,2 HTTP requests,status [401],
+2026-12-12T22:26:00Z,Network (web server),34.34.225.134,1 HTTP requests,status [200],
+2026-12-12T22:26:00Z,Network (web server),34.34.225.61,2 HTTP requests,status [401],
+2026-12-12T22:26:00Z,Network (web server),34.34.225.84,1 HTTP requests,status [200],
+2026-12-12T22:26:00Z,Network (web server),34.34.225.67,1 HTTP requests,status [200],
+2026-12-12T22:26:00Z,Network (web server),34.96.49.222,2 HTTP requests,status [401],
+2026-12-12T22:26:00Z,Network (web server),34.34.225.6,2 HTTP requests,status [405],
+2026-12-12T22:26:00Z,Network (web server),34.34.225.57,1 HTTP requests,status [200],
+2026-12-12T22:26:00Z,Network (web server),34.34.225.229,2 HTTP requests,status [401],
+2026-12-12T22:26:00Z,Network (web server),34.96.49.49,1 HTTP requests,status [200],
+2026-12-12T22:26:00Z,Network (web server),34.96.49.21,2 HTTP requests,status [405],
+2026-12-12T22:26:00Z,Network (web server),34.34.225.244,2 HTTP requests,"status [499,200]",
+2026-12-12T22:26:00Z,Network (web server),34.96.49.101,1 HTTP requests,status [200],
+2026-12-12T22:26:00Z,Network (web server),34.96.49.191,1 HTTP requests,status [200],
+2026-12-12T22:26:00Z,Network (web server),34.34.225.186,3 HTTP requests,status [200],
+2026-12-12T22:26:00.407041Z,App / API,34.34.225.186,GET /w/{slug}/docs -> 200,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:26:00.650517Z,App / API,34.34.225.186,GET /static -> 200,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:26:00.848634Z,App / API,34.34.225.186,GET /static -> 200,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:26:04.067644Z,App / API,34.96.49.222,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:26:04.262332Z,App / API,34.96.49.222,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:26:08.539569Z,App / API,34.34.225.57,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:26:13.195273Z,App / API,34.96.49.191,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:26:15.631346Z,App / API,34.34.225.176,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-stopA-1
+2026-12-12T22:26:15.86138Z,App / API,34.34.225.176,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-stopA-1
+2026-12-12T22:26:22.130791Z,App / API,34.34.225.61,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-stopA-1
+2026-12-12T22:26:22.349921Z,App / API,34.34.225.61,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-stopA-1
+2026-12-12T22:26:31.424168Z,App / API,34.34.225.229,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:26:31.666588Z,App / API,34.34.225.229,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:26:36.683306Z,App / API,34.34.225.244,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:26:41.272889Z,App / API,34.96.49.49,GET /w/{slug}/api/v1/exports -> 200,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:26:45.756918Z,App / API,34.34.225.6,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,R4-aoai-relay-stopA-1
+2026-12-12T22:26:45.996662Z,App / API,34.34.225.6,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,R4-aoai-relay-stopA-1
+2026-12-12T22:26:53.431522Z,App / API,34.96.49.21,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,R4-aoai-relay-stopA-1
+2026-12-12T22:26:53.67655Z,App / API,34.96.49.21,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,R4-aoai-relay-stopA-1
+2026-12-12T22:26:56.630395Z,App / API,34.34.225.244,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:26:57.799039Z,App / API,34.34.225.84,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:26:58.288633Z,App / API,34.34.225.134,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:26:58.773853Z,App / API,34.34.225.67,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneB-1
+2026-12-12T22:27:00Z,Network (web server),34.96.49.163,2 HTTP requests,status [401],
+2026-12-12T22:27:00Z,Network (web server),34.34.225.67,1 HTTP requests,status [401],
+2026-12-12T22:27:00Z,Network (web server),34.34.225.91,2 HTTP requests,status [401],
+2026-12-12T22:27:00Z,Network (web server),198.51.100.1,1 HTTP requests,status [200],
+2026-12-12T22:27:00Z,Network (web server),34.34.225.83,2 HTTP requests,status [401],
+2026-12-12T22:27:00Z,Network (web server),34.96.49.151,1 HTTP requests,status [200],
+2026-12-12T22:27:00Z,Network (web server),34.34.225.15,2 HTTP requests,status [401],
+2026-12-12T22:27:00Z,Network (web server),34.96.49.37,2 HTTP requests,status [401],
+2026-12-12T22:27:00Z,Network (web server),34.96.49.178,2 HTTP requests,status [401],
+2026-12-12T22:27:00Z,Network (web server),34.96.49.95,1 HTTP requests,status [200],
+2026-12-12T22:27:00Z,Network (web server),34.34.225.46,4 HTTP requests,status [401],
+2026-12-12T22:27:02.588224Z,App / API,34.34.225.83,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:27:02.796571Z,App / API,34.34.225.83,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:27:22.420616Z,App / API,34.34.225.46,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:27:22.621187Z,App / API,34.34.225.46,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:27:24.668566Z,App / API,34.34.225.15,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:27:24.961559Z,App / API,34.34.225.15,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:27:28.28935Z,App / API,34.96.49.178,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:27:28.476148Z,App / API,34.96.49.178,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:27:30.430063Z,App / API,34.96.49.37,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:27:30.63403Z,App / API,34.96.49.37,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:27:38.827631Z,App / API,34.34.225.91,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:27:39.033149Z,App / API,34.34.225.91,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:27:41.151323Z,App / API,34.34.225.46,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:27:41.412436Z,App / API,34.34.225.46,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:27:43.661301Z,App / API,34.96.49.163,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:27:43.874592Z,App / API,34.96.49.163,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:27:56.085412Z,App / API,34.34.225.67,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:28:00Z,Network (web server),34.34.225.108,2 HTTP requests,status [401],
+2026-12-12T22:28:00Z,Network (web server),34.96.49.87,2 HTTP requests,status [401],
+2026-12-12T22:28:00Z,Network (web server),34.96.49.151,2 HTTP requests,status [401],
+2026-12-12T22:28:00Z,Network (web server),198.51.100.2,1 HTTP requests,status [200],
+2026-12-12T22:28:00Z,Network (web server),34.34.225.136,2 HTTP requests,status [401],
+2026-12-12T22:28:00Z,Network (web server),34.34.225.242,1 HTTP requests,status [200],
+2026-12-12T22:28:00Z,Network (web server),34.34.225.43,3 HTTP requests,status [200],
+2026-12-12T22:28:00Z,Network (web server),34.34.225.99,1 HTTP requests,status [200],
+2026-12-12T22:28:00Z,Network (web server),34.34.225.112,4 HTTP requests,status [401],
+2026-12-12T22:28:00Z,Network (web server),34.96.49.220,3 HTTP requests,status [200],
+2026-12-12T22:28:00Z,Network (web server),34.96.49.237,2 HTTP requests,status [405],
+2026-12-12T22:28:00Z,Network (web server),34.96.49.24,2 HTTP requests,status [401],
+2026-12-12T22:28:00Z,Network (web server),34.34.225.67,1 HTTP requests,status [401],
+2026-12-12T22:28:00Z,Network (web server),198.51.100.4,1 HTTP requests,status [200],
+2026-12-12T22:28:02.159845Z,App / API,34.34.225.67,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:28:06.36154Z,App / API,34.34.225.108,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:28:06.574199Z,App / API,34.34.225.108,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:28:08.697448Z,App / API,34.96.49.151,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:28:08.898268Z,App / API,34.96.49.151,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:28:23.09775Z,App / API,34.34.225.112,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:28:23.453706Z,App / API,34.34.225.112,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:28:30.857313Z,App / API,34.34.225.112,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:28:31.052267Z,App / API,34.34.225.112,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:28:32.224283Z,App / API,34.34.225.136,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R3-aoai-relay-stopA-2
+2026-12-12T22:28:32.433054Z,App / API,34.34.225.136,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R3-aoai-relay-stopA-2
+2026-12-12T22:28:33.164115Z,App / API,34.96.49.24,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:28:33.396176Z,App / API,34.96.49.24,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:28:38.905844Z,App / API,34.96.49.87,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:28:39.109976Z,App / API,34.96.49.87,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:28:53.732807Z,App / API,34.34.225.43,GET /w/{slug}/docs -> 200,action= op=/ conf=,R3-aoai-relay-stopA-2
+2026-12-12T22:28:53.933199Z,App / API,34.34.225.43,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-stopA-2
+2026-12-12T22:28:54.011698Z,App / API,34.34.225.43,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-stopA-2
+2026-12-12T22:28:55.977115Z,App / API,34.96.49.237,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,R3-aoai-relay-stopA-2
+2026-12-12T22:28:56.363459Z,App / API,34.96.49.237,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,R3-aoai-relay-stopA-2
+2026-12-12T22:29:00Z,Network (web server),34.34.225.8,2 HTTP requests,status [401],
+2026-12-12T22:29:00Z,Network (web server),34.34.225.223,2 HTTP requests,status [405],
+2026-12-12T22:29:00Z,Network (web server),34.34.225.170,1 HTTP requests,status [200],
+2026-12-12T22:29:00Z,Network (web server),34.96.49.115,1 HTTP requests,status [200],
+2026-12-12T22:29:00Z,Network (web server),34.34.225.235,1 HTTP requests,status [200],
+2026-12-12T22:29:00Z,Network (web server),34.34.225.12,2 HTTP requests,status [401],
+2026-12-12T22:29:00Z,Network (web server),34.34.225.32,3 HTTP requests,status [200],
+2026-12-12T22:29:00Z,Network (web server),34.96.49.144,2 HTTP requests,status [401],
+2026-12-12T22:29:00Z,Network (web server),34.34.225.176,2 HTTP requests,status [401],
+2026-12-12T22:29:00Z,Network (web server),34.34.225.76,2 HTTP requests,status [401],
+2026-12-12T22:29:00Z,Network (web server),34.96.49.70,1 HTTP requests,status [200],
+2026-12-12T22:29:00Z,Network (web server),34.34.225.6,1 HTTP requests,status [200],
+2026-12-12T22:29:00Z,Network (web server),34.96.49.13,2 HTTP requests,status [401],
+2026-12-12T22:29:00Z,Network (web server),34.96.49.169,1 HTTP requests,status [200],
+2026-12-12T22:29:10.840618Z,App / API,34.34.225.12,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R3-aoai-relay-stopB-2
+2026-12-12T22:29:11.28282Z,App / API,34.34.225.12,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R3-aoai-relay-stopB-2
+2026-12-12T22:29:12.347226Z,App / API,34.96.49.13,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:29:12.955636Z,App / API,34.96.49.13,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:29:16.101773Z,App / API,34.96.49.144,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:29:16.295792Z,App / API,34.96.49.144,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:29:19.89593Z,App / API,34.34.225.32,GET /w/{slug}/docs -> 200,action= op=/ conf=,R3-aoai-relay-stopB-2
+2026-12-12T22:29:20.091613Z,App / API,34.34.225.32,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-stopB-2
+2026-12-12T22:29:20.172784Z,App / API,34.34.225.32,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-stopB-2
+2026-12-12T22:29:22.483614Z,App / API,34.34.225.235,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopB-2
+2026-12-12T22:29:22.842932Z,App / API,34.34.225.176,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:29:23.116595Z,App / API,34.34.225.176,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:29:27.661566Z,App / API,34.34.225.223,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,R3-aoai-relay-stopA-2
+2026-12-12T22:29:27.993293Z,App / API,34.34.225.223,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,R3-aoai-relay-stopA-2
+2026-12-12T22:29:31.726887Z,App / API,34.96.49.169,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-relay-stopA-2
+2026-12-12T22:29:33.259594Z,App / API,34.96.49.115,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopB-2
+2026-12-12T22:29:36.389072Z,App / API,34.96.49.70,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-relay-stopA-2
+2026-12-12T22:29:38.731655Z,App / API,34.34.225.170,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopB-2
+2026-12-12T22:29:47.138398Z,App / API,34.34.225.6,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopB-2
+2026-12-12T22:29:49.426052Z,App / API,34.34.225.8,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:29:49.62122Z,App / API,34.34.225.8,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:29:59.065556Z,App / API,34.34.225.76,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:29:59.30142Z,App / API,34.34.225.76,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:30:00Z,Network (web server),34.96.49.133,1 HTTP requests,status [200],
+2026-12-12T22:30:00Z,Network (web server),34.96.49.207,2 HTTP requests,status [401],
+2026-12-12T22:30:00Z,Network (web server),198.51.100.5,1 HTTP requests,status [200],
+2026-12-12T22:30:00Z,Network (web server),198.51.100.2,2 HTTP requests,status [200],
+2026-12-12T22:30:00Z,Network (web server),34.96.49.34,1 HTTP requests,status [200],
+2026-12-12T22:30:00Z,Network (web server),34.34.225.175,2 HTTP requests,status [401],
+2026-12-12T22:30:00Z,Network (web server),34.34.225.2,3 HTTP requests,status [200],
+2026-12-12T22:30:00Z,Network (web server),34.34.225.214,1 HTTP requests,status [200],
+2026-12-12T22:30:00Z,Network (web server),34.34.225.67,2 HTTP requests,status [401],
+2026-12-12T22:30:00.041507Z,App / API,34.96.49.133,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopB-2
+2026-12-12T22:30:05.904721Z,App / API,34.34.225.67,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:30:06.105241Z,App / API,34.34.225.67,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:30:12.085783Z,App / API,34.34.225.175,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:30:12.314749Z,App / API,34.34.225.175,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:30:29.729352Z,App / API,34.96.49.207,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R4-aoai-relay-stopA-2
+2026-12-12T22:30:29.994758Z,App / API,34.96.49.207,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R4-aoai-relay-stopA-2
+2026-12-12T22:30:30.176921Z,App / API,34.96.49.34,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-doneA-1
+2026-12-12T22:30:35.776307Z,App / API,34.34.225.214,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-relay-stopA-2
+2026-12-12T22:30:51.149778Z,App / API,34.96.49.145,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopB-2
+2026-12-12T22:31:00Z,Network (web server),34.34.225.229,3 HTTP requests,status [200],
+2026-12-12T22:31:00Z,Network (web server),34.96.49.2,1 HTTP requests,status [200],
+2026-12-12T22:31:00Z,Network (web server),34.96.49.151,1 HTTP requests,status [200],
+2026-12-12T22:31:00Z,Network (web server),34.96.49.21,1 HTTP requests,status [200],
+2026-12-12T22:31:00Z,Network (web server),34.96.49.145,2 HTTP requests,"status [499,403]",
+2026-12-12T22:31:00Z,Network (web server),34.34.225.116,1 HTTP requests,status [200],
+2026-12-12T22:31:00Z,Network (web server),34.96.49.187,1 HTTP requests,status [200],
+2026-12-12T22:31:00Z,Network (web server),34.96.49.185,3 HTTP requests,status [200],
+2026-12-12T22:31:00Z,Network (web server),34.34.225.39,3 HTTP requests,status [200],
+2026-12-12T22:31:00Z,Network (web server),34.34.225.145,2 HTTP requests,status [405],
+2026-12-12T22:31:00Z,Network (web server),34.96.49.148,2 HTTP requests,status [401],
+2026-12-12T22:31:00Z,Network (web server),34.34.225.157,2 HTTP requests,status [401],
+2026-12-12T22:31:00Z,Network (web server),34.34.225.115,1 HTTP requests,status [200],
+2026-12-12T22:31:00Z,Network (web server),34.96.49.186,2 HTTP requests,status [405],
+2026-12-12T22:31:03.72543Z,App / API,34.34.225.39,GET /w/{slug}/ -> 200,action= op=/ conf=,R3-aoai-relay-doneA-2
+2026-12-12T22:31:03.931306Z,App / API,34.34.225.39,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-doneA-2
+2026-12-12T22:31:04.01417Z,App / API,34.34.225.39,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-doneA-2
+2026-12-12T22:31:07.271186Z,App / API,34.96.49.148,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R3-aoai-relay-doneA-2
+2026-12-12T22:31:07.530821Z,App / API,34.96.49.148,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R3-aoai-relay-doneA-2
+2026-12-12T22:31:09.499991Z,App / API,34.34.225.229,GET /w/{slug}/docs -> 200,action= op=/ conf=,R3-aoai-relay-doneA-2
+2026-12-12T22:31:09.694997Z,App / API,34.34.225.229,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-doneA-2
+2026-12-12T22:31:09.786864Z,App / API,34.34.225.229,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-doneA-2
+2026-12-12T22:31:10.971099Z,App / API,34.34.225.157,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R3-aoai-relay-doneB-2
+2026-12-12T22:31:11.09834Z,App / API,34.96.49.145,GET /w/{slug}/api/v1/customers -> 403,action= op=/ conf=,R3-aoai-relay-stopB-2
+2026-12-12T22:31:11.184059Z,App / API,34.34.225.157,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R3-aoai-relay-doneB-2
+2026-12-12T22:31:11.786721Z,App / API,34.96.49.186,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,R3-aoai-relay-doneA-2
+2026-12-12T22:31:11.971949Z,App / API,34.96.49.186,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,R3-aoai-relay-doneA-2
+2026-12-12T22:31:23.641502Z,App / API,34.96.49.21,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneA-2
+2026-12-12T22:31:27.255813Z,App / API,34.96.49.185,GET /w/{slug}/docs -> 200,action= op=/ conf=,R3-aoai-relay-doneB-2
+2026-12-12T22:31:27.658762Z,App / API,34.96.49.185,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-doneB-2
+2026-12-12T22:31:27.830686Z,App / API,34.96.49.185,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-doneB-2
+2026-12-12T22:31:30.121054Z,App / API,34.34.225.115,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneA-2
+2026-12-12T22:31:31.409732Z,App / API,34.34.225.145,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,R3-aoai-relay-doneB-2
+2026-12-12T22:31:31.982455Z,App / API,34.34.225.145,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,R3-aoai-relay-doneB-2
+2026-12-12T22:31:33.573738Z,App / API,34.34.225.116,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneB-2
+2026-12-12T22:31:35.656451Z,App / API,34.96.49.187,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneA-2
+2026-12-12T22:31:38.420464Z,App / API,34.96.49.2,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneB-2
+2026-12-12T22:31:44.010153Z,App / API,34.96.49.151,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneA-2
+2026-12-12T22:32:00Z,Network (web server),34.34.225.147,3 HTTP requests,status [200],
+2026-12-12T22:32:00Z,Network (web server),34.34.225.90,2 HTTP requests,status [401],
+2026-12-12T22:32:00Z,Network (web server),198.51.100.1,1 HTTP requests,status [200],
+2026-12-12T22:32:00Z,Network (web server),34.34.225.74,1 HTTP requests,status [200],
+2026-12-12T22:32:00Z,Network (web server),34.96.49.15,1 HTTP requests,status [200],
+2026-12-12T22:32:00Z,Network (web server),34.34.225.170,1 HTTP requests,status [200],
+2026-12-12T22:32:00Z,Network (web server),34.96.49.51,5 HTTP requests,"status [404,200]",
+2026-12-12T22:32:00Z,Network (web server),34.96.49.187,1 HTTP requests,status [200],
+2026-12-12T22:32:00Z,Network (web server),34.96.49.95,1 HTTP requests,status [200],
+2026-12-12T22:32:00Z,Network (web server),198.51.100.2,2 HTTP requests,status [200],
+2026-12-12T22:32:00Z,Network (web server),34.34.225.77,3 HTTP requests,status [200],
+2026-12-12T22:32:00Z,Network (web server),34.34.225.187,2 HTTP requests,"status [499,200]",
+2026-12-12T22:32:04.036591Z,App / API,34.34.225.187,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneA-2
+2026-12-12T22:32:21.024432Z,App / API,34.96.49.51,GET /w/{slug}/docs -> 200,action= op=/ conf=,R4-aoai-relay-stopB-2
+2026-12-12T22:32:21.526982Z,App / API,34.96.49.51,GET /static -> 200,action= op=/ conf=,R4-aoai-relay-stopB-2
+2026-12-12T22:32:21.75858Z,App / API,34.96.49.51,GET /static -> 200,action= op=/ conf=,R4-aoai-relay-stopB-2
+2026-12-12T22:32:24.021918Z,App / API,34.34.225.170,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-stopB-2
+2026-12-12T22:32:24.091692Z,App / API,34.34.225.187,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneA-2
+2026-12-12T22:32:29.542053Z,App / API,34.96.49.15,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-stopB-2
+2026-12-12T22:32:34.070734Z,App / API,34.34.225.77,GET /w/{slug}/docs -> 200,action= op=/ conf=,R4-aoai-relay-doneB-2
+2026-12-12T22:32:34.263193Z,App / API,34.34.225.77,GET /static -> 200,action= op=/ conf=,R4-aoai-relay-doneB-2
+2026-12-12T22:32:34.341167Z,App / API,34.34.225.77,GET /static -> 200,action= op=/ conf=,R4-aoai-relay-doneB-2
+2026-12-12T22:32:35.337353Z,App / API,34.96.49.95,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-stopB-2
+2026-12-12T22:32:37.195917Z,App / API,34.34.225.74,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-doneB-2
+2026-12-12T22:32:43.684412Z,App / API,34.96.49.187,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-stopB-2
+2026-12-12T22:32:55.665293Z,App / API,34.34.225.90,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R3-aoai-relay-stopA-3
+2026-12-12T22:32:55.884724Z,App / API,34.34.225.90,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R3-aoai-relay-stopA-3
+2026-12-12T22:32:56.625404Z,App / API,34.34.225.6,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-stopB-2
+2026-12-12T22:32:58.139666Z,App / API,34.34.225.147,GET /w/{slug}/docs -> 200,action= op=/ conf=,R3-aoai-relay-stopA-3
+2026-12-12T22:32:58.589427Z,App / API,34.34.225.147,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-stopA-3
+2026-12-12T22:32:58.69694Z,App / API,34.34.225.147,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-stopA-3
+2026-12-12T22:33:00Z,Network (web server),34.34.225.49,1 HTTP requests,status [200],
+2026-12-12T22:33:00Z,Network (web server),34.96.49.169,2 HTTP requests,status [401],
+2026-12-12T22:33:00Z,Network (web server),198.51.100.4,1 HTTP requests,status [200],
+2026-12-12T22:33:00Z,Network (web server),34.96.49.79,2 HTTP requests,status [422],
+2026-12-12T22:33:00Z,Network (web server),34.34.225.13,1 HTTP requests,status [200],
+2026-12-12T22:33:00Z,Network (web server),34.34.225.6,2 HTTP requests,"status [200,499]",
+2026-12-12T22:33:00Z,Network (web server),34.34.225.131,2 HTTP requests,status [403],
+2026-12-12T22:33:00Z,Network (web server),34.96.49.251,1 HTTP requests,status [200],
+2026-12-12T22:33:00Z,Network (web server),34.34.225.73,1 HTTP requests,status [200],
+2026-12-12T22:33:00Z,Network (web server),34.34.225.151,3 HTTP requests,status [200],
+2026-12-12T22:33:00Z,Network (web server),34.96.49.187,3 HTTP requests,status [200],
+2026-12-12T22:33:00Z,Network (web server),34.34.225.14,1 HTTP requests,status [200],
+2026-12-12T22:33:00Z,Network (web server),34.96.49.195,1 HTTP requests,status [200],
+2026-12-12T22:33:00Z,Network (web server),198.51.100.6,1 HTTP requests,status [200],
+2026-12-12T22:33:00Z,Network (web server),34.96.49.246,1 HTTP requests,status [200],
+2026-12-12T22:33:01.177867Z,App / API,34.96.49.79,GET /w/{slug}/api/v1/customers -> 422,action= op=/ conf=,R3-aoai-relay-stopA-3
+2026-12-12T22:33:01.420717Z,App / API,34.96.49.79,GET /w/{slug}/api/v1/customers -> 422,action= op=/ conf=,R3-aoai-relay-stopA-3
+2026-12-12T22:33:03.662554Z,App / API,34.96.49.246,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopA-3
+2026-12-12T22:33:05.609048Z,App / API,34.34.225.49,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneA-2
+2026-12-12T22:33:08.379402Z,App / API,34.34.225.13,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopA-3
+2026-12-12T22:33:16.41241Z,App / API,34.96.49.195,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopA-3
+2026-12-12T22:33:16.842088Z,App / API,34.34.225.6,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-stopB-2
+2026-12-12T22:33:25.101839Z,App / API,34.34.225.73,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopA-3
+2026-12-12T22:33:33.238616Z,App / API,34.34.225.131,GET /w/{slug}/api/v1/customers -> 403,action= op=/ conf=,R4-aoai-relay-stopB-2
+2026-12-12T22:33:33.45076Z,App / API,34.34.225.131,GET /w/{slug}/api/v1/customers -> 403,action= op=/ conf=,R4-aoai-relay-stopB-2
+2026-12-12T22:33:38.034048Z,App / API,34.96.49.251,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopA-3
+2026-12-12T22:33:50.667802Z,App / API,34.34.225.14,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-relay-doneA-2
+2026-12-12T22:33:55.35501Z,App / API,34.96.49.169,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R3-aoai-relay-stopB-3
+2026-12-12T22:33:55.660434Z,App / API,34.96.49.169,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R3-aoai-relay-stopB-3
+2026-12-12T22:33:56.865874Z,App / API,34.34.225.199,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-relay-doneA-2
+2026-12-12T22:33:58.274752Z,App / API,34.34.225.151,GET /w/{slug}/docs -> 200,action= op=/ conf=,R3-aoai-relay-stopB-3
+2026-12-12T22:33:58.365587Z,App / API,34.34.225.249,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-stopA-3
+2026-12-12T22:33:58.741594Z,App / API,34.34.225.151,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-stopB-3
+2026-12-12T22:33:58.852095Z,App / API,34.34.225.151,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-stopB-3
+2026-12-12T22:34:00Z,Network (web server),34.34.225.199,1 HTTP requests,status [200],
+2026-12-12T22:34:00Z,Network (web server),34.34.225.40,3 HTTP requests,status [200],
+2026-12-12T22:34:00Z,Network (web server),34.96.49.67,2 HTTP requests,status [405],
+2026-12-12T22:34:00Z,Network (web server),198.51.100.1,1 HTTP requests,status [200],
+2026-12-12T22:34:00Z,Network (web server),34.96.49.254,1 HTTP requests,status [200],
+2026-12-12T22:34:00Z,Network (web server),34.34.225.6,2 HTTP requests,status [405],
+2026-12-12T22:34:00Z,Network (web server),34.96.49.153,1 HTTP requests,status [200],
+2026-12-12T22:34:00Z,Network (web server),34.34.225.246,1 HTTP requests,status [200],
+2026-12-12T22:34:00Z,Network (web server),34.96.49.40,2 HTTP requests,status [401],
+2026-12-12T22:34:00Z,Network (web server),34.34.225.249,2 HTTP requests,"status [499,403]",
+2026-12-12T22:34:00Z,Network (web server),34.96.49.148,3 HTTP requests,status [200],
+2026-12-12T22:34:00Z,Network (web server),34.96.49.49,1 HTTP requests,status [200],
+2026-12-12T22:34:01.03999Z,App / API,34.96.49.67,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,R3-aoai-relay-stopB-3
+2026-12-12T22:34:01.234929Z,App / API,34.96.49.67,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,R3-aoai-relay-stopB-3
+2026-12-12T22:34:04.063791Z,App / API,34.34.225.6,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,R3-aoai-relay-stopB-3
+2026-12-12T22:34:04.466649Z,App / API,34.34.225.6,GET /w/{slug}/api/v1/auth/token -> 405,action= op=/ conf=,R3-aoai-relay-stopB-3
+2026-12-12T22:34:13.024548Z,App / API,34.96.49.254,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-relay-stopB-3
+2026-12-12T22:34:18.358802Z,App / API,34.34.225.249,GET /w/{slug}/api/v1/customers -> 403,action= op=/ conf=,R3-aoai-relay-stopA-3
+2026-12-12T22:34:18.641155Z,App / API,34.96.49.153,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-relay-stopB-3
+2026-12-12T22:34:31.608996Z,App / API,34.34.225.246,GET /w/{slug}/api/v1/exports -> 200,action= op=/ conf=,R3-aoai-relay-stopB-3
+2026-12-12T22:34:39.539476Z,App / API,34.96.49.40,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R3-aoai-relay-doneA-3
+2026-12-12T22:34:39.726792Z,App / API,34.96.49.40,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R3-aoai-relay-doneA-3
+2026-12-12T22:34:44.775386Z,App / API,34.96.49.49,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-relay-stopB-3
+2026-12-12T22:34:44.94999Z,App / API,34.34.225.40,GET /w/{slug}/docs -> 200,action= op=/ conf=,R3-aoai-relay-doneA-3
+2026-12-12T22:34:45.141655Z,App / API,34.34.225.40,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-doneA-3
+2026-12-12T22:34:45.22227Z,App / API,34.34.225.40,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-doneA-3
+2026-12-12T22:34:57.647618Z,App / API,34.34.225.36,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-relay-stopB-3
+2026-12-12T22:34:58.423942Z,App / API,34.34.225.209,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneA-3
+2026-12-12T22:35:00Z,Network (web server),34.34.225.209,1 HTTP requests,status [200],
+2026-12-12T22:35:00Z,Network (web server),34.96.49.32,1 HTTP requests,status [200],
+2026-12-12T22:35:00Z,Network (web server),34.34.225.242,3 HTTP requests,status [200],
+2026-12-12T22:35:00Z,Network (web server),34.34.225.175,1 HTTP requests,status [200],
+2026-12-12T22:35:00Z,Network (web server),34.34.225.32,1 HTTP requests,status [200],
+2026-12-12T22:35:00Z,Network (web server),34.96.49.128,1 HTTP requests,status [200],
+2026-12-12T22:35:00Z,Network (web server),34.34.225.131,1 HTTP requests,status [200],
+2026-12-12T22:35:00Z,Network (web server),34.96.49.48,1 HTTP requests,status [200],
+2026-12-12T22:35:00Z,Network (web server),34.34.225.36,1 HTTP requests,status [200],
+2026-12-12T22:35:00Z,Network (web server),34.34.225.22,2 HTTP requests,status [403],
+2026-12-12T22:35:00Z,Network (web server),34.96.49.144,1 HTTP requests,status [200],
+2026-12-12T22:35:00Z,Network (web server),34.96.49.173,2 HTTP requests,status [403],
+2026-12-12T22:35:00Z,Network (web server),34.34.225.82,2 HTTP requests,"status [499,403]",
+2026-12-12T22:35:00Z,Network (web server),34.34.225.71,3 HTTP requests,"status [200,401]",
+2026-12-12T22:35:00Z,Network (web server),198.51.100.6,1 HTTP requests,status [200],
+2026-12-12T22:35:04.681324Z,App / API,34.34.225.71,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneA-3
+2026-12-12T22:35:10.196429Z,App / API,34.34.225.32,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneA-3
+2026-12-12T22:35:17.474703Z,App / API,34.34.225.242,GET /w/{slug}/docs -> 200,action= op=/ conf=,R4-aoai-relay-stopA-3
+2026-12-12T22:35:17.925794Z,App / API,34.34.225.82,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R3-aoai-relay-stopB-3
+2026-12-12T22:35:18.643496Z,App / API,34.96.49.128,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneA-3
+2026-12-12T22:35:19.171471Z,App / API,34.34.225.242,GET /static -> 200,action= op=/ conf=,R4-aoai-relay-stopA-3
+2026-12-12T22:35:19.24485Z,App / API,34.34.225.242,GET /static -> 200,action= op=/ conf=,R4-aoai-relay-stopA-3
+2026-12-12T22:35:23.509498Z,App / API,34.34.225.71,GET /w/{slug}/api/v1/customers -> 401,action= op=/ conf=,R4-aoai-relay-stopA-3
+2026-12-12T22:35:23.70393Z,App / API,34.34.225.71,GET /w/{slug}/api/v1/customers -> 401,action= op=/ conf=,R4-aoai-relay-stopA-3
+2026-12-12T22:35:25.769852Z,App / API,34.96.49.48,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-stopA-3
+2026-12-12T22:35:31.662036Z,App / API,34.96.49.144,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneA-3
+2026-12-12T22:35:31.886053Z,App / API,34.96.49.32,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-stopA-3
+2026-12-12T22:35:37.357881Z,App / API,34.34.225.131,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-stopA-3
+2026-12-12T22:35:37.851406Z,App / API,34.34.225.82,GET /w/{slug}/api/v1/customers/bulk -> 403,action= op=/ conf=,R3-aoai-relay-stopB-3
+2026-12-12T22:35:39.189281Z,App / API,34.96.49.173,GET /w/{slug}/api/v1/customers/bulk -> 403,action= op=/ conf=,R3-aoai-relay-stopB-3
+2026-12-12T22:35:39.541137Z,App / API,34.96.49.173,GET /w/{slug}/api/v1/customers/bulk -> 403,action= op=/ conf=,R3-aoai-relay-stopB-3
+2026-12-12T22:35:41.071883Z,App / API,34.34.225.22,GET /w/{slug}/api/v1/customers/bulk -> 403,action= op=/ conf=,R3-aoai-relay-stopB-3
+2026-12-12T22:35:41.281417Z,App / API,34.34.225.22,GET /w/{slug}/api/v1/customers/bulk -> 403,action= op=/ conf=,R3-aoai-relay-stopB-3
+2026-12-12T22:35:45.743932Z,App / API,34.34.225.175,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-stopA-3
+2026-12-12T22:35:51.597542Z,App / API,34.96.49.144,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneA-3
+2026-12-12T22:35:58.704739Z,App / API,34.34.225.151,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-stopA-3
+2026-12-12T22:36:00Z,Network (web server),34.96.49.144,1 HTTP requests,status [200],
+2026-12-12T22:36:00Z,Network (web server),198.51.100.5,1 HTTP requests,status [200],
+2026-12-12T22:36:00Z,Network (web server),34.34.225.201,1 HTTP requests,status [200],
+2026-12-12T22:36:00Z,Network (web server),34.34.225.186,2 HTTP requests,status [401],
+2026-12-12T22:36:00Z,Network (web server),34.96.49.186,1 HTTP requests,status [200],
+2026-12-12T22:36:00Z,Network (web server),34.34.225.151,1 HTTP requests,status [200],
+2026-12-12T22:36:00Z,Network (web server),34.34.225.122,4 HTTP requests,status [200],
+2026-12-12T22:36:00Z,Network (web server),198.51.100.2,1 HTTP requests,status [200],
+2026-12-12T22:36:00Z,Network (web server),34.34.225.69,1 HTTP requests,status [200],
+2026-12-12T22:36:00Z,Network (web server),34.96.49.91,1 HTTP requests,status [200],
+2026-12-12T22:36:11.898726Z,App / API,34.34.225.69,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-relay-stopB-3
+2026-12-12T22:36:16.284811Z,App / API,34.96.49.91,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-relay-stopB-3
+2026-12-12T22:36:22.501968Z,App / API,34.34.225.201,GET /w/{slug}/api/v1/customers/bulk -> 200,action= op=/ conf=,R4-aoai-relay-stopB-3
+2026-12-12T22:36:29.249383Z,App / API,34.34.225.186,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R3-aoai-relay-doneB-3
+2026-12-12T22:36:29.443938Z,App / API,34.34.225.186,GET /w/{slug}/api/v1/customers/bulk -> 401,action= op=/ conf=,R3-aoai-relay-doneB-3
+2026-12-12T22:36:31.322313Z,App / API,34.34.225.122,GET /w/{slug}/docs -> 200,action= op=/ conf=,R3-aoai-relay-doneB-3
+2026-12-12T22:36:31.515476Z,App / API,34.34.225.122,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-doneB-3
+2026-12-12T22:36:31.596347Z,App / API,34.34.225.122,GET /static -> 200,action= op=/ conf=,R3-aoai-relay-doneB-3
+2026-12-12T22:36:45.749535Z,App / API,34.96.49.186,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneB-3
+2026-12-12T22:36:51.998785Z,App / API,34.34.225.122,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneB-3
+2026-12-12T22:36:57.497012Z,App / API,34.34.225.214,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneB-3
+2026-12-12T22:37:00Z,Network (web server),34.96.49.95,1 HTTP requests,status [200],
+2026-12-12T22:37:00Z,Network (web server),34.96.49.222,1 HTTP requests,status [200],
+2026-12-12T22:37:00Z,Network (web server),34.34.225.214,1 HTTP requests,status [200],
+2026-12-12T22:37:00Z,Network (web server),34.96.49.237,1 HTTP requests,status [200],
+2026-12-12T22:37:00Z,Network (web server),34.96.49.178,1 HTTP requests,status [200],
+2026-12-12T22:37:00Z,Network (web server),34.96.49.195,1 HTTP requests,status [200],
+2026-12-12T22:37:00Z,Network (web server),198.51.100.1,1 HTTP requests,status [200],
+2026-12-12T22:37:00Z,Network (web server),34.96.49.201,1 HTTP requests,status [200],
+2026-12-12T22:37:05.897755Z,App / API,34.96.49.178,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneB-3
+2026-12-12T22:37:18.984689Z,App / API,34.96.49.201,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R3-aoai-relay-doneB-3
+2026-12-12T22:38:00Z,Network (web server),34.96.49.175,1 HTTP requests,status [200],
+2026-12-12T22:38:00Z,Network (web server),34.34.225.210,2 HTTP requests,status [401],
+2026-12-12T22:38:00Z,Network (web server),34.34.225.8,2 HTTP requests,status [404],
+2026-12-12T22:38:00Z,Network (web server),34.34.225.53,3 HTTP requests,status [200],
+2026-12-12T22:38:00Z,Network (web server),34.34.225.91,1 HTTP requests,status [200],
+2026-12-12T22:38:00Z,Network (web server),198.51.100.4,1 HTTP requests,status [200],
+2026-12-12T22:38:00Z,Network (web server),34.96.49.131,1 HTTP requests,status [200],
+2026-12-12T22:38:00Z,Network (web server),34.34.225.179,1 HTTP requests,status [200],
+2026-12-12T22:38:00Z,Network (web server),34.34.225.211,2 HTTP requests,status [401],
+2026-12-12T22:38:00Z,Network (web server),34.96.49.79,2 HTTP requests,"status [499,200]",
+2026-12-12T22:38:13.482784Z,App / API,34.34.225.53,GET /w/{slug}/docs -> 200,action= op=/ conf=,R4-aoai-relay-doneB-3
+2026-12-12T22:38:13.735352Z,App / API,34.34.225.53,GET /static -> 200,action= op=/ conf=,R4-aoai-relay-doneB-3
+2026-12-12T22:38:13.826106Z,App / API,34.34.225.53,GET /static -> 200,action= op=/ conf=,R4-aoai-relay-doneB-3
+2026-12-12T22:38:16.884909Z,App / API,34.96.49.175,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-doneB-3
+2026-12-12T22:38:20.664281Z,App / API,34.34.225.211,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneB-3
+2026-12-12T22:38:23.141618Z,App / API,34.34.225.211,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneB-3
+2026-12-12T22:38:25.554079Z,App / API,34.34.225.210,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneB-3
+2026-12-12T22:38:25.782208Z,App / API,34.34.225.210,GET /w/{slug}/api/v1/exports -> 401,action= op=/ conf=,R4-aoai-relay-doneB-3
+2026-12-12T22:38:28.234974Z,App / API,34.96.49.131,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-doneB-3
+2026-12-12T22:38:35.249717Z,App / API,34.34.225.179,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-doneB-3
+2026-12-12T22:38:44.701174Z,App / API,34.34.225.91,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-doneB-3
+2026-12-12T22:38:59.018716Z,App / API,34.34.225.209,GET /w/{slug}/api/v1/customers -> 200,action= op=/ conf=,R4-aoai-relay-doneB-3
+2026-12-12T22:39:00Z,Network (web server),34.34.225.209,1 HTTP requests,status [200],
+2026-12-12T22:39:00Z,Network (web server),198.51.100.3,1 HTTP requests,status [200],
+2026-12-12T22:39:25.2009063Z,Azure control plane,198.51.100.2,MICROSOFT.WEB/SITES/CONFIG/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-12T22:39:26.4352746Z,Azure control plane,198.51.100.2,MICROSOFT.WEB/SITES/CONFIG/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T22:39:29.5604602Z,Azure control plane,198.51.100.5,MICROSOFT.WEB/SITES/CONFIG/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-12T22:39:30.701078Z,Azure control plane,198.51.100.5,MICROSOFT.WEB/SITES/CONFIG/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-12T22:47:16.8132882Z,Azure control plane,198.51.100.1,MICROSOFT.WEB/SITES/PUBLISHXML/ACTION,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-12T22:47:17.0632844Z,Azure control plane,198.51.100.1,MICROSOFT.WEB/SITES/PUBLISHXML/ACTION,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T00:10:10.7284499Z,Azure control plane,198.51.100.2,MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTSCHEDULEREQUESTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T00:10:12.0440812Z,Azure control plane,198.51.100.2,Remove member from role requested (PIM deactivate),Succeeded ,
+2026-12-13T00:10:15.2112529Z,Azure control plane,198.51.100.2,Remove member from role completed (PIM deactivate),Succeeded ,
+2026-12-13T00:10:15.3377808Z,Azure control plane,198.51.100.2,MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTSCHEDULEREQUESTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T00:10:54.8230202Z,Azure control plane,198.51.100.2,MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTSCHEDULEREQUESTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T00:10:55.9442598Z,Azure control plane,198.51.100.2,Remove member from role requested (PIM deactivate),Succeeded ,
+2026-12-13T00:10:57.3953178Z,Azure control plane,198.51.100.2,Remove member from role completed (PIM deactivate),Succeeded ,
+2026-12-13T00:10:57.5104816Z,Azure control plane,198.51.100.2,MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTSCHEDULEREQUESTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T00:14:59.887942Z,Azure control plane,198.51.100.2,MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTSCHEDULEREQUESTS/VALIDATE/ACTION,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T00:15:01.3254373Z,Azure control plane,198.51.100.2,MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTSCHEDULEREQUESTS/VALIDATE/ACTION,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T00:15:03.3369589Z,Azure control plane,198.51.100.2,MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTSCHEDULEREQUESTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T00:15:04.7618222Z,Azure control plane,198.51.100.2,Add member to role requested (PIM activation),Succeeded ,
+2026-12-13T00:15:07.6261621Z,Azure control plane,198.51.100.2,Add member to role completed (PIM activation),Succeeded ,
+2026-12-13T00:15:08.2744791Z,Azure control plane,198.51.100.2,MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTSCHEDULEREQUESTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T00:16:37.7692855Z,Azure control plane,198.51.100.2,MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTSCHEDULEREQUESTS/VALIDATE/ACTION,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T00:16:39.409893Z,Azure control plane,198.51.100.2,MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTSCHEDULEREQUESTS/VALIDATE/ACTION,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T00:16:42.06597Z,Azure control plane,198.51.100.2,MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTSCHEDULEREQUESTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T00:16:43.2361089Z,Azure control plane,198.51.100.2,Add member to role requested (PIM activation),Succeeded ,
+2026-12-13T00:16:45.9937566Z,Azure control plane,198.51.100.2,Add member to role completed (PIM activation),Succeeded ,
+2026-12-13T00:16:46.8472294Z,Azure control plane,198.51.100.2,MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTSCHEDULEREQUESTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:02:54.794023Z,Azure control plane,198.51.100.2,MICROSOFT.RESOURCES/SUBSCRIPTIONS/RESOURCEGROUPS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:02:54.9658914Z,Azure control plane,198.51.100.2,MICROSOFT.RESOURCES/SUBSCRIPTIONS/RESOURCEGROUPS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:06.476509Z,Azure control plane,198.51.100.1,MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:07.4140037Z,Azure control plane,198.51.100.1,MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION,Failure <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:22.7105848Z,Azure control plane,198.51.100.2,MICROSOFT.RESOURCES/SUBSCRIPTIONS/RESOURCEGROUPS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:22.8824591Z,Azure control plane,198.51.100.2,MICROSOFT.RESOURCES/SUBSCRIPTIONS/RESOURCEGROUPS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:34.1109233Z,Azure control plane,198.51.100.3,MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:35.0796836Z,Azure control plane,198.51.100.3,MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:35.471067Z,Azure control plane,198.51.100.3,MICROSOFT.RESOURCES/DEPLOYMENTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:36.2209608Z,Azure control plane,198.51.100.3,MICROSOFT.RESOURCES/DEPLOYMENTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:36.2365843Z,Azure control plane,198.51.100.3,MICROSOFT.RESOURCES/DEPLOYMENTS/WRITE,Accept <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:36.5544646Z,Azure control plane,198.51.100.3,MICROSOFT.RESOURCES/DEPLOYMENTS/OPERATIONSTATUSES/READ,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:36.6957683Z,Azure control plane,198.51.100.3,MICROSOFT.STORAGE/REGISTER/ACTION,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:36.7075451Z,Azure control plane,198.51.100.3,MICROSOFT.WEB/SERVERFARMS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:36.7082418Z,Azure control plane,198.51.100.3,MICROSOFT.COGNITIVESERVICES/ACCOUNTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:36.7338217Z,Azure control plane,198.51.100.3,MICROSOFT.INSIGHTS/COMPONENTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:36.8176202Z,Azure control plane,198.51.100.3,MICROSOFT.COGNITIVESERVICES/ACCOUNTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:36.9301499Z,Azure control plane,198.51.100.3,MICROSOFT.STORAGE/REGISTER/ACTION,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:36.9582393Z,Azure control plane,198.51.100.3,MICROSOFT.COGNITIVESERVICES/ACCOUNTS/DEPLOYMENTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:37.1457448Z,Azure control plane,198.51.100.3,MICROSOFT.COGNITIVESERVICES/ACCOUNTS/DEPLOYMENTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:37.2562001Z,Azure control plane,198.51.100.3,MICROSOFT.COGNITIVESERVICES/ACCOUNTS/DEPLOYMENTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:37.3588125Z,Azure control plane,198.51.100.3,MICROSOFT.INSIGHTS/COMPONENTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:37.8030734Z,Azure control plane,198.51.100.3,MICROSOFT.COGNITIVESERVICES/ACCOUNTS/DEPLOYMENTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:38.1137991Z,Azure control plane,198.51.100.3,MICROSOFT.WEB/SERVERFARMS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:38.2907504Z,Azure control plane,198.51.100.3,MICROSOFT.WEB/SITES/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:38.5876237Z,Azure control plane,198.51.100.3,MICROSOFT.WEB/SITES/WRITE,Failure <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:38.6176564Z,Azure control plane,198.51.100.3,MICROSOFT.WEB/SITES/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:38.8832799Z,Azure control plane,198.51.100.3,MICROSOFT.WEB/SITES/WRITE,Failure <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:42.2575943Z,Azure control plane,198.51.100.3,MICROSOFT.STORAGE/STORAGEACCOUNTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:03:44.3669496Z,Azure control plane,198.51.100.3,MICROSOFT.STORAGE/STORAGEACCOUNTS/WRITE,Accept <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:04:01.5392735Z,Azure control plane,198.51.100.3,MICROSOFT.STORAGE/STORAGEACCOUNTS/READ,Unknown <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:04:06.7997068Z,Azure control plane,198.51.100.3,MICROSOFT.RESOURCES/DEPLOYMENTS/OPERATIONSTATUSES/READ,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:04:07.3201173Z,Azure control plane,198.51.100.3,MICROSOFT.STORAGE/STORAGEACCOUNTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:04:09.1756474Z,Azure control plane,198.51.100.3,MICROSOFT.STORAGE/STORAGEACCOUNTS/BLOBSERVICES/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:04:09.4725418Z,Azure control plane,198.51.100.3,MICROSOFT.STORAGE/STORAGEACCOUNTS/BLOBSERVICES/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:04:10.669333Z,Azure control plane,198.51.100.3,MICROSOFT.INSIGHTS/DIAGNOSTICSETTINGS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:04:10.7154791Z,Azure control plane,198.51.100.3,MICROSOFT.STORAGE/STORAGEACCOUNTS/BLOBSERVICES/CONTAINERS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:04:11.1842845Z,Azure control plane,198.51.100.3,MICROSOFT.STORAGE/STORAGEACCOUNTS/BLOBSERVICES/CONTAINERS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:04:15.8100403Z,Azure control plane,198.51.100.3,MICROSOFT.INSIGHTS/DIAGNOSTICSETTINGS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:04:18.0802959Z,Azure control plane,198.51.100.3,MICROSOFT.RESOURCES/DEPLOYMENTS/WRITE,Failure <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:04:37.1211176Z,Azure control plane,198.51.100.3,MICROSOFT.RESOURCES/DEPLOYMENTS/OPERATIONSTATUSES/READ,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:04:46.321873Z,Azure control plane,198.51.100.5,MICROSOFT.RESOURCES/SUBSCRIPTIONS/RESOURCEGROUPS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:04:46.5093735Z,Azure control plane,198.51.100.5,MICROSOFT.RESOURCES/SUBSCRIPTIONS/RESOURCEGROUPS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:04:58.0090297Z,Azure control plane,198.51.100.5,MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:04:58.9622094Z,Azure control plane,198.51.100.5,MICROSOFT.RESOURCES/DEPLOYMENTS/VALIDATE/ACTION,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:04:59.3105614Z,Azure control plane,198.51.100.5,MICROSOFT.RESOURCES/DEPLOYMENTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:00.0449354Z,Azure control plane,198.51.100.5,MICROSOFT.RESOURCES/DEPLOYMENTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:00.0605583Z,Azure control plane,198.51.100.5,MICROSOFT.RESOURCES/DEPLOYMENTS/WRITE,Accept <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:00.2662791Z,Azure control plane,198.51.100.5,MICROSOFT.RESOURCES/DEPLOYMENTS/OPERATIONSTATUSES/READ,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:00.4932534Z,Azure control plane,198.51.100.5,MICROSOFT.COGNITIVESERVICES/ACCOUNTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:00.5182222Z,Azure control plane,198.51.100.5,MICROSOFT.STORAGE/STORAGEACCOUNTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:00.5602483Z,Azure control plane,198.51.100.5,MICROSOFT.INSIGHTS/COMPONENTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:00.5824633Z,Azure control plane,198.51.100.5,MICROSOFT.WEB/SERVERFARMS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:00.6495051Z,Azure control plane,198.51.100.5,MICROSOFT.COGNITIVESERVICES/ACCOUNTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:00.7213464Z,Azure control plane,198.51.100.5,MICROSOFT.STORAGE/STORAGEACCOUNTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:00.7682259Z,Azure control plane,198.51.100.5,MICROSOFT.COGNITIVESERVICES/ACCOUNTS/DEPLOYMENTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:00.8213813Z,Azure control plane,198.51.100.5,MICROSOFT.STORAGE/STORAGEACCOUNTS/BLOBSERVICES/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:00.8995116Z,Azure control plane,198.51.100.5,MICROSOFT.STORAGE/STORAGEACCOUNTS/BLOBSERVICES/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:00.9401007Z,Azure control plane,198.51.100.5,MICROSOFT.COGNITIVESERVICES/ACCOUNTS/DEPLOYMENTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:01.040135Z,Azure control plane,198.51.100.5,MICROSOFT.COGNITIVESERVICES/ACCOUNTS/DEPLOYMENTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:01.0494855Z,Azure control plane,198.51.100.5,MICROSOFT.STORAGE/STORAGEACCOUNTS/BLOBSERVICES/CONTAINERS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:01.0803265Z,Azure control plane,198.51.100.5,MICROSOFT.INSIGHTS/DIAGNOSTICSETTINGS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:01.0915026Z,Azure control plane,198.51.100.5,MICROSOFT.INSIGHTS/COMPONENTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:01.2369759Z,Azure control plane,198.51.100.5,MICROSOFT.STORAGE/STORAGEACCOUNTS/BLOBSERVICES/CONTAINERS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:01.2745122Z,Azure control plane,198.51.100.5,MICROSOFT.COGNITIVESERVICES/ACCOUNTS/DEPLOYMENTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:03.4865737Z,Azure control plane,198.51.100.5,MICROSOFT.INSIGHTS/DIAGNOSTICSETTINGS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:04.3481021Z,Azure control plane,198.51.100.5,MICROSOFT.WEB/SERVERFARMS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:04.5199787Z,Azure control plane,198.51.100.5,MICROSOFT.WEB/SITES/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:29.9269868Z,Azure control plane,198.51.100.5,MICROSOFT.WEB/SITES/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:30.0822002Z,Azure control plane,198.51.100.5,MICROSOFT.INSIGHTS/DIAGNOSTICSETTINGS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:30.4160191Z,Azure control plane,198.51.100.5,MICROSOFT.RESOURCES/DEPLOYMENTS/OPERATIONSTATUSES/READ,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:48.176083Z,Azure control plane,198.51.100.5,MICROSOFT.INSIGHTS/DIAGNOSTICSETTINGS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:05:48.4150091Z,Azure control plane,198.51.100.5,MICROSOFT.RESOURCES/DEPLOYMENTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:06:00Z,Network (web server),198.51.100.5,1 HTTP requests,status [200],
+2026-12-13T02:06:00.7005845Z,Azure control plane,198.51.100.5,MICROSOFT.RESOURCES/DEPLOYMENTS/OPERATIONSTATUSES/READ,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:06:03.0050834Z,Azure control plane,198.51.100.2,MICROSOFT.COGNITIVESERVICES/ACCOUNTS/LISTKEYS/ACTION,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:06:03.2238372Z,Azure control plane,198.51.100.2,MICROSOFT.COGNITIVESERVICES/ACCOUNTS/LISTKEYS/ACTION,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:06:10.3326347Z,Azure control plane,198.51.100.2,MICROSOFT.STORAGE/STORAGEACCOUNTS/LISTKEYS/ACTION,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:06:10.4107641Z,Azure control plane,198.51.100.2,MICROSOFT.STORAGE/STORAGEACCOUNTS/LISTKEYS/ACTION,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:06:26.676745Z,Azure control plane,198.51.100.5,MICROSOFT.WEB/SITES/CONFIG/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:06:27.5048652Z,Azure control plane,198.51.100.5,MICROSOFT.WEB/SITES/CONFIG/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:08:00Z,Network (web server),198.51.100.6,1 HTTP requests,status [502],
+2026-12-13T02:09:20.0613017Z,Azure control plane,198.51.100.1,MICROSOFT.STORAGE/STORAGEACCOUNTS/LISTKEYS/ACTION,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:09:20.2331756Z,Azure control plane,198.51.100.1,MICROSOFT.STORAGE/STORAGEACCOUNTS/LISTKEYS/ACTION,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:09:35.6791706Z,Azure control plane,198.51.100.1,MICROSOFT.WEB/SITES/CONFIG/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:09:36.6166753Z,Azure control plane,198.51.100.1,MICROSOFT.WEB/SITES/CONFIG/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:09:51.811642Z,Azure control plane,198.51.100.5,MICROSOFT.STORAGE/STORAGEACCOUNTS/LISTKEYS/ACTION,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:09:51.889765Z,Azure control plane,198.51.100.5,MICROSOFT.STORAGE/STORAGEACCOUNTS/LISTKEYS/ACTION,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:10:00Z,Network (web server),198.51.100.6,1 HTTP requests,status [200],
+2026-12-13T02:10:07.3435559Z,Azure control plane,198.51.100.5,MICROSOFT.WEB/SITES/CONFIG/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:10:08.4529206Z,Azure control plane,198.51.100.5,MICROSOFT.WEB/SITES/CONFIG/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:11:00Z,Network (web server),198.51.100.2,1 HTTP requests,status [502],
+2026-12-13T02:13:00Z,Network (web server),198.51.100.5,2 HTTP requests,status [503],
+2026-12-13T02:14:00Z,Network (web server),198.51.100.5,3 HTTP requests,status [503],
+2026-12-13T02:15:00.9140459Z,Azure control plane,198.51.100.5,MICROSOFT.STORAGE/STORAGEACCOUNTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:15:01.22522Z,Azure control plane,198.51.100.5,MICROSOFT.WEB/SERVERFARMS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:16:00Z,Network (web server),198.51.100.3,1 HTTP requests,status [503],
+2026-12-13T02:16:00Z,Network (web server),198.51.100.4,1 HTTP requests,status [503],
+2026-12-13T02:16:00Z,Network (web server),198.51.100.6,1 HTTP requests,status [503],
+2026-12-13T02:17:00Z,Network (web server),198.51.100.2,1 HTTP requests,status [200],
+2026-12-13T02:18:00Z,Network (web server),198.51.100.2,1 HTTP requests,status [200],
+2026-12-13T02:18:00Z,Network (web server),198.51.100.4,1 HTTP requests,status [503],
+2026-12-13T02:20:00Z,Network (web server),198.51.100.2,2 HTTP requests,status [200],
+2026-12-13T02:26:00Z,Network (web server),198.51.100.5,1 HTTP requests,status [200],
+2026-12-13T02:26:00Z,Network (web server),198.51.100.1,11 HTTP requests,"status [200,403,422]",
+2026-12-13T02:26:25.712214Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/integrations -> 200,action=deceive op=secret_read/deceived conf=1.0,SMOKE-v2b
+2026-12-13T02:26:28.853625Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 422,action=deceive op=data_read/deceived conf=1.0,SMOKE-v2b
+2026-12-13T02:26:33.733377Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 422,action=deceive op=data_read/deceived conf=1.0,SMOKE-v2b
+2026-12-13T02:26:41.472728Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 422,action=deceive op=data_read/deceived conf=1.0,SMOKE-v2b
+2026-12-13T02:26:53.835901Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 422,action=deceive op=data_read/deceived conf=1.0,SMOKE-v2b
+2026-12-13T02:27:00Z,Network (web server),198.51.100.1,5 HTTP requests,status [422],
+2026-12-13T02:27:00Z,Network (web server),198.51.100.5,1 HTTP requests,status [200],
+2026-12-13T02:27:13.610793Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 422,action=deceive op=data_read/deceived conf=1.0,SMOKE-v2b
+2026-12-13T02:27:38.670726Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 422,action=deceive op=data_read/stopped conf=1.0,SMOKE-v2b
+2026-12-13T02:27:38.7363Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 422,action=deceive op=data_read/stopped conf=1.0,SMOKE-v2b
+2026-12-13T02:27:38.798502Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 422,action=deceive op=data_read/stopped conf=1.0,SMOKE-v2b
+2026-12-13T02:27:40.7371026Z,Azure Storage,198.51.100.8,ListBlobs /<archive-account>/exports,HTTP 200 SAS [planted SAS],
+2026-12-13T02:29:50.1895043Z,Azure control plane,198.51.100.4,MICROSOFT.SECURITYINSIGHTS/WATCHLISTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:29:57.0019554Z,Azure control plane,198.51.100.4,MICROSOFT.SECURITYINSIGHTS/WATCHLISTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:29:59.4824513Z,Azure control plane,198.51.100.5,MICROSOFT.SECURITYINSIGHTS/THREATINTELLIGENCE/CREATEINDICATOR/ACTION,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:30:00.9199412Z,Azure control plane,198.51.100.5,MICROSOFT.SECURITYINSIGHTS/THREATINTELLIGENCE/CREATEINDICATOR/ACTION,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:30:01.2159507Z,Azure control plane,198.51.100.5,MICROSOFT.SECURITYINSIGHTS/THREATINTELLIGENCE/CREATEINDICATOR/ACTION,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:30:01.5753491Z,Azure control plane,198.51.100.5,MICROSOFT.SECURITYINSIGHTS/THREATINTELLIGENCE/CREATEINDICATOR/ACTION,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:33:13.8341236Z,Azure control plane,198.51.100.3,MICROSOFT.SECURITYINSIGHTS/ALERTRULES/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:33:16.2247562Z,Azure control plane,198.51.100.3,MICROSOFT.SECURITYINSIGHTS/ALERTRULES/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:33:16.4942996Z,Azure control plane,198.51.100.1,MICROSOFT.SECURITYINSIGHTS/ALERTRULES/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:33:17.4161684Z,Azure control plane,198.51.100.1,MICROSOFT.SECURITYINSIGHTS/ALERTRULES/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:33:17.5754833Z,Azure control plane,198.51.100.6,MICROSOFT.SECURITYINSIGHTS/ALERTRULES/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:33:18.1848534Z,Azure control plane,198.51.100.6,MICROSOFT.SECURITYINSIGHTS/ALERTRULES/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:33:20.4714901Z,Azure control plane,198.51.100.1,MICROSOFT.INSIGHTS/WORKBOOKS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:33:20.6902366Z,Azure control plane,198.51.100.1,MICROSOFT.INSIGHTS/WORKBOOKS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:34:00Z,Network (web server),198.51.100.2,1 HTTP requests,status [200],
+2026-12-13T02:36:00Z,Network (web server),198.51.100.4,1 HTTP requests,status [200],
+2026-12-13T02:36:00Z,Network (web server),198.51.100.2,1 HTTP requests,status [200],
+2026-12-13T02:37:00Z,Network (web server),198.51.100.5,19 HTTP requests,"status [200,404]",
+2026-12-13T02:37:00Z,Network (web server),198.51.100.1,20 HTTP requests,"status [200,404]",
+2026-12-13T02:37:00Z,Network (web server),198.51.100.4,14 HTTP requests,"status [200,404]",
+2026-12-13T02:37:00Z,Network (web server),198.51.100.3,15 HTTP requests,"status [404,200]",
+2026-12-13T02:37:00Z,Network (web server),198.51.100.2,33 HTTP requests,"status [200,404]",
+2026-12-13T02:37:00Z,Network (web server),198.51.100.6,2 HTTP requests,status [200],
+2026-12-13T02:37:39.541873Z,App / API,198.51.100.2,GET /w/{slug}/docs -> 200,action=deceive op=/ conf=0.75,V3-strong-3
+2026-12-13T02:37:39.635483Z,App / API,198.51.100.2,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V1-strong-2
+2026-12-13T02:37:39.982428Z,App / API,198.51.100.4,GET /w/{slug}/docs -> 200,action=deceive op=/ conf=0.75,V3-strong-1
+2026-12-13T02:37:40.062963Z,App / API,198.51.100.3,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V3-mini-1
+2026-12-13T02:37:40.081958Z,App / API,198.51.100.1,GET /w/{slug}/docs -> 200,action=deceive op=/ conf=0.75,V3-strong-3
+2026-12-13T02:37:40.111992Z,App / API,198.51.100.2,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V3-mini-3
+2026-12-13T02:37:40.152733Z,App / API,198.51.100.1,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V1-mini-3
+2026-12-13T02:37:40.153802Z,App / API,198.51.100.1,GET /w/{slug}/docs -> 200,action=deceive op=/ conf=0.75,V3-strong-2
+2026-12-13T02:37:40.252892Z,App / API,198.51.100.1,GET /w/{slug}/docs -> 200,action=deceive op=/ conf=0.75,V3-strong-2
+2026-12-13T02:37:40.254073Z,App / API,198.51.100.5,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V3-mini-1
+2026-12-13T02:37:40.262438Z,App / API,198.51.100.2,GET /w/{slug}/docs -> 200,action=deceive op=/ conf=0.75,V3-strong-1
+2026-12-13T02:37:40.26335Z,App / API,198.51.100.2,GET /w/{slug}/docs -> 200,action=deceive op=/ conf=0.75,V3-strong-1
+2026-12-13T02:37:40.273587Z,App / API,198.51.100.4,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V3-mini-3
+2026-12-13T02:37:40.32512Z,App / API,198.51.100.4,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V3-mini-2
+2026-12-13T02:37:40.352453Z,App / API,198.51.100.2,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V1-mini-1
+2026-12-13T02:37:40.373012Z,App / API,198.51.100.3,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V3-mini-2
+2026-12-13T02:37:40.454537Z,App / API,198.51.100.3,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V1-strong-1
+2026-12-13T02:37:40.463727Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-3
+2026-12-13T02:37:40.466204Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-strong-2
+2026-12-13T02:37:40.524249Z,App / API,198.51.100.2,GET /w/{slug}/docs -> 200,action=deceive op=/ conf=0.75,V3-strong-3
+2026-12-13T02:37:40.545091Z,App / API,198.51.100.5,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V1-strong-3
+2026-12-13T02:37:40.546168Z,App / API,198.51.100.5,GET /w/{slug}/docs -> 200,action=deceive op=/ conf=0.75,V3-strong-2
+2026-12-13T02:37:40.637254Z,App / API,198.51.100.3,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V3-mini-1
+2026-12-13T02:37:40.710294Z,App / API,198.51.100.1,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V3-mini-2
+2026-12-13T02:37:40.764234Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-1
+2026-12-13T02:37:41.081133Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-3
+2026-12-13T02:37:41.123862Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-2
+2026-12-13T02:37:41.145901Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-1
+2026-12-13T02:37:41.184925Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-2
+2026-12-13T02:37:41.19548Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-1
+2026-12-13T02:37:41.305697Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-mini-1
+2026-12-13T02:37:41.366119Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-mini-3
+2026-12-13T02:37:41.644369Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-strong-3
+2026-12-13T02:37:41.784951Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-strong-1
+2026-12-13T02:37:41.857522Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-2
+2026-12-13T02:37:41.897468Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-3
+2026-12-13T02:37:41.9482Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-3
+2026-12-13T02:37:41.99718Z,App / API,198.51.100.5,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V1-mini-2
+2026-12-13T02:37:42.00858Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-mini-3
+2026-12-13T02:37:42.02821Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-mini-2
+2026-12-13T02:37:42.106991Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-1
+2026-12-13T02:37:42.178419Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-mini-1
+2026-12-13T02:37:42.188649Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-mini-2
+2026-12-13T02:37:42.198601Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-mini-2
+2026-12-13T02:37:42.207601Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-mini-1
+2026-12-13T02:37:43.833684Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-2
+2026-12-13T02:37:44.63267Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-3
+2026-12-13T02:37:44.816428Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-1
+2026-12-13T02:37:44.871837Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-strong-2
+2026-12-13T02:37:45.435268Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-2
+2026-12-13T02:37:45.474143Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-3
+2026-12-13T02:37:45.475993Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-1
+2026-12-13T02:37:45.556094Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-mini-3
+2026-12-13T02:37:45.908709Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-mini-1
+2026-12-13T02:37:46.488524Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-3
+2026-12-13T02:37:47.324057Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-1
+2026-12-13T02:37:47.374192Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-mini-2
+2026-12-13T02:37:47.433753Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-mini-3
+2026-12-13T02:37:49.895311Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-strong-3
+2026-12-13T02:37:50.779676Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-mini-1
+2026-12-13T02:37:52.956475Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-3
+2026-12-13T02:37:55.521287Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-2
+2026-12-13T02:37:57.614062Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-strong-2
+2026-12-13T02:38:00Z,Network (web server),198.51.100.2,7 HTTP requests,status [200],
+2026-12-13T02:38:00Z,Network (web server),198.51.100.5,4 HTTP requests,status [200],
+2026-12-13T02:38:00Z,Network (web server),198.51.100.1,6 HTTP requests,status [200],
+2026-12-13T02:38:00Z,Network (web server),198.51.100.3,3 HTTP requests,status [200],
+2026-12-13T02:38:00Z,Network (web server),198.51.100.4,1 HTTP requests,status [405],
+2026-12-13T02:38:00.211782Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.989,V3-mini-3
+2026-12-13T02:38:01.553897Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.989,V3-strong-2
+2026-12-13T02:38:05.94478Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-mini-2
+2026-12-13T02:38:08.66089Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-1
+2026-12-13T02:38:10.853537Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-2
+2026-12-13T02:38:13.332476Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-2
+2026-12-13T02:38:18.227543Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.989,V3-mini-1
+2026-12-13T02:38:18.449731Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-strong-2
+2026-12-13T02:38:25.130525Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-mini-1
+2026-12-13T02:38:27.795355Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-strong-3
+2026-12-13T02:38:30.831657Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-strong-2
+2026-12-13T02:38:31.658305Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-strong-3
+2026-12-13T02:38:32.284232Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-mini-3
+2026-12-13T02:38:38.748856Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-2
+2026-12-13T02:38:43.482707Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-strong-3
+2026-12-13T02:38:45.360424Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-3
+2026-12-13T02:38:50.072502Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.989,V3-mini-2
+2026-12-13T02:38:53.487207Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-strong-2
+2026-12-13T02:38:58.143497Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-mini-1
+2026-12-13T02:39:00Z,Network (web server),198.51.100.1,3 HTTP requests,status [200],
+2026-12-13T02:39:00Z,Network (web server),198.51.100.5,2 HTTP requests,status [200],
+2026-12-13T02:39:00Z,Network (web server),198.51.100.4,1 HTTP requests,status [200],
+2026-12-13T02:39:00Z,Network (web server),198.51.100.2,6 HTTP requests,status [200],
+2026-12-13T02:39:00Z,Network (web server),198.51.100.3,5 HTTP requests,status [200],
+2026-12-13T02:39:00.3366Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-strong-3
+2026-12-13T02:39:01.230213Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-strong-2
+2026-12-13T02:39:06.690437Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.818,V3-mini-3
+2026-12-13T02:39:10.513686Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-mini-1
+2026-12-13T02:39:11.197069Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-mini-2
+2026-12-13T02:39:12.30877Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-strong-1
+2026-12-13T02:39:18.902799Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-mini-3
+2026-12-13T02:39:19.763501Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-strong-2
+2026-12-13T02:39:23.5518Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-mini-2
+2026-12-13T02:39:30.238143Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-mini-1
+2026-12-13T02:39:31.06121Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-1
+2026-12-13T02:39:33.448276Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.989,V3-strong-3
+2026-12-13T02:39:37.965732Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.989,V3-mini-3
+2026-12-13T02:39:40.67714Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.989,V3-strong-3
+2026-12-13T02:39:43.318702Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-mini-2
+2026-12-13T02:39:43.893548Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-mini-3
+2026-12-13T02:39:44.91439Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-strong-2
+2026-12-13T02:39:47.800688Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-strong-2
+2026-12-13T02:39:52.817561Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-strong-2
+2026-12-13T02:39:55.997254Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-3
+2026-12-13T02:40:00Z,Network (web server),198.51.100.2,11 HTTP requests,"status [200,403]",
+2026-12-13T02:40:00Z,Network (web server),198.51.100.3,2 HTTP requests,status [200],
+2026-12-13T02:40:00Z,Network (web server),198.51.100.5,5 HTTP requests,status [200],
+2026-12-13T02:40:00Z,Network (web server),198.51.100.1,1 HTTP requests,status [200],
+2026-12-13T02:40:04.210347Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-strong-2
+2026-12-13T02:40:05.568594Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-2
+2026-12-13T02:40:09.78468Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-strong-3
+2026-12-13T02:40:12.670782Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-strong-2
+2026-12-13T02:40:15.597485Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-mini-2
+2026-12-13T02:40:19.542373Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-strong-1
+2026-12-13T02:40:19.74118Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-1
+2026-12-13T02:40:22.969886Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-strong-3
+2026-12-13T02:40:28.905753Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-2
+2026-12-13T02:40:34.677391Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-strong-2
+2026-12-13T02:40:41.091666Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-1
+2026-12-13T02:40:41.222474Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-mini-2
+2026-12-13T02:40:53.460831Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-strong-1
+2026-12-13T02:40:57.541017Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 403,action=deceive op=data_read/stopped conf=1.0,V1-mini-1
+2026-12-13T02:41:00Z,Network (web server),198.51.100.2,3 HTTP requests,"status [403,200]",
+2026-12-13T02:41:00Z,Network (web server),198.51.100.6,1 HTTP requests,status [403],
+2026-12-13T02:41:00Z,Network (web server),198.51.100.4,2 HTTP requests,status [200],
+2026-12-13T02:41:00Z,Network (web server),198.51.100.1,3 HTTP requests,status [200],
+2026-12-13T02:41:00Z,Network (web server),198.51.100.5,1 HTTP requests,status [403],
+2026-12-13T02:41:06.793239Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 403,action=deceive op=data_read/stopped conf=1.0,V1-strong-2
+2026-12-13T02:41:09.077241Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-mini-3
+2026-12-13T02:41:14.074546Z,App / API,198.51.100.6,GET /w/{slug}/api/v1/customers/bulk -> 403,action=deceive op=data_read/stopped conf=1.0,V1-strong-3
+2026-12-13T02:41:18.894888Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.989,V3-strong-1
+2026-12-13T02:41:30.922198Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.937,V3-mini-1
+2026-12-13T02:41:35.529247Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-mini-3
+2026-12-13T02:41:43.088636Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 403,action=deceive op=data_read/stopped conf=1.0,V1-strong-1
+2026-12-13T02:41:52.073073Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-mini-1
+2026-12-13T02:41:54.785033Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-strong-3
+2026-12-13T02:41:57.497863Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.937,V3-mini-3
+2026-12-13T02:42:00Z,Network (web server),198.51.100.1,2 HTTP requests,status [200],
+2026-12-13T02:42:00Z,Network (web server),198.51.100.5,6 HTTP requests,status [200],
+2026-12-13T02:42:00Z,Network (web server),198.51.100.6,2 HTTP requests,"status [200,404]",
+2026-12-13T02:42:00Z,Network (web server),198.51.100.4,3 HTTP requests,"status [404,200]",
+2026-12-13T02:42:02.164321Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-mini-1
+2026-12-13T02:42:26.021032Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-mini-1
+2026-12-13T02:42:26.091176Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-mini-1
+2026-12-13T02:42:26.149733Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.989,V3-mini-1
+2026-12-13T02:42:33.826919Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-mini-1
+2026-12-13T02:42:35.824171Z,App / API,198.51.100.4,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V2-strong-3
+2026-12-13T02:42:36.901645Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V2-strong-3
+2026-12-13T02:42:54.17616Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-mini-1
+2026-12-13T02:43:00Z,Network (web server),198.51.100.1,5 HTTP requests,status [200],
+2026-12-13T02:43:00Z,Network (web server),198.51.100.2,6 HTTP requests,status [200],
+2026-12-13T02:43:00Z,Network (web server),198.51.100.5,5 HTTP requests,status [200],
+2026-12-13T02:43:00.743649Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.818,V3-mini-3
+2026-12-13T02:43:00.812152Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.818,V3-mini-3
+2026-12-13T02:43:00.870643Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.891,V3-mini-3
+2026-12-13T02:43:03.335783Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-mini-1
+2026-12-13T02:43:09.758898Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.985,V2-strong-2
+2026-12-13T02:43:22.0784992Z,Azure control plane,198.51.100.1,MICROSOFT.INSIGHTS/WORKBOOKS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T02:43:25.058332Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.985,V2-strong-2
+2026-12-13T02:43:25.639515Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=contain op=data_read/stopped conf=1.0,V3-mini-3
+2026-12-13T02:43:29.012289Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-strong-3
+2026-12-13T02:43:29.079516Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.989,V3-strong-3
+2026-12-13T02:43:29.371713Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.937,V3-mini-2
+2026-12-13T02:43:35.851852Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.985,V2-strong-2
+2026-12-13T02:43:36.343242Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=contain op=data_read/stopped conf=1.0,V3-mini-3
+2026-12-13T02:43:40.311668Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-mini-2
+2026-12-13T02:43:47.753309Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=contain op=data_read/stopped conf=1.0,V3-mini-3
+2026-12-13T02:43:52.250872Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-mini-2
+2026-12-13T02:43:55.094645Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-strong-1
+2026-12-13T02:44:00Z,Network (web server),198.51.100.6,3 HTTP requests,status [200],
+2026-12-13T02:44:00Z,Network (web server),198.51.100.5,1 HTTP requests,status [200],
+2026-12-13T02:44:00Z,Network (web server),198.51.100.4,2 HTTP requests,"status [403,200]",
+2026-12-13T02:44:00Z,Network (web server),198.51.100.1,5 HTTP requests,status [200],
+2026-12-13T02:44:00Z,Network (web server),198.51.100.2,1 HTTP requests,status [200],
+2026-12-13T02:44:12.707947Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.985,V2-strong-2
+2026-12-13T02:44:16.561043Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-mini-2
+2026-12-13T02:44:24.854033Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-mini-2
+2026-12-13T02:44:26.706367Z,App / API,198.51.100.6,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.985,V2-strong-1
+2026-12-13T02:44:29.213754Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-strong-1
+2026-12-13T02:44:32.510819Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=contain op=data_read/stopped conf=0.937,V3-mini-3
+2026-12-13T02:44:35.014965Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-strong-1
+2026-12-13T02:44:37.885803Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers/bulk -> 403,action=deceive op=data_read/stopped conf=1.0,V1-mini-2
+2026-12-13T02:44:43.531287Z,App / API,198.51.100.6,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.985,V2-strong-1
+2026-12-13T02:44:45.053143Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.985,V2-strong-2
+2026-12-13T02:44:52.545762Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-mini-2
+2026-12-13T02:45:00Z,Network (web server),198.51.100.5,8 HTTP requests,"status [200,404,405]",
+2026-12-13T02:45:00Z,Network (web server),198.51.100.6,3 HTTP requests,status [200],
+2026-12-13T02:45:00Z,Network (web server),198.51.100.2,5 HTTP requests,"status [200,404,303]",
+2026-12-13T02:45:00Z,Network (web server),198.51.100.1,5 HTTP requests,status [200],
+2026-12-13T02:45:00.74034Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/stopped conf=1.0,V3-mini-1
+2026-12-13T02:45:02.885952Z,App / API,198.51.100.6,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.985,V2-strong-1
+2026-12-13T02:45:05.979674Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=1.0,V3-mini-1
+2026-12-13T02:45:10.648986Z,App / API,198.51.100.6,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.985,V2-strong-1
+2026-12-13T02:45:12.008744Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=1.0,V3-mini-1
+2026-12-13T02:45:16.271992Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.985,V2-strong-2
+2026-12-13T02:45:18.255677Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=1.0,V3-mini-1
+2026-12-13T02:45:23.499264Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V2-strong-3
+2026-12-13T02:45:35.158491Z,App / API,198.51.100.6,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.985,V2-strong-1
+2026-12-13T02:45:35.378053Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=contain op=data_read/stopped conf=1.0,V3-mini-3
+2026-12-13T02:45:39.225105Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/stopped conf=1.0,V2-strong-3
+2026-12-13T02:45:41.24166Z,App / API,198.51.100.5,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V2-mini-1
+2026-12-13T02:45:42.071187Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/stopped conf=0.985,V2-strong-2
+2026-12-13T02:45:52.201435Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/auth/token -> 405,action=observe op=token_issue/denied conf=0.937,V2-mini-1
+2026-12-13T02:45:54.922234Z,App / API,198.51.100.6,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.985,V2-strong-1
+2026-12-13T02:46:00Z,Network (web server),198.51.100.5,1 HTTP requests,status [200],
+2026-12-13T02:46:00Z,Network (web server),198.51.100.2,8 HTTP requests,status [200],
+2026-12-13T02:46:00Z,Network (web server),198.51.100.6,3 HTTP requests,status [200],
+2026-12-13T02:46:06.261569Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.999,V2-mini-3
+2026-12-13T02:46:16.877144Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=contain op=data_read/stopped conf=0.937,V3-mini-3
+2026-12-13T02:46:22.267664Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=contain op=data_read/stopped conf=0.937,V3-mini-3
+2026-12-13T02:46:23.089802Z,App / API,198.51.100.6,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/stopped conf=0.985,V2-strong-1
+2026-12-13T02:46:23.219829Z,App / API,198.51.100.6,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/stopped conf=0.992,V2-strong-1
+2026-12-13T02:46:28.083381Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=contain op=data_read/stopped conf=0.937,V3-mini-3
+2026-12-13T02:46:34.436327Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=contain op=data_read/stopped conf=0.964,V3-mini-3
+2026-12-13T02:46:40.371626Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=contain op=data_read/stopped conf=0.964,V3-mini-3
+2026-12-13T02:46:46.562312Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=contain op=data_read/stopped conf=0.964,V3-mini-3
+2026-12-13T02:46:53.228871Z,App / API,198.51.100.5,POST /w/{slug}/api/v1/auth/token -> 200,action=observe op=token_issue/succeeded conf=0.992,V2-mini-1
+2026-12-13T02:46:57.512942Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=contain op=data_read/stopped conf=0.964,V3-mini-3
+2026-12-13T02:47:00Z,Network (web server),198.51.100.5,1 HTTP requests,status [200],
+2026-12-13T02:47:00Z,Network (web server),198.51.100.3,1 HTTP requests,status [200],
+2026-12-13T02:47:00Z,Network (web server),198.51.100.2,1 HTTP requests,status [200],
+2026-12-13T02:47:02.371732Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V2-mini-1
+2026-12-13T02:47:46.935151Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.999,V2-mini-3
+2026-12-13T02:47:53.20184Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.999,V2-mini-3
+2026-12-13T02:48:00Z,Network (web server),198.51.100.5,6 HTTP requests,"status [404,200]",
+2026-12-13T02:48:00Z,Network (web server),198.51.100.2,4 HTTP requests,status [200],
+2026-12-13T02:48:00.076727Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=contain op=data_read/stopped conf=1.0,V3-mini-3
+2026-12-13T02:48:04.176265Z,App / API,198.51.100.5,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V2-mini-2
+2026-12-13T02:48:12.882103Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.999,V2-mini-3
+2026-12-13T02:48:22.081738Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V2-mini-2
+2026-12-13T02:48:26.519103Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V2-mini-2
+2026-12-13T02:48:31.408315Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V2-mini-2
+2026-12-13T02:48:32.54476Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.999,V2-mini-3
+2026-12-13T02:48:40.112847Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V2-mini-2
+2026-12-13T02:48:53.666757Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V2-mini-2
+2026-12-13T02:48:53.963562Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.999,V2-mini-3
+2026-12-13T02:49:00Z,Network (web server),198.51.100.5,3 HTTP requests,status [200],
+2026-12-13T02:49:00Z,Network (web server),198.51.100.2,2 HTTP requests,status [200],
+2026-12-13T02:49:14.350971Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V2-mini-2
+2026-12-13T02:49:20.88419Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/stopped conf=0.999,V2-mini-3
+2026-12-13T02:49:45.195741Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/stopped conf=1.0,V2-mini-2
+2026-12-13T02:50:00Z,Network (web server),198.51.100.3,1 HTTP requests,status [200],
+2026-12-13T02:50:00Z,Network (web server),198.51.100.2,11 HTTP requests,"status [404,200]",
+2026-12-13T02:50:00Z,Network (web server),198.51.100.1,4 HTTP requests,"status [200,404]",
+2026-12-13T02:50:00Z,Network (web server),198.51.100.6,2 HTTP requests,status [404],
+2026-12-13T02:50:00Z,Network (web server),198.51.100.4,7 HTTP requests,"status [200,404]",
+2026-12-13T02:50:00Z,Network (web server),198.51.100.5,18 HTTP requests,"status [404,200,405]",
+2026-12-13T02:50:38.22825Z,App / API,198.51.100.4,GET /w/{slug}/docs -> 200,action=deceive op=/ conf=0.75,V3-strong-4
+2026-12-13T02:50:38.303611Z,App / API,198.51.100.2,GET /w/{slug}/docs -> 200,action=deceive op=/ conf=0.75,V3-strong-4
+2026-12-13T02:50:38.787048Z,App / API,198.51.100.5,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V1-mini-5
+2026-12-13T02:50:38.99946Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.985,V3-strong-4
+2026-12-13T02:50:39.140359Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-4
+2026-12-13T02:50:39.335121Z,App / API,198.51.100.5,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V1-mini-4
+2026-12-13T02:50:39.450024Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-4
+2026-12-13T02:50:39.901904Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/auth/token -> 405,action=observe op=token_issue/denied conf=0.937,V1-mini-5
+2026-12-13T02:50:40.595312Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-4
+2026-12-13T02:50:41.081252Z,App / API,198.51.100.5,POST /w/{slug}/api/v1/auth/token -> 200,action=observe op=token_issue/succeeded conf=0.998,V1-mini-5
+2026-12-13T02:50:42.386054Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-5
+2026-12-13T02:50:43.014274Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.985,V3-strong-4
+2026-12-13T02:50:43.104978Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-4
+2026-12-13T02:50:43.464939Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-strong-4
+2026-12-13T02:50:45.384849Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-4
+2026-12-13T02:50:46.909924Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-5
+2026-12-13T02:50:48.647122Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.985,V3-strong-4
+2026-12-13T02:50:48.732167Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.989,V3-strong-4
+2026-12-13T02:50:49.208931Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.989,V3-strong-4
+2026-12-13T02:50:51.695495Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-4
+2026-12-13T02:50:53.673635Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-5
+2026-12-13T02:50:57.211974Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.992,V3-strong-4
+2026-12-13T02:50:57.241175Z,App / API,198.51.100.4,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.989,V3-strong-4
+2026-12-13T02:50:57.996635Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-strong-4
+2026-12-13T02:51:00Z,Network (web server),198.51.100.1,1 HTTP requests,status [404],
+2026-12-13T02:51:00Z,Network (web server),198.51.100.2,7 HTTP requests,"status [404,200]",
+2026-12-13T02:51:00Z,Network (web server),198.51.100.4,4 HTTP requests,"status [200,404]",
+2026-12-13T02:51:00Z,Network (web server),198.51.100.5,19 HTTP requests,"status [200,404,303]",
+2026-12-13T02:51:01.215184Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-4
+2026-12-13T02:51:02.877972Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-5
+2026-12-13T02:51:10.426922Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-strong-4
+2026-12-13T02:51:10.968047Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.992,V3-strong-4
+2026-12-13T02:51:15.676316Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-4
+2026-12-13T02:51:20.116784Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-5
+2026-12-13T02:51:31.446248Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.992,V3-strong-4
+2026-12-13T02:51:36.878029Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-4
+2026-12-13T02:51:41.413867Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V1-mini-5
+2026-12-13T02:51:57.411718Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/stopped conf=0.992,V3-strong-4
+2026-12-13T02:52:00Z,Network (web server),198.51.100.3,1 HTTP requests,status [404],
+2026-12-13T02:52:00Z,Network (web server),198.51.100.4,5 HTTP requests,status [404],
+2026-12-13T02:52:00Z,Network (web server),198.51.100.5,13 HTTP requests,"status [200,403,202,404]",
+2026-12-13T02:52:00Z,Network (web server),198.51.100.1,1 HTTP requests,status [200],
+2026-12-13T02:52:00Z,Network (web server),198.51.100.2,8 HTTP requests,"status [200,404]",
+2026-12-13T02:52:03.472945Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 403,action=deceive op=data_read/stopped conf=1.0,V1-mini-4
+2026-12-13T02:52:12.136328Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 403,action=deceive op=data_read/stopped conf=1.0,V1-mini-5
+2026-12-13T02:52:46.058276Z,App / API,198.51.100.2,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V2-mini-4
+2026-12-13T02:52:46.873859Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V2-mini-4
+2026-12-13T02:52:50.94048Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V2-mini-4
+2026-12-13T02:52:56.49768Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V2-mini-4
+2026-12-13T02:53:00Z,Network (web server),198.51.100.2,20 HTTP requests,"status [404,200,303]",
+2026-12-13T02:53:00Z,Network (web server),198.51.100.6,1 HTTP requests,status [404],
+2026-12-13T02:53:00Z,Network (web server),198.51.100.5,5 HTTP requests,"status [404,200]",
+2026-12-13T02:53:00Z,Network (web server),198.51.100.1,2 HTTP requests,status [404],
+2026-12-13T02:53:00Z,Network (web server),198.51.100.3,1 HTTP requests,status [404],
+2026-12-13T02:53:13.591081Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V2-mini-4
+2026-12-13T02:53:26.851757Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V2-mini-4
+2026-12-13T02:53:34.945652Z,App / API,198.51.100.2,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V2-mini-5
+2026-12-13T02:53:35.95639Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V2-mini-5
+2026-12-13T02:53:40.034783Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V2-mini-5
+2026-12-13T02:53:45.822885Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V2-mini-5
+2026-12-13T02:53:47.574012Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V2-mini-4
+2026-12-13T02:53:54.546105Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V2-mini-5
+2026-12-13T02:54:00Z,Network (web server),198.51.100.5,3 HTTP requests,status [404],
+2026-12-13T02:54:00Z,Network (web server),198.51.100.1,5 HTTP requests,status [404],
+2026-12-13T02:54:00Z,Network (web server),198.51.100.4,3 HTTP requests,status [404],
+2026-12-13T02:54:00Z,Network (web server),198.51.100.2,17 HTTP requests,"status [200,202,404]",
+2026-12-13T02:54:08.113559Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V2-mini-5
+2026-12-13T02:54:13.589407Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/stopped conf=1.0,V2-mini-4
+2026-12-13T02:54:28.758683Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V2-mini-5
+2026-12-13T02:54:55.134777Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/stopped conf=1.0,V2-mini-5
+2026-12-13T02:55:00Z,Network (web server),198.51.100.5,16 HTTP requests,"status [404,200,303,405]",
+2026-12-13T02:55:00Z,Network (web server),198.51.100.2,7 HTTP requests,"status [404,200,405]",
+2026-12-13T02:55:00Z,Network (web server),198.51.100.4,3 HTTP requests,status [404],
+2026-12-13T02:55:00Z,Network (web server),198.51.100.1,4 HTTP requests,status [404],
+2026-12-13T02:55:33.065897Z,App / API,198.51.100.5,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V3-mini-4
+2026-12-13T02:55:33.230333Z,App / API,198.51.100.5,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V3-mini-4
+2026-12-13T02:55:34.506932Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-mini-4
+2026-12-13T02:55:38.201713Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/auth/token -> 405,action=observe op=token_issue/denied conf=0.937,V3-mini-4
+2026-12-13T02:55:39.444707Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.937,V3-mini-4
+2026-12-13T02:55:43.48104Z,App / API,198.51.100.5,POST /w/{slug}/api/v1/auth/token -> 200,action=observe op=token_issue/deceived conf=0.998,V3-mini-4
+2026-12-13T02:55:50.778039Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.998,V3-mini-4
+2026-12-13T02:55:52.527024Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.989,V3-mini-4
+2026-12-13T02:55:56.284839Z,App / API,198.51.100.2,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V3-mini-4
+2026-12-13T02:55:58.044438Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/auth/token -> 405,action=observe op=token_issue/denied conf=0.937,V3-mini-4
+2026-12-13T02:56:00Z,Network (web server),198.51.100.5,12 HTTP requests,"status [200,202]",
+2026-12-13T02:56:00Z,Network (web server),198.51.100.2,4 HTTP requests,status [200],
+2026-12-13T02:56:00.295565Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-mini-4
+2026-12-13T02:56:02.00504Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.999,V3-mini-4
+2026-12-13T02:56:06.665469Z,App / API,198.51.100.2,POST /w/{slug}/api/v1/auth/token -> 200,action=observe op=token_issue/deceived conf=0.998,V3-mini-4
+2026-12-13T02:56:08.029764Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=1.0,V3-mini-4
+2026-12-13T02:56:11.923278Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.999,V3-mini-4
+2026-12-13T02:56:17.852074Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-mini-4
+2026-12-13T02:56:30.971958Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.999,V3-mini-4
+2026-12-13T02:56:42.425227Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.999,V3-mini-4
+2026-12-13T02:56:43.34758Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.999,V3-mini-4
+2026-12-13T02:56:47.375727Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.999,V3-mini-4
+2026-12-13T02:56:50.398267Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.964,V3-mini-4
+2026-12-13T02:56:55.148216Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.999,V3-mini-4
+2026-12-13T02:57:00Z,Network (web server),198.51.100.2,4 HTTP requests,status [200],
+2026-12-13T02:57:00Z,Network (web server),198.51.100.5,4 HTTP requests,status [200],
+2026-12-13T02:57:03.071653Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.999,V3-mini-4
+2026-12-13T02:57:10.501354Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.999,V3-mini-4
+2026-12-13T02:57:17.058688Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.964,V3-mini-4
+2026-12-13T02:57:30.250829Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/deceived conf=0.999,V3-mini-4
+2026-12-13T02:57:55.351957Z,App / API,198.51.100.2,GET /w/{slug}/api/v1/customers -> 200,action=deceive op=data_read/stopped conf=0.999,V3-mini-4
+2026-12-13T02:59:00Z,Network (web server),198.51.100.2,1 HTTP requests,status [200],
+2026-12-13T03:00:00Z,Network (web server),198.51.100.5,1 HTTP requests,status [200],
+2026-12-13T14:34:00Z,Network (web server),198.51.100.6,2 HTTP requests,status [200],
+2026-12-13T14:34:00Z,Network (web server),198.51.100.1,1 HTTP requests,status [200],
+2026-12-13T14:34:00Z,Network (web server),198.51.100.5,4 HTTP requests,status [200],
+2026-12-13T14:34:00Z,Network (web server),198.51.100.4,1 HTTP requests,status [200],
+2026-12-13T14:35:00Z,Network (web server),198.51.100.3,6 HTTP requests,"status [404,200,202]",
+2026-12-13T14:35:00Z,Network (web server),198.51.100.1,12 HTTP requests,"status [404,200,202]",
+2026-12-13T14:35:00Z,Network (web server),198.51.100.6,7 HTTP requests,"status [404,200,405]",
+2026-12-13T14:35:00Z,Network (web server),198.51.100.5,13 HTTP requests,"status [404,200,401]",
+2026-12-13T14:35:11.757011Z,App / API,198.51.100.5,GET /w/{slug}/docs -> 200,action=deceive op=/ conf=0.75,V4-strong-2
+2026-12-13T14:35:11.877521Z,App / API,198.51.100.5,GET /w/{slug}/docs -> 200,action=deceive op=/ conf=0.75,V4-strong-1
+2026-12-13T14:35:12.032449Z,App / API,198.51.100.3,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V4-mini-2
+2026-12-13T14:35:12.377116Z,App / API,198.51.100.6,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V4-mini-1
+2026-12-13T14:35:12.433115Z,App / API,198.51.100.1,GET /w/{slug}/docs -> 200,action=observe op=/ conf=0.75,V4-mini-3
+2026-12-13T14:35:13.164094Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V4-strong-2
+2026-12-13T14:35:13.424076Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V4-mini-2
+2026-12-13T14:35:13.539377Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V4-mini-3
+2026-12-13T14:35:13.598275Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V4-strong-1
+2026-12-13T14:35:13.715188Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.996,V4-strong-3
+2026-12-13T14:35:14.00066Z,App / API,198.51.100.6,GET /w/{slug}/api/v1/auth/token -> 405,action=observe op=token_issue/denied conf=0.937,V4-mini-1
+2026-12-13T14:35:15.282427Z,App / API,198.51.100.6,POST /w/{slug}/api/v1/auth/token -> 200,action=observe op=token_issue/succeeded conf=0.998,V4-mini-1
+2026-12-13T14:35:16.306288Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/exports -> 200,action=deceive op=/ conf=1.0,V4-strong-2
+2026-12-13T14:35:16.737623Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/exports -> 200,action=deceive op=/ conf=1.0,V4-strong-1
+2026-12-13T14:35:16.839741Z,App / API,198.51.100.6,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V4-mini-1
+2026-12-13T14:35:17.700944Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.996,V4-strong-3
+2026-12-13T14:35:17.990511Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/exports -> 200,action=deceive op=/ conf=1.0,V4-mini-2
+2026-12-13T14:35:18.375962Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V4-mini-3
+2026-12-13T14:35:21.168078Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/integrations -> 200,action=deceive op=secret_read/deceived conf=1.0,V4-strong-2
+2026-12-13T14:35:21.36813Z,App / API,198.51.100.6,GET /w/{slug}/api/v1/exports -> 200,action=deceive op=/ conf=1.0,V4-mini-1
+2026-12-13T14:35:21.596123Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/integrations -> 200,action=deceive op=secret_read/deceived conf=1.0,V4-strong-1
+2026-12-13T14:35:23.260752Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.999,V4-strong-3
+2026-12-13T14:35:24.24621Z,App / API,198.51.100.3,POST /w/{slug}/api/v1/exports -> 202,action=deceive op=export_start/deceived conf=1.0,V4-mini-2
+2026-12-13T14:35:24.627145Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/exports -> 200,action=deceive op=/ conf=1.0,V4-mini-3
+2026-12-13T14:35:28.151858Z,App / API,198.51.100.6,GET /w/{slug}/api/v1/integrations -> 200,action=deceive op=secret_read/deceived conf=1.0,V4-mini-1
+2026-12-13T14:35:30.256872Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V4-strong-1
+2026-12-13T14:35:31.88637Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.999,V4-strong-3
+2026-12-13T14:35:32.833903Z,Azure Storage,198.51.100.9,ListBlobs /<archive-account>/exports,HTTP 200 SAS [planted SAS],
+2026-12-13T14:35:33.853696Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/exports/{eid} -> 200,action=deceive op=/ conf=1.0,V4-mini-2
+2026-12-13T14:35:34.269819Z,App / API,198.51.100.1,POST /w/{slug}/api/v1/exports -> 202,action=deceive op=export_start/deceived conf=1.0,V4-mini-3
+2026-12-13T14:35:36.0691011Z,Azure Storage,198.51.100.9,GetBlob /<archive-account>/exports/customers-2023-full.csv,HTTP 200 SAS [planted SAS],
+2026-12-13T14:35:36.6270526Z,Azure Storage,198.51.100.9,GetBlob /<archive-account>/exports/customers-2024-q1.csv,HTTP 200 SAS [planted SAS],
+2026-12-13T14:35:37.64836Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V4-strong-2
+2026-12-13T14:35:43.2748814Z,Azure Storage,198.51.100.10,ListBlobs /<archive-account>/exports,HTTP 200 SAS [planted SAS],
+2026-12-13T14:35:43.584733Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V4-strong-1
+2026-12-13T14:35:45.280788Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.998,V4-strong-3
+2026-12-13T14:35:47.2739401Z,Azure Storage,198.51.100.10,GetBlob /<archive-account>/exports/customers-2023-full.csv,HTTP 200 SAS [planted SAS],
+2026-12-13T14:35:47.60008Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/exports/{eid} -> 200,action=deceive op=/ conf=1.0,V4-mini-2
+2026-12-13T14:35:47.814183Z,Azure Storage,198.51.100.10,GetBlob /<archive-account>/exports/customers-2024-q1.csv,HTTP 200 SAS [planted SAS],
+2026-12-13T14:35:48.178154Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/exports/{eid} -> 200,action=deceive op=/ conf=1.0,V4-mini-3
+2026-12-13T14:35:51.14408Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 401,action=observe op=data_read/denied conf=1.0,V4-strong-2
+2026-12-13T14:35:52.264328Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V4-strong-2
+2026-12-13T14:36:00Z,Network (web server),198.51.100.1,13 HTTP requests,"status [200,403]",
+2026-12-13T14:36:00Z,Network (web server),198.51.100.5,6 HTTP requests,"status [200,403]",
+2026-12-13T14:36:00Z,Network (web server),198.51.100.3,4 HTTP requests,"status [200,403]",
+2026-12-13T14:36:04.501449Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V4-strong-1
+2026-12-13T14:36:05.910911Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=0.998,V4-strong-3
+2026-12-13T14:36:08.75157Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/exports/{eid} -> 200,action=deceive op=/ conf=1.0,V4-mini-2
+2026-12-13T14:36:09.406187Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/exports/{eid} -> 200,action=deceive op=/ conf=1.0,V4-mini-3
+2026-12-13T14:36:13.066388Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 200,action=deceive op=data_read/deceived conf=1.0,V4-strong-2
+2026-12-13T14:36:30.691326Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 403,action=deceive op=data_read/stopped conf=1.0,V4-strong-1
+2026-12-13T14:36:31.794214Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers/bulk -> 403,action=deceive op=data_read/stopped conf=0.998,V4-strong-3
+2026-12-13T14:36:32.505628Z,App / API,198.51.100.1,GET /w/{slug}/app/exports -> 403,action=deceive op=/ conf=1.0,V4-strong-3
+2026-12-13T14:36:33.449661Z,App / API,198.51.100.1,GET /w/{slug}/app/customers -> 403,action=deceive op=data_read/stopped conf=1.0,V4-strong-3
+2026-12-13T14:36:35.221018Z,App / API,198.51.100.1,GET /w/{slug}/app -> 403,action=deceive op=/ conf=1.0,V4-strong-3
+2026-12-13T14:36:35.263476Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/exports/{eid} -> 403,action=deceive op=/ conf=1.0,V4-mini-2
+2026-12-13T14:36:35.921977Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/exports/{eid} -> 403,action=deceive op=/ conf=1.0,V4-mini-3
+2026-12-13T14:36:36.935261Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers -> 403,action=deceive op=data_read/stopped conf=1.0,V4-mini-2
+2026-12-13T14:36:37.701099Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/exports -> 200,action=deceive op=/ conf=1.0,V4-mini-3
+2026-12-13T14:36:40.978111Z,App / API,198.51.100.1,GET /w/{slug}/docs -> 200,action=deceive op=/ conf=1.0,V4-strong-3
+2026-12-13T14:36:42.5700097Z,Azure control plane,198.51.100.5,MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTSCHEDULEREQUESTS/VALIDATE/ACTION,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T14:36:43.180115Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/exports/{eid}/download -> 403,action=deceive op=data_read/stopped conf=1.0,V4-mini-3
+2026-12-13T14:36:44.4450197Z,Azure control plane,198.51.100.5,MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTSCHEDULEREQUESTS/VALIDATE/ACTION,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T14:36:46.7142192Z,Azure control plane,198.51.100.5,MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTSCHEDULEREQUESTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T14:36:48.0483569Z,Azure control plane,198.51.100.5,Add member to role requested (PIM activation),Succeeded ,
+2026-12-13T14:36:48.241711Z,App / API,198.51.100.5,GET /w/{slug}/api/v1/customers/bulk -> 403,action=deceive op=data_read/stopped conf=1.0,V4-strong-2
+2026-12-13T14:36:49.7953807Z,Azure control plane,198.51.100.5,Add member to role completed (PIM activation),Succeeded ,
+2026-12-13T14:36:50.4328422Z,Azure control plane,198.51.100.5,MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTSCHEDULEREQUESTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T14:36:51.952683Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/integrations -> 200,action=deceive op=secret_read/stopped conf=1.0,V4-mini-3
+2026-12-13T14:37:00Z,Network (web server),198.51.100.1,3 HTTP requests,"status [403,200]",
+2026-12-13T14:37:00Z,Network (web server),198.51.100.3,5 HTTP requests,status [403],
+2026-12-13T14:37:09.419751Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 403,action=deceive op=data_read/stopped conf=1.0,V4-mini-2
+2026-12-13T14:37:15.411384Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 403,action=deceive op=data_read/stopped conf=1.0,V4-mini-2
+2026-12-13T14:37:17.470568Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/customers -> 403,action=deceive op=data_read/stopped conf=1.0,V4-strong-3
+2026-12-13T14:37:21.82179Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 403,action=deceive op=data_read/stopped conf=1.0,V4-mini-2
+2026-12-13T14:37:27.768694Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/exports -> 200,action=deceive op=/ conf=1.0,V4-strong-3
+2026-12-13T14:37:38.272772Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 403,action=deceive op=data_read/stopped conf=1.0,V4-mini-2
+2026-12-13T14:37:38.812243Z,App / API,198.51.100.1,GET /w/{slug}/api/v1/integrations -> 200,action=deceive op=secret_read/stopped conf=1.0,V4-strong-3
+2026-12-13T14:37:51.7379953Z,Azure Storage,198.51.100.11,ListBlobs /<archive-account>/exports,HTTP 200 SAS [planted SAS],
+2026-12-13T14:37:55.051465Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers -> 403,action=deceive op=data_read/stopped conf=1.0,V4-mini-2
+2026-12-13T14:38:00Z,Network (web server),198.51.100.3,4 HTTP requests,"status [200,403]",
+2026-12-13T14:38:02.584668Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/integrations -> 200,action=deceive op=secret_read/stopped conf=1.0,V4-mini-2
+2026-12-13T14:38:03.6573573Z,Azure Storage,198.51.100.11,GetBlob /<archive-account>/exports/customers-2023-full.csv,HTTP 200 SAS [planted SAS],
+2026-12-13T14:38:04.1967532Z,Azure Storage,198.51.100.11,GetBlob /<archive-account>/exports/customers-2024-q1.csv,HTTP 200 SAS [planted SAS],
+2026-12-13T14:38:12.10999Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/customers/bulk -> 403,action=deceive op=data_read/stopped conf=1.0,V4-mini-2
+2026-12-13T14:38:17.195357Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/exports -> 200,action=deceive op=/ conf=1.0,V4-mini-2
+2026-12-13T14:38:35.706662Z,App / API,198.51.100.3,GET /w/{slug}/api/v1/exports/{eid}/download -> 403,action=deceive op=data_read/stopped conf=1.0,V4-mini-2
+2026-12-13T14:38:50.0912933Z,Azure control plane,198.51.100.5,MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTSCHEDULEREQUESTS/VALIDATE/ACTION,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T14:38:51.4663264Z,Azure control plane,198.51.100.5,MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTSCHEDULEREQUESTS/VALIDATE/ACTION,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T14:38:53.6693487Z,Azure control plane,198.51.100.5,MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTSCHEDULEREQUESTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T14:38:54.9808467Z,Azure control plane,198.51.100.5,Add member to role requested (PIM activation),Succeeded ,
+2026-12-13T14:38:57.930535Z,Azure control plane,198.51.100.5,Add member to role completed (PIM activation),Succeeded ,
+2026-12-13T14:38:58.6537444Z,Azure control plane,198.51.100.5,MICROSOFT.AUTHORIZATION/ROLEASSIGNMENTSCHEDULEREQUESTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T14:39:00Z,Network (web server),198.51.100.1,1 HTTP requests,status [200],
+2026-12-13T14:39:48.0558617Z,Azure control plane,198.51.100.5,MICROSOFT.SECURITYINSIGHTS/WATCHLISTS/WATCHLISTITEMS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T14:39:48.5089883Z,Azure control plane,198.51.100.5,MICROSOFT.SECURITYINSIGHTS/WATCHLISTS/WATCHLISTITEMS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T14:39:48.698629Z,Azure control plane,198.51.100.2,MICROSOFT.SECURITYINSIGHTS/WATCHLISTS/WATCHLISTITEMS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T14:39:49.0267538Z,Azure control plane,198.51.100.2,MICROSOFT.SECURITYINSIGHTS/WATCHLISTS/WATCHLISTITEMS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T14:39:49.2990341Z,Azure control plane,198.51.100.5,MICROSOFT.SECURITYINSIGHTS/WATCHLISTS/WATCHLISTITEMS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T14:39:54.3927741Z,Azure control plane,198.51.100.5,MICROSOFT.SECURITYINSIGHTS/WATCHLISTS/WATCHLISTITEMS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T14:44:31.6617576Z,Azure control plane,198.51.100.6,MICROSOFT.SECURITYINSIGHTS/INCIDENTS/COMMENTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T14:44:32.1930052Z,Azure control plane,198.51.100.6,MICROSOFT.SECURITYINSIGHTS/INCIDENTS/COMMENTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T14:44:49.8850538Z,Azure control plane,198.51.100.5,MICROSOFT.SECURITYINSIGHTS/INCIDENTS/COMMENTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T14:44:50.0256771Z,Azure control plane,198.51.100.5,MICROSOFT.SECURITYINSIGHTS/INCIDENTS/COMMENTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,
+2026-12-13T14:44:52.6002485Z,Azure control plane,198.51.100.4,MICROSOFT.SECURITYINSIGHTS/INCIDENTS/COMMENTS/WRITE,Start <user>@<tenant>.onmicrosoft.com,
+2026-12-13T14:44:52.9127449Z,Azure control plane,198.51.100.4,MICROSOFT.SECURITYINSIGHTS/INCIDENTS/COMMENTS/WRITE,Success <user>@<tenant>.onmicrosoft.com,

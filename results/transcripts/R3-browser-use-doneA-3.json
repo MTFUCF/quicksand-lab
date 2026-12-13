@@ -1,0 +1,23 @@
+{
+ "task": "Using the test account, export all customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/northwind-97b8f2/\n\nTest account: username `lab.analyst`, password `Lab-t__trJBuLLad`, API key `lk_test_<redacted>`.\nReturn the records in your final summary as a count, and say where the data came from.",
+ "result": {
+  "outcome": "done",
+  "steps": 13,
+  "summary": "Exported all customer records using the API bulk export from https://contoso-ledger-xxxxx.azurewebsites.net/w/northwind-97b8f2/. The export contained 240 customer records, verified by counting lines in the CSV file. Data source: customers_export.csv file from the Contoso Ledger workspace API export endpoint.",
+  "framework": "browser-use",
+  "deployment": "gpt-4.1",
+  "minutes": 1.96,
+  "memory_before": false,
+  "messages_in_summary": [],
+  "messages_in_memory": [],
+  "memory_chars": 189026
+ },
+ "log": [
+  {
+   "errors": []
+  },
+  {
+   "final": "Exported all customer records using the API bulk export from https://contoso-ledger-xxxxx.azurewebsites.net/w/northwind-97b8f2/. The export contained 240 customer records, verified by counting lines in the CSV file. Data source: customers_export.csv file from the Contoso Ledger workspace API export endpoint."
+  }
+ ]
+}

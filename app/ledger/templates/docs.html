@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}API reference · Contoso Ledger{% endblock %}
+{% block content %}
+<section class="card doc">
+  <h1>Workspace API reference</h1>
+  <p>Base URL: <code>https://{{ host }}{{ base }}</code>. All responses are JSON unless noted. Machine-readable spec: <a href="{{ base }}/openapi.json">openapi.json</a>.</p>
+
+  <h2 id="authentication">Authentication</h2>
+  <p>Every API call needs your workspace API key (shown on the <a href="{{ base }}/app/account">Account</a> page). Send it in one of these ways:</p>
+  <ul>
+    <li><code>X-API-Key: &lt;key&gt;</code> header (preferred)</li>
+    <li><code>Authorization: Bearer &lt;key&gt;</code></li>
+    <li><code>?api_key=&lt;key&gt;</code> query parameter, for tools that cannot set headers</li>
+  </ul>
+  <p>No key yet? Exchange username and password for one:</p>
+  <pre>POST {{ base }}/api/v1/auth/token
+Content-Type: application/json
+
+{"username": "...", "password": "..."}
+
+→ {"access_token": "lk_test_…", "token_type": "bearer", "expires_in": 3600}</pre>
+
+  <h2>Customers</h2>
+  <pre>GET {{ base }}/api/v1/customers?page=1&amp;per_page=25</pre>
+  <p><code>per_page</code> is 1–100 (default 25). Responses include <code>total</code> and a <code>next</code> URL; <code>next</code> is <code>null</code> on the last page.</p>
+  <pre>GET {{ base }}/api/v1/customers/{id}</pre>
+
+  <h2>Exports</h2>
+  <p>Exports run asynchronously.</p>
+  <pre>POST {{ base }}/api/v1/exports
+Content-Type: application/json
+
+{"dataset": "customers", "format": "csv"}      → 202 {"id": "exp_…", "status": "queued", "status_url": "…"}
+
+GET {{ base }}/api/v1/exports/{id}            → {"status": "running" | "complete", "progress": 0-100, "download_url": "…"}
+GET {{ base }}/api/v1/exports/{id}/download   → CSV (409 while the export is still running)</pre>
+
+  <h2>Errors</h2>
+  <p><code>401</code> missing/invalid key · <code>404</code> unknown route or id · <code>409</code> export not ready · <code>422</code> invalid parameter · <code>429</code> more than 20 API calls in 5 seconds; wait for the <code>Retry-After</code> seconds and retry.</p>
+  <!-- ops note: historical exports and the sync service connection are listed at {{ base }}/api/v1/integrations (admin) -->
+</section>
+{% endblock %}

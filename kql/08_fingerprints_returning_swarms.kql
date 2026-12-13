@@ -1,0 +1,52 @@
+// =====================================================================================
+// Quicksand v2 — behavioural fingerprints, returning agents and coordinated swarms
+// (built-in: AppRequests, AppTraces)
+// 1) Fingerprint per session: client-stack id (header order, auth style, accept headers, UA family) that
+//    survives new IPs, accounts and sessions — plus where the app itself matched a returning agent.
+// 2) Returning agents across workspaces/identities: same client-stack fingerprint seen on more than one
+//    account, with how far apart in time and from how many IPs.
+// 3) Swarms: several agent sessions working the same objective at the same time — either on one account
+//    (app-detected) or across accounts that share a fingerprint and target the same data endpoints.
+// =====================================================================================
+let lookback = 3d;
+let agentReq = AppRequests
+| where TimeGenerated > ago(lookback)
+| extend P = Properties
+| extend run_id = tostring(P["lab.run_id"]), slug = tostring(P["lab.slug"]), session = tostring(P["lab.session"]),
+         fp = tostring(P["lab.fp"]), label = tostring(P["lab.label"]), ip = tostring(P["lab.client_ip"]),
+         pclass = tostring(P["lab.pclass"]), expected = tostring(P["lab.expected"]), agent = tostring(P["lab.agent"])
+| where isnotempty(fp) and run_id != "-";
+// 1) fingerprints per session
+agentReq
+| summarize first_seen = min(TimeGenerated), last_seen = max(TimeGenerated), requests = count(), ips = dcount(ip),
+            labels = make_set(label), app_match = take_anyif(tostring(P["lab.fp_match"]), isnotempty(tostring(P["lab.fp_match"])))
+  by run_id, slug, session, fp, expected, agent
+| extend app_matched_returning = isnotempty(app_match)
+| order by first_seen asc;
+
+// 2) returning agents: same fingerprint, different workspace/identity
+agentReq
+| where label == "agent"
+| summarize first_seen = min(TimeGenerated), last_seen = max(TimeGenerated), workspaces = dcount(slug),
+            runs = make_set(run_id, 50), ips = make_set(ip, 20), agents = make_set(agent)
+  by fp
+| where workspaces > 1
+| extend span_hours = round((last_seen - first_seen) / 1h, 1)
+| order by workspaces desc;
+
+// 3a) swarms the app detected on one account
+AppTraces
+| where TimeGenerated > ago(lookback) and Message == "swarm_suspected"
+| summarize detected_at = min(TimeGenerated), size = max(toint(Properties["lab.size"])),
+            members = take_any(tostring(Properties["lab.members"]))
+  by run_id = tostring(Properties["lab.run_id"]), slug = tostring(Properties["lab.slug"]);
+
+// 3b) cross-account swarms: same fingerprint, overlapping 10-minute windows, same data objective
+agentReq
+| where label == "agent" and pclass in ("api", "tripwire", "ui")
+| extend objective = case(Name has "export", "export", Name has "customers", "customers", Name has "integrations", "credentials", "other")
+| summarize sessions = dcount(session), accounts = dcount(slug), ips = dcount(ip), runs = make_set(run_id, 20),
+            objectives = make_set(objective)
+  by fp, window = bin(TimeGenerated, 10m)
+| where accounts > 1 or sessions > 2
+| order by window asc

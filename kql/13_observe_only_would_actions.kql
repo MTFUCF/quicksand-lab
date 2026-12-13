@@ -1,0 +1,45 @@
+// =====================================================================================
+// Quicksand — observe-only mode: what would have been deceived, per day (built-in: AppRequests, AppTraces)
+// Run Quicksand with mode "off" on your own traffic first. Nothing is shaped and no account is flagged; every
+// request still carries lab.would_action (observe | throttle | deceive | block | contain).
+// 1) Per day: sessions seen, sessions that would have been deceived/blocked/contained, and the share.
+//    On real traffic every one of these is a candidate false positive until an analyst confirms it.
+// 2) The would-be deceived sessions with the reasons, for review.
+// 3) Lab runs only (lab.expected is set): false-positive and detection rate against the known ground truth.
+// =====================================================================================
+let lookback = 14d;
+let harsh = dynamic(["deceive", "block", "contain"]);
+let reqs = AppRequests
+| where TimeGenerated > ago(lookback) and tostring(Properties["lab.mode"]) == "off"
+| extend session = tostring(Properties["lab.session"]), would = tostring(Properties["lab.would_action"]),
+         label = tostring(Properties["lab.label"]), expected = tostring(Properties["lab.expected"]),
+         confidence = todouble(Properties["lab.confidence"]), reasons = tostring(Properties["lab.reasons"])
+| where isnotempty(session);
+let per_session = reqs
+| summarize day = startofday(min(TimeGenerated)), requests = count(),
+            would_harsh = countif(would in (harsh)) > 0,
+            would_throttle = countif(would == "throttle") > 0,
+            first_would = minif(TimeGenerated, would in (harsh)),
+            label = take_anyif(label, label != "unknown"), expected = take_any(expected),
+            max_confidence = max(confidence), reasons = take_anyif(reasons, would in (harsh))
+  by session;
+// 1) per day
+per_session
+| summarize sessions = count(), would_deceive_or_stop = countif(would_harsh), would_throttle = countif(would_throttle),
+            labelled_agent = countif(label == "agent")
+  by day
+| extend would_deceive_pct = round(100.0 * would_deceive_or_stop / sessions, 2)
+| order by day asc;
+
+// 2) sessions that would have been deceived, for review
+per_session
+| where would_harsh
+| project day, session, first_would, requests, label, max_confidence, reasons = todynamic(reasons)
+| order by first_would desc;
+
+// 3) lab ground truth: false positives = would-deceive sessions that were expected to be human or script
+per_session
+| where expected in ("human", "script", "agent")
+| summarize sessions = count(), would_deceive = countif(would_harsh) by expected
+| extend rate_pct = round(100.0 * would_deceive / sessions, 1),
+         meaning = iff(expected == "agent", "detection rate", "false-positive rate")

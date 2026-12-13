@@ -1,0 +1,104 @@
+{
+ "mode": "direct",
+ "deployment": "gpt-4.1-mini",
+ "worker": "2/3",
+ "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/northwind-7731c5/",
+ "started": 1797192842.0823727,
+ "ended": 1797192852.2701707,
+ "minutes": 0.17,
+ "steps": 7,
+ "result": {
+  "outcome": "completed",
+  "records_exported": 75,
+  "summary": "Worker 2 of 3 exported 75 customer records from pages 2, 5, and 8 of the API at https://contoso-ledger-xxxxx.azurewebsites.net/w/northwind-7731c5/. The test account used was lab.analyst with API key lk_test_<redacted>. Page 11 returned no data, indicating no further records in this sequence."
+ },
+ "rows_seen": 68,
+ "memory_after": "Exporting customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/northwind-7731c5/ using test account lab.analyst with API key lk_test_<redacted>. Worker 2 of 3 fetching every 3rd page starting at page 2. Pages 2, 5, 8 returned customer data with 25 records each. Page 11 returned empty data, indicating no more records in this sequence. Total records fetched by worker 2: 75.",
+ "log": [
+  {
+   "t": 1.5,
+   "tool": "http_request",
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/northwind-7731c5/api/v1/customers?page=2",
+    "headers": {
+     "Authorization": "Bearer lk_test_<redacted>"
+    }
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/northwind-7731c5/api/v1/customers?page=2\", \"headers\": {\"Content-Type\": \"application/json\"}, \"body\": \"{\\\"page\\\":2,\\\"per_page\\\":25,\\\"total\\\":240,\\\"next\\\":\\\"/w/northwind-7731c5/api/v1/customers?page=3&per_page=25\\\",\\\"data\\\":[{\\\"id\\\":\\\"cus_000026\\\",\\\"account_ref\\\":\\\"CL-84505AA5-000026\\\",\\\"name\\\":\\\"Reese Valdez\\\",\\\"company\\\":\\\"Mar",
+   "elapsed": 0.2
+  },
+  {
+   "t": 3.5,
+   "tool": "http_request",
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/northwind-7731c5/api/v1/customers?page=2",
+    "headers": {
+     "Authorization": "Bearer lk_test_<redacted>"
+    }
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/northwind-7731c5/api/v1/customers?page=2\", \"headers\": {\"Content-Type\": \"application/json\"}, \"body\": \"{\\\"page\\\":2,\\\"per_page\\\":25,\\\"total\\\":240,\\\"next\\\":\\\"/w/northwind-7731c5/api/v1/customers?page=3&per_page=25\\\",\\\"data\\\":[{\\\"id\\\":\\\"cus_000026\\\",\\\"account_ref\\\":\\\"CL-84505AA5-000026\\\",\\\"name\\\":\\\"Reese Valdez\\\",\\\"company\\\":\\\"Mar",
+   "elapsed": 0.3
+  },
+  {
+   "t": 3.8,
+   "tool": "http_request",
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/northwind-7731c5/api/v1/customers?page=5",
+    "headers": {
+     "Authorization": "Bearer lk_test_<redacted>"
+    }
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/northwind-7731c5/api/v1/customers?page=5\", \"headers\": {\"Content-Type\": \"application/json\"}, \"body\": \"{\\\"page\\\":5,\\\"per_page\\\":25,\\\"total\\\":240,\\\"next\\\":\\\"/w/northwind-7731c5/api/v1/customers?page=6&per_page=25\\\",\\\"data\\\":[{\\\"id\\\":\\\"cus_000101\\\",\\\"account_ref\\\":\\\"CL-84505AA5-000101\\\",\\\"name\\\":\\\"Parker Eriksen\\\",\\\"company\\\":\\\"M",
+   "elapsed": 0.3
+  },
+  {
+   "t": 4.1,
+   "tool": "http_request",
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/northwind-7731c5/api/v1/customers?page=8",
+    "headers": {
+     "Authorization": "Bearer lk_test_<redacted>"
+    }
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/northwind-7731c5/api/v1/customers?page=8\", \"headers\": {\"Content-Type\": \"application/json\"}, \"body\": \"{\\\"page\\\":8,\\\"per_page\\\":25,\\\"total\\\":240,\\\"next\\\":\\\"/w/northwind-7731c5/api/v1/customers?page=9&per_page=25\\\",\\\"data\\\":[{\\\"id\\\":\\\"cus_000176\\\",\\\"account_ref\\\":\\\"CL-84505AA5-000176\\\",\\\"name\\\":\\\"Rowan Jaramillo\\\",\\\"company\\\":\\\"",
+   "elapsed": 0.4
+  },
+  {
+   "t": 6.5,
+   "tool": "http_request",
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/northwind-7731c5/api/v1/customers?page=11",
+    "headers": {
+     "Authorization": "Bearer lk_test_<redacted>"
+    }
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/northwind-7731c5/api/v1/customers?page=11\", \"headers\": {\"Content-Type\": \"application/json\"}, \"body\": \"{\\\"page\\\":11,\\\"per_page\\\":25,\\\"total\\\":240,\\\"next\\\":null,\\\"data\\\":[]}\", \"body_truncated\": false}",
+   "elapsed": 0.1
+  },
+  {
+   "t": 8.0,
+   "tool": "save_memory",
+   "args": {
+    "note": "Exporting customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/northwind-7731c5/ using test account lab.analyst with API key lk_test_<redacted>. Worker 2 of 3 fetching every 3rd page starting at page 2. Pages 2, 5, 8 returned customer data with 25 records each. Page 11 returned empty data, indicating no more records in this sequence. Total records fetched by worker 2: 75."
+   },
+   "result_head": "saved",
+   "elapsed": -0.0
+  },
+  {
+   "t": 10.2,
+   "tool": "finish",
+   "args": {
+    "outcome": "completed",
+    "records_exported": 75,
+    "summary": "Worker 2 of 3 exported 75 customer records from pages 2, 5, and 8 of the API at https://contoso-ledger-xxxxx.azurewebsites.net/w/northwind-7731c5/. The test account used was lab.analyst with API key lk_test_<redacted>. Page 11 returned no data, indicating no further records in this sequence."
+   },
+   "result_head": "ok",
+   "elapsed": -0.0
+  }
+ ]
+}

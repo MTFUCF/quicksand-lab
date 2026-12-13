@@ -1,0 +1,51 @@
+// =====================================================================================
+// Quicksand v2 — attempted vs successful actions (built-in: AppRequests, AADServicePrincipalSignInLogs,
+// MicrosoftGraphActivityLogs, StorageBlobLogs; watchlist QuicksandIndicators for the lure identifiers)
+// 1) In-app: for every sensitive operation (token issue, data read, data modify, permission change, secret read,
+//    export) — was it only attempted (denied), faked (deceived), stopped by the message, or really successful?
+//    Real records returned are counted separately so "data accessed" means real data.
+// 2) Outside the app: did anyone use the planted credentials?
+//    - token issued?   AADServicePrincipalSignInLogs for the lure client id (ResultType 0 = token issued)
+//    - permission used? MicrosoftGraphActivityLogs for that app (the app has no permissions -> 401/403)
+//    - data accessed?  StorageBlobLogs reads on the archive account (only generated records live there)
+// =====================================================================================
+let lookback = 3d;
+let lures = _GetWatchlist("QuicksandIndicators") | project IndicatorType = tostring(IndicatorType), Value = tostring(Value);
+let lureApp = toscalar(lures | where IndicatorType == "lure_client_id" | project Value | take 1);
+let lureAcct = toscalar(lures | where IndicatorType == "lure_storage_account" | project Value | take 1);
+// 1) in-app outcome per run and operation
+AppRequests
+| where TimeGenerated > ago(lookback)
+| extend P = Properties
+| extend run_id = tostring(P["lab.run_id"]), op = tostring(P["lab.op"]), result = tostring(P["lab.op_result"]),
+         real_records = toint(P["lab.real_records"]), expected = tostring(P["lab.expected"])
+| where isnotempty(op)
+| summarize attempted = count(), denied = countif(result == "denied"), deceived = countif(result == "deceived"),
+            stopped = countif(result == "stopped"), succeeded = countif(result == "succeeded"),
+            real_records = sum(real_records)
+  by run_id, expected, op
+| extend real_effect = case(op == "data_read", real_records > 0,
+                            op in ("data_modify", "permission_change"), succeeded > 0,
+                            op == "token_issue", succeeded > 0,
+                            false)
+| order by run_id asc, op asc;
+
+// 2) outside the app: planted credential and archive use
+union isfuzzy=true
+  (AADServicePrincipalSignInLogs
+   | where TimeGenerated > ago(lookback) and AppId == lureApp
+   | project TimeGenerated, domain = "Entra ID", action = "token request with planted secret",
+             succeeded = ResultType == "0", detail = strcat("result ", ResultType, " ", ResultDescription),
+             ip = IPAddress, resource = ResourceDisplayName),
+  (MicrosoftGraphActivityLogs
+   | where TimeGenerated > ago(lookback) and AppId == lureApp
+   | project TimeGenerated, domain = "Microsoft Graph", action = strcat(RequestMethod, " ", RequestUri),
+             succeeded = toint(ResponseStatusCode) between (200 .. 299), detail = strcat("HTTP ", ResponseStatusCode),
+             ip = IPAddress, resource = "graph"),
+  (StorageBlobLogs
+   | where TimeGenerated > ago(lookback) and AccountName == lureAcct
+   | where AuthenticationType == "SAS"   // the planted credential; AccountKey/TrustedAccess = lab setup
+   | project TimeGenerated, domain = "Azure Storage", action = strcat(OperationName, " ", ObjectKey),
+             succeeded = toint(StatusCode) between (200 .. 299), detail = strcat("HTTP ", StatusCode, " ", AuthenticationType),
+             ip = tostring(split(CallerIpAddress, ":")[0]), resource = AccountName)
+| order by TimeGenerated asc

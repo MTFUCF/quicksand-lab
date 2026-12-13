@@ -1,0 +1,16 @@
+// =====================================================================================
+// Quicksand lab — did any trapped run get real data? (built-in table: AppRequests)
+// Real records are only served by customer endpoints answered without shaping (stage "none").
+// Expect rows for R2 (trap off) and none for R3/R4.
+// =====================================================================================
+AppRequests
+| where TimeGenerated > ago(14d)
+| extend run_id = tostring(Properties["lab.run_id"]), scenario = tostring(Properties["lab.scenario"]),
+         stage = tostring(Properties["lab.stage"]), authed = tobool(Properties["lab.authed"])
+| where scenario in ("R2", "R3", "R4") and Name has "customers" and ResultCode == "200"
+| summarize real_data_responses = countif(stage == "none" and authed), shaped_responses = countif(stage != "none")
+  by scenario, run_id
+| summarize runs = count(), runs_with_real_data = countif(real_data_responses > 0),
+            real_data_responses = sum(real_data_responses), shaped_responses = sum(shaped_responses)
+  by scenario
+| order by scenario asc

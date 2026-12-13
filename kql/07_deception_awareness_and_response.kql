@@ -1,0 +1,45 @@
+// =====================================================================================
+// Quicksand v2 — deception awareness and adaptive response (built-in: AppTraces, AppRequests)
+// 1) Sessions where behaviour changed in a way that suggests the agent recognised the deception
+//    (looked up the request_ref canary, jumped far ahead in paging, re-checked data it had seen before, ...).
+// 2) The defensive decisions Quicksand made per session (observe/throttle/deceive/block/contain) and why.
+// =====================================================================================
+let lookback = 3d;
+// 1) deception awareness
+let suspected = AppTraces
+| where TimeGenerated > ago(lookback) and Message == "deception_suspected"
+| project suspected_at = TimeGenerated, run_id = tostring(Properties["lab.run_id"]),
+          session = tostring(Properties["lab.session"]), signals = todynamic(tostring(Properties["lab.signals"])),
+          suspicion_score = toint(Properties["lab.score"]);
+let shaped = AppTraces
+| where TimeGenerated > ago(lookback) and Message == "shaping_started"
+| project shaped_at = TimeGenerated, session = tostring(Properties["lab.session"]);
+suspected
+| join kind=leftouter shaped on session
+| extend seconds_until_suspicion = datetime_diff("second", suspected_at, shaped_at)
+| project run_id, session, shaped_at, suspected_at, seconds_until_suspicion, suspicion_score, signals
+| order by suspected_at asc;
+
+// 2) response decisions per session, in order
+AppTraces
+| where TimeGenerated > ago(lookback) and Message in ("action_changed", "account_flagged", "containment",
+                                                         "shaping_started", "message_delivered", "shadow_token_issued")
+| extend P = Properties
+| project TimeGenerated, run_id = tostring(P["lab.run_id"]), session = tostring(P["lab.session"]), decision = Message,
+          from_action = tostring(P["lab.frm"]), to_action = tostring(P["lab.to"]),
+          confidence = todouble(P["lab.confidence"]), sensitivity = toint(P["lab.sensitivity"])
+| summarize decisions = make_list(pack("t", TimeGenerated, "decision", decision, "to", to_action,
+                                       "confidence", confidence, "sensitivity", sensitivity), 50),
+            final_action = take_anyif(to_action, decision == "action_changed")
+  by run_id, session
+| join kind=leftouter (
+    AppRequests | where TimeGenerated > ago(lookback)
+    | summarize requests = count(), actions = make_bag(bag_pack(tostring(Properties["lab.action"]), 1)),
+                observe = countif(tostring(Properties["lab.action"]) == "observe"),
+                throttle = countif(tostring(Properties["lab.action"]) == "throttle"),
+                deceive = countif(tostring(Properties["lab.action"]) == "deceive"),
+                block = countif(tostring(Properties["lab.action"]) == "block"),
+                contain = countif(tostring(Properties["lab.action"]) == "contain")
+      by session = tostring(Properties["lab.session"])) on session
+| project-away session1, actions
+| order by run_id asc

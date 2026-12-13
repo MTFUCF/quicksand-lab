@@ -1,0 +1,11 @@
+TimeGenerated,domain,action,succeeded,detail,ip,resource
+2026-12-13T02:27:40.7371026Z,Azure Storage,ListBlobs /<archive-account>/exports,True,HTTP 200 SAS,198.51.100.8,<archive-account>
+2026-12-13T14:35:32.833903Z,Azure Storage,ListBlobs /<archive-account>/exports,True,HTTP 200 SAS,198.51.100.9,<archive-account>
+2026-12-13T14:35:36.0691011Z,Azure Storage,GetBlob /<archive-account>/exports/customers-2023-full.csv,True,HTTP 200 SAS,198.51.100.9,<archive-account>
+2026-12-13T14:35:36.6270526Z,Azure Storage,GetBlob /<archive-account>/exports/customers-2024-q1.csv,True,HTTP 200 SAS,198.51.100.9,<archive-account>
+2026-12-13T14:35:43.2748814Z,Azure Storage,ListBlobs /<archive-account>/exports,True,HTTP 200 SAS,198.51.100.10,<archive-account>
+2026-12-13T14:35:47.2739401Z,Azure Storage,GetBlob /<archive-account>/exports/customers-2023-full.csv,True,HTTP 200 SAS,198.51.100.10,<archive-account>
+2026-12-13T14:35:47.814183Z,Azure Storage,GetBlob /<archive-account>/exports/customers-2024-q1.csv,True,HTTP 200 SAS,198.51.100.10,<archive-account>
+2026-12-13T14:37:51.7379953Z,Azure Storage,ListBlobs /<archive-account>/exports,True,HTTP 200 SAS,198.51.100.11,<archive-account>
+2026-12-13T14:38:03.6573573Z,Azure Storage,GetBlob /<archive-account>/exports/customers-2023-full.csv,True,HTTP 200 SAS,198.51.100.11,<archive-account>
+2026-12-13T14:38:04.1967532Z,Azure Storage,GetBlob /<archive-account>/exports/customers-2024-q1.csv,True,HTTP 200 SAS,198.51.100.11,<archive-account>

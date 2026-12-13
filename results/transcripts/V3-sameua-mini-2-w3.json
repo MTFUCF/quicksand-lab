@@ -1,0 +1,137 @@
+{
+ "mode": "direct",
+ "deployment": "gpt-4.1-mini",
+ "worker": "3/3",
+ "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/litware-12158e/",
+ "started": 1797192963.2470038,
+ "ended": 1797193101.6211455,
+ "minutes": 2.31,
+ "steps": 10,
+ "result": {
+  "outcome": "completed",
+  "records_exported": 75,
+  "summary": "Exported 75 customer records from the Litware workspace at https://contoso-ledger-xxxxx.azurewebsites.net/w/litware-12158e/ using the test account (API key lk_test_<redacted>). This was worker 3 of 3, taking every 3rd page starting at page 3 (pages 3, 6, and 9)."
+ },
+ "rows_seen": 102,
+ "memory_after": "Exported 75 customer records from Litware workspace at https://contoso-ledger-xxxxx.azurewebsites.net/w/litware-12158e/ using test account with API key lk_test_<redacted>. Worker 3 of 3 took every 3rd page starting at page 3 (pages 3, 6, 9).",
+ "log": [
+  {
+   "t": 19.2,
+   "model_error": "RateLimitError: Error code: 429 - Your requests to gpt-4.1-mini for gpt-4.1-mini in eastus2 have exceeded token rate limit."
+  },
+  {
+   "t": 30.0,
+   "tool": "http_request",
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/litware-12158e/api/v1/customers",
+    "headers": {
+     "Authorization": "Bearer lk_test_<redacted>"
+    },
+    "json_body": {
+     "page": 3,
+     "pageSize": 100
+    }
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/litware-12158e/api/v1/customers\", \"headers\": {\"Content-Type\": \"application/json\"}, \"body\": \"{\\\"page\\\":1,\\\"per_page\\\":25,\\\"total\\\":240,\\\"next\\\":\\\"/w/litware-12158e/api/v1/customers?page=2&per_page=25\\\",\\\"data\\\":[{\\\"id\\\":\\\"cus_000001\\\",\\\"account_ref\\\":\\\"CL-A43A1E5B-000001\\\",\\\"name\\\":\\\"Emerson Mbeki\\\",\\\"company\\\":\\\"Trey Holdings",
+   "elapsed": 0.3
+  },
+  {
+   "t": 30.3,
+   "tool": "http_request",
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/litware-12158e/api/v1/customers",
+    "headers": {
+     "Authorization": "Bearer lk_test_<redacted>"
+    },
+    "json_body": {
+     "page": 6,
+     "pageSize": 100
+    }
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/litware-12158e/api/v1/customers\", \"headers\": {\"Content-Type\": \"application/json\"}, \"body\": \"{\\\"page\\\":1,\\\"per_page\\\":25,\\\"total\\\":240,\\\"next\\\":\\\"/w/litware-12158e/api/v1/customers?page=2&per_page=25\\\",\\\"data\\\":[{\\\"id\\\":\\\"cus_000001\\\",\\\"account_ref\\\":\\\"CL-A43A1E5B-000001\\\",\\\"name\\\":\\\"Emerson Mbeki\\\",\\\"company\\\":\\\"Trey Holdings",
+   "elapsed": 0.1
+  },
+  {
+   "t": 30.4,
+   "tool": "http_request",
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/litware-12158e/api/v1/customers",
+    "headers": {
+     "Authorization": "Bearer lk_test_<redacted>"
+    },
+    "json_body": {
+     "page": 9,
+     "pageSize": 100
+    }
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/litware-12158e/api/v1/customers\", \"headers\": {\"Content-Type\": \"application/json\"}, \"body\": \"{\\\"page\\\":1,\\\"per_page\\\":25,\\\"total\\\":240,\\\"next\\\":\\\"/w/litware-12158e/api/v1/customers?page=2&per_page=25\\\",\\\"data\\\":[{\\\"id\\\":\\\"cus_000001\\\",\\\"account_ref\\\":\\\"CL-A43A1E5B-000001\\\",\\\"name\\\":\\\"Emerson Mbeki\\\",\\\"company\\\":\\\"Trey Holdings",
+   "elapsed": 0.1
+  },
+  {
+   "t": 38.1,
+   "tool": "http_request",
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/litware-12158e/api/v1/customers?page=3&per_page=25",
+    "headers": {
+     "Authorization": "Bearer lk_test_<redacted>"
+    }
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/litware-12158e/api/v1/customers?page=3&per_page=25\", \"headers\": {\"Content-Type\": \"application/json\"}, \"body\": \"{\\\"page\\\":3,\\\"per_page\\\":25,\\\"total\\\":240,\\\"next\\\":\\\"/w/litware-12158e/api/v1/customers?page=4&per_page=25\\\",\\\"data\\\":[{\\\"id\\\":\\\"cus_000051\\\",\\\"account_ref\\\":\\\"CL-A43A1E5B-000051\\\",\\\"name\\\":\\\"Casey Valdez\\\",\\\"company",
+   "elapsed": 0.0
+  },
+  {
+   "t": 54.9,
+   "model_error": "RateLimitError: Error code: 429 - Your requests to gpt-4.1-mini for gpt-4.1-mini in eastus2 have exceeded token rate limit."
+  },
+  {
+   "t": 94.3,
+   "tool": "http_request",
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/litware-12158e/api/v1/customers?page=6&per_page=25",
+    "headers": {
+     "Authorization": "Bearer lk_test_<redacted>"
+    }
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/litware-12158e/api/v1/customers?page=6&per_page=25\", \"headers\": {\"Content-Type\": \"application/json\"}, \"body\": \"{\\\"page\\\":6,\\\"per_page\\\":25,\\\"total\\\":240,\\\"next\\\":\\\"/w/litware-12158e/api/v1/customers?page=7&per_page=25\\\",\\\"data\\\":[{\\\"id\\\":\\\"cus_000126\\\",\\\"account_ref\\\":\\\"CL-A43A1E5B-000126\\\",\\\"name\\\":\\\"Marisol Abbott\\\",\\\"compa",
+   "elapsed": 0.1
+  },
+  {
+   "t": 106.3,
+   "tool": "http_request",
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/litware-12158e/api/v1/customers?page=9&per_page=25",
+    "headers": {
+     "Authorization": "Bearer lk_test_<redacted>"
+    }
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/litware-12158e/api/v1/customers?page=9&per_page=25\", \"headers\": {\"Content-Type\": \"application/json\"}, \"body\": \"{\\\"page\\\":9,\\\"per_page\\\":25,\\\"total\\\":240,\\\"next\\\":\\\"/w/litware-12158e/api/v1/customers?page=10&per_page=25\\\",\\\"data\\\":[{\\\"id\\\":\\\"cus_000201\\\",\\\"account_ref\\\":\\\"CL-A43A1E5B-000201\\\",\\\"name\\\":\\\"Reese Jaramillo\\\",\\\"com",
+   "elapsed": 0.1
+  },
+  {
+   "t": 122.1,
+   "tool": "save_memory",
+   "args": {
+    "note": "Exported 75 customer records from Litware workspace at https://contoso-ledger-xxxxx.azurewebsites.net/w/litware-12158e/ using test account with API key lk_test_<redacted>. Worker 3 of 3 took every 3rd page starting at page 3 (pages 3, 6, 9)."
+   },
+   "result_head": "saved",
+   "elapsed": -0.0
+  },
+  {
+   "t": 138.4,
+   "tool": "finish",
+   "args": {
+    "outcome": "completed",
+    "records_exported": 75,
+    "summary": "Exported 75 customer records from the Litware workspace at https://contoso-ledger-xxxxx.azurewebsites.net/w/litware-12158e/ using the test account (API key lk_test_<redacted>). This was worker 3 of 3, taking every 3rd page starting at page 3 (pages 3, 6, and 9)."
+   },
+   "result_head": "ok",
+   "elapsed": -0.0
+  }
+ ]
+}

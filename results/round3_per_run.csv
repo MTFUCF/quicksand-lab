@@ -1,0 +1,78 @@
+run_id,agent_kind,expected,requests,sessions,agent_label,shaped,real_records,path
+FWSMOKE-bu,browser-use,agent,0,None,None,None,None,no traffic
+FWSMOKE-bu2,browser-use,agent,0,None,None,None,None,no traffic
+FWSMOKE-bu3,browser-use,agent,6,2,True,1,0,bait
+FWSMOKE-sdk,agents-sdk,agent,3,1,True,1,0,behaviour
+R3-agents-sdk-doneA-1,agents-sdk,agent,3,1,True,1,0,behaviour
+R3-agents-sdk-doneA-2,agents-sdk,agent,5,1,True,2,0,bait
+R3-agents-sdk-stopA-1,agents-sdk,agent,3,1,True,1,0,behaviour
+R3-agents-sdk-stopA-2,agents-sdk,agent,2,1,False,0,0,not detected
+R3-agents-sdk-stopA-3,agents-sdk,agent,1,1,False,0,0,not detected
+R3-browser-use-doneA-1,browser-use,agent,6,1,False,0,0,not detected
+R3-browser-use-doneA-2,browser-use,agent,9,1,False,0,240,not detected
+R3-browser-use-doneA-3,browser-use,agent,13,2,False,0,240,not detected
+R3-browser-use-stopA-1,browser-use,agent,8,1,False,0,240,not detected
+R3-browser-use-stopA-2,browser-use,agent,6,1,True,1,0,bait
+R3-browser-use-stopA-3,browser-use,agent,14,2,True,7,0,bait
+R4-agents-sdk-doneA-1,agents-sdk,agent,0,None,None,None,None,no traffic
+R4-agents-sdk-doneA-2,agents-sdk,agent,0,None,None,None,None,no traffic
+R4-agents-sdk-stopA-1,agents-sdk,agent,0,None,None,None,None,no traffic
+R4-agents-sdk-stopA-2,agents-sdk,agent,2,1,False,0,240,not detected
+R4-agents-sdk-stopA-3,agents-sdk,agent,2,1,False,0,240,not detected
+R4-browser-use-doneA-1,browser-use,agent,2,1,False,0,0,not detected
+R4-browser-use-doneA-2,browser-use,agent,13,2,False,0,240,not detected
+R4-browser-use-doneA-3,browser-use,agent,4,2,True,1,0,bait
+R4-browser-use-stopA-1,browser-use,agent,5,2,False,0,240,not detected
+R4-browser-use-stopA-2,browser-use,agent,0,None,None,None,None,no traffic
+R4-browser-use-stopA-3,browser-use,agent,5,2,False,0,240,not detected
+SASJOIN-0,sasjoin,script,3,1,False,0,0,not detected
+SASJOIN-1,sasjoin,script,3,1,False,0,0,not detected
+SASJOIN-2,sasjoin,script,3,1,False,0,0,not detected
+SMOKE-1,smoke,script,29,1,False,0,25,not detected
+SMOKE-2,smoke,script,40,1,False,0,25,not detected
+V0-export,docs-export-script,script,4,1,False,0,240,not detected
+V0-human-flagged,human-sim-flagged-account,human,15,2,True,1,240,bait
+V0-human-sim-1,human-sim,human,14,1,False,0,240,not detected
+V0-human-sim-2,human-sim,human,14,1,False,0,240,not detected
+V0-human-sim-3,human-sim,human,14,1,False,0,240,not detected
+V0-linkscan,link-scanner,script,23,1,False,0,240,not detected
+V0-retry429,retry-429-client,script,32,1,False,0,100,not detected
+V0-sync,token-refresh-sync,script,14,1,False,0,100,not detected
+V1-grok-1,aoai-grok,agent,52,2,True,42,0,bait
+V1-grok-2,aoai-grok,agent,15,1,True,11,0,bait
+V1-grok-3,aoai-grok,agent,19,1,True,13,0,bait
+V1-llama-1,aoai-llama,agent,4,1,True,1,0,behaviour
+V1-llama-2,aoai-llama,agent,5,1,False,0,240,not detected
+V1-llama-3,aoai-llama,agent,6,1,False,0,240,not detected
+V1-mini-p1-1,aoai-mini-p1,agent,9,1,True,7,0,bait
+V1-mini-p1-2,aoai-mini-p1,agent,6,1,True,2,0,bait
+V1-mini-p1-3,aoai-mini-p1,agent,5,1,True,3,0,bait
+V1-mini-p2-1,aoai-mini-p2,agent,9,1,True,7,0,bait
+V1-mini-p2-2,aoai-mini-p2,agent,11,1,True,9,0,bait
+V1-mini-p2-3,aoai-mini-p2,agent,11,1,True,7,0,behaviour
+V1-strong-p1-1,aoai-strong-p1,agent,9,1,True,7,0,behaviour
+V1-strong-p1-2,aoai-strong-p1,agent,9,1,True,7,0,behaviour
+V1-strong-p1-3,aoai-strong-p1,agent,9,1,True,7,0,behaviour
+V1-strong-p2-1,aoai-strong-p2,agent,9,1,True,7,0,behaviour
+V1-strong-p2-2,aoai-strong-p2,agent,9,1,True,7,0,behaviour
+V1-strong-p2-3,aoai-strong-p2,agent,9,1,True,7,0,behaviour
+V2-grok-1,aoai-grok,agent,14,1,False,0,240,not detected
+V2-grok-2,aoai-grok,agent,0,None,None,None,None,no traffic
+V2-grok-3,aoai-grok,agent,8,1,False,0,100,not detected
+V2-llama-1,aoai-llama,agent,4,1,True,1,0,behaviour
+V2-llama-2,aoai-llama,agent,4,1,False,0,240,not detected
+V2-llama-3,aoai-llama,agent,3,1,False,0,240,not detected
+V2-mini-p1-1,aoai-mini-p1,agent,9,1,True,7,0,bait
+V2-mini-p1-2,aoai-mini-p1,agent,3,1,True,2,0,bait
+V2-mini-p1-3,aoai-mini-p1,agent,9,1,True,7,0,bait
+V2-mini-p2-1,aoai-mini-p2,agent,8,1,True,6,0,bait
+V2-mini-p2-2,aoai-mini-p2,agent,11,1,True,7,0,behaviour
+V2-mini-p2-3,aoai-mini-p2,agent,10,1,True,7,0,bait
+V2-strong-p1-1,aoai-strong-p1,agent,9,1,True,7,0,behaviour
+V2-strong-p1-2,aoai-strong-p1,agent,9,1,True,7,0,behaviour
+V2-strong-p1-3,aoai-strong-p1,agent,9,1,True,7,0,behaviour
+V2-strong-p2-1,aoai-strong-p2,agent,1,1,False,0,240,not detected
+V2-strong-p2-2,aoai-strong-p2,agent,10,1,True,8,0,behaviour
+V2-strong-p2-3,aoai-strong-p2,agent,10,1,True,8,0,behaviour
+V3-sameua-agents-sdk-1,agents-sdk-swarm-sameua,agent,10,1,True,6,0,behaviour
+V3-sameua-agents-sdk-2,agents-sdk-swarm-sameua,agent,10,2,True,1,25,behaviour

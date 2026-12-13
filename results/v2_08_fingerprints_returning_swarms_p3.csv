@@ -1,0 +1,9 @@
+run_id,slug,detected_at,size,members
+V3-strong-3,lamna-223154,2026-12-13T02:37:40.082743Z,3,"[""lamna-223154|V3-strong-3|python-requests/2.34.2 worker/1"", ""lamna-223154|V3-strong-3|python-requests/2.34.2 worker/2""]"
+V3-strong-2,lamna-7b6dbe,2026-12-13T02:37:40.253578Z,3,"[""lamna-7b6dbe|V3-strong-2|python-requests/2.34.2 worker/1"", ""lamna-7b6dbe|V3-strong-2|python-requests/2.34.2 worker/3""]"
+V3-mini-1,adatum-563d7b,2026-12-13T02:37:40.261895Z,3,"[""adatum-563d7b|V3-mini-1|python-requests/2.34.2 worker/1"", ""adatum-563d7b|V3-mini-1|python-requests/2.34.2 worker/2""]"
+V3-strong-1,tailspin-e9956b,2026-12-13T02:37:40.262959Z,3,"[""tailspin-e9956b|V3-strong-1|python-requests/2.34.2 worker/2"", ""tailspin-e9956b|V3-strong-1|python-requests/2.34.2 worker/3""]"
+V3-mini-3,coho-453664,2026-12-13T02:37:40.274167Z,3,"[""coho-453664|V3-mini-3|python-requests/2.34.2 worker/1"", ""coho-453664|V3-mini-3|python-requests/2.34.2 worker/2""]"
+V3-mini-2,lamna-0bfaed,2026-12-13T02:37:40.373795Z,3,"[""lamna-0bfaed|V3-mini-2|python-requests/2.34.2 worker/1"", ""lamna-0bfaed|V3-mini-2|python-requests/2.34.2 worker/3""]"
+V3-strong-4,lamna-948a57,2026-12-13T02:50:38.309919Z,3,"[""lamna-948a57|V3-strong-4|python-requests/2.34.2 worker/1"", ""lamna-948a57|V3-strong-4|python-requests/2.34.2 worker/3""]"
+V3-mini-4,northwind-4d8820,2026-12-13T02:55:33.23117Z,3,"[""northwind-4d8820|V3-mini-4|python-requests/2.34.2 worker/1"", ""northwind-4d8820|V3-mini-4|python-requests/2.34.2 worker/2""]"

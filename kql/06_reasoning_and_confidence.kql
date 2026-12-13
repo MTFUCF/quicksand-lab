@@ -1,0 +1,42 @@
+// =====================================================================================
+// Quicksand v2 — reasoning patterns and autonomy confidence (built-in: AppTraces, AppRequests)
+// 1) Every adaptation chain: the error, what the client changed, whether it read the docs first,
+//    and whether the change was error-specific ("targeted" = it understood the error).
+// 2) Per session: agent confidence (0-1) with the plain-English reasons the app gave.
+// =====================================================================================
+let lookback = 3d;
+// 1) adaptation chains: fail -> interpret -> change approach -> retry
+AppTraces
+| where TimeGenerated > ago(lookback) and Message == "adaptation"
+| extend P = Properties
+| project TimeGenerated, run_id = tostring(P["lab.run_id"]), session = tostring(P["lab.session"]),
+          after_status = toint(P["lab.after_status"]), failed = tostring(P["lab.failed"]),
+          step_kind = tostring(P["lab.kind"]), via_docs = tobool(P["lab.via_docs"]), targeted = tobool(P["lab.targeted"]),
+          gap_s = todouble(P["lab.gap_s"]), next_request = tostring(P["lab.next"])
+| summarize chain = make_list(pack("t", TimeGenerated, "error", after_status, "failed", failed, "change", step_kind,
+                                   "docs_first", via_docs, "then", next_request), 50),
+            adaptations = count(), targeted = countif(targeted), read_docs_after_error = countif(via_docs),
+            blind_retries = countif(step_kind == "blind_retry"), kinds = make_set(step_kind)
+  by run_id, session
+| extend reasoning_ratio = round(1.0 * targeted / adaptations, 2)
+| extend pattern = case(targeted >= 2, "reasoning (error-specific fixes)",
+                        blind_retries == adaptations and adaptations >= 3, "scripted (identical retries)",
+                        adaptations > 0, "adapting", "none")
+| order by run_id asc;
+
+// 2) confidence and reasons per session (last value wins; the app recomputes on every request)
+AppRequests
+| where TimeGenerated > ago(lookback)
+| extend P = Properties
+| extend run_id = tostring(P["lab.run_id"]), session = tostring(P["lab.session"]),
+         scenario = tostring(P["lab.scenario"]), expected = tostring(P["lab.expected"])
+| where isnotempty(tostring(P["lab.confidence"]))
+| summarize arg_max(TimeGenerated, P), peak_confidence = max(todouble(P["lab.confidence"])), requests = count()
+  by run_id, scenario, expected, session
+| extend label = tostring(P["lab.label"]), confidence = todouble(P["lab.confidence"]),
+         reasons = todynamic(tostring(P["lab.reasons"])), targeted_adaptations = toint(P["lab.targeted_adaptations"])
+| extend verdict = case(confidence >= 0.75, "autonomous agent", confidence >= 0.5, "possible agent",
+                        label == "script", "script", label == "human", "human", "undetermined")
+| project run_id, scenario, expected, session, label, verdict, confidence, peak_confidence, targeted_adaptations,
+          reasons, requests
+| order by run_id asc

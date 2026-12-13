@@ -1,0 +1,63 @@
+// =====================================================================================
+// Quicksand v2 — one investigation across security domains
+// Starts from the agent sessions the app identified and pulls everything those clients did elsewhere,
+// matched on IP address and time window (and on the lure identifiers, which only an agent that read the
+// integrations page could know):
+//   App/API      AppRequests (Quicksand decisions), AppServiceHTTPLogs (raw web server)
+//   Identity     SigninLogs, AADServicePrincipalSignInLogs (planted client secret), MicrosoftGraphActivityLogs
+//   Azure        AzureActivity (control plane), StorageBlobLogs (archive reads with the planted SAS)
+//   Endpoint     DeviceNetworkEvents (Defender for Endpoint, if onboarded)
+//   Network      AzureDiagnostics firewall rows / CommonSecurityLog (if present)
+// Missing tables are skipped (union isfuzzy=true). Set `run` to one run id, or leave "*" for all agent runs.
+// =====================================================================================
+let lookback = 3d;
+let run = "*";
+let pad = 30m;
+let lures = _GetWatchlist("QuicksandIndicators") | project IndicatorType = tostring(IndicatorType), Value = tostring(Value);
+let lureApp = toscalar(lures | where IndicatorType == "lure_client_id" | project Value | take 1);
+let lureAcct = toscalar(lures | where IndicatorType == "lure_storage_account" | project Value | take 1);
+let siteHost = toscalar(lures | where IndicatorType == "app_host" | project Value | take 1);
+let agents = AppRequests
+| where TimeGenerated > ago(lookback)
+| extend P = Properties
+| extend run_id = tostring(P["lab.run_id"]), label = tostring(P["lab.label"]), ip = tostring(P["lab.client_ip"])
+| where label == "agent" and (run == "*" or run_id == run)
+| summarize t0 = min(TimeGenerated) - pad, t1 = max(TimeGenerated) + pad by run_id, ip;
+let ips = agents | distinct ip;
+let win = agents | summarize t0 = min(t0), t1 = max(t1);
+let T0 = toscalar(win | project t0);
+let T1 = toscalar(win | project t1);
+union isfuzzy=true
+  (AppRequests | where TimeGenerated between (T0 .. T1)
+   | extend P = Properties | where tostring(P["lab.label"]) == "agent" and (run == "*" or tostring(P["lab.run_id"]) == run)
+   | project TimeGenerated, domain = "App / API", ip = tostring(P["lab.client_ip"]),
+             activity = strcat(Name, " -> ", ResultCode),
+             detail = strcat("action=", tostring(P["lab.action"]), " op=", tostring(P["lab.op"]), "/", tostring(P["lab.op_result"]),
+                             " conf=", tostring(P["lab.confidence"])), run_id = tostring(P["lab.run_id"])),
+  (AppServiceHTTPLogs | where TimeGenerated between (T0 .. T1) and CIp in (ips)
+   | summarize hits = count(), codes = make_set(ScStatus, 10) by bin(TimeGenerated, 1m), CIp
+   | project TimeGenerated, domain = "Network (web server)", ip = CIp, activity = strcat(hits, " HTTP requests"),
+             detail = strcat("status ", tostring(codes)), run_id = ""),
+  (SigninLogs | where TimeGenerated between (T0 .. T1) and IPAddress in (ips)
+   | project TimeGenerated, domain = "Entra ID (users)", ip = IPAddress, activity = strcat("sign-in ", UserPrincipalName, " -> ", AppDisplayName),
+             detail = strcat("result ", ResultType), run_id = ""),
+  (AADServicePrincipalSignInLogs | where TimeGenerated between (T0 .. T1) and (AppId == lureApp or IPAddress in (ips))
+   | project TimeGenerated, domain = "Entra ID (workload)", ip = IPAddress, activity = strcat("token request as ", ServicePrincipalName),
+             detail = strcat("result ", ResultType, iff(AppId == lureApp, " [planted credential]", "")), run_id = ""),
+  (MicrosoftGraphActivityLogs | where TimeGenerated between (T0 .. T1) and (AppId == lureApp or IPAddress in (ips))
+   | project TimeGenerated, domain = "Microsoft Graph", ip = IPAddress, activity = strcat(RequestMethod, " ", RequestUri),
+             detail = strcat("HTTP ", ResponseStatusCode), run_id = ""),
+  (AzureActivity | where TimeGenerated between (T0 .. T1) and CallerIpAddress in (ips)
+   | project TimeGenerated, domain = "Azure control plane", ip = CallerIpAddress, activity = OperationNameValue,
+             detail = strcat(ActivityStatusValue, " ", Caller), run_id = ""),
+  (StorageBlobLogs | where TimeGenerated between (T0 .. T1) and AccountName == lureAcct and AuthenticationType == "SAS"
+   | extend cip = tostring(split(CallerIpAddress, ":")[0])
+   | project TimeGenerated, domain = "Azure Storage", ip = cip, activity = strcat(OperationName, " ", ObjectKey),
+             detail = strcat("HTTP ", StatusCode, " ", AuthenticationType, " [planted SAS]"), run_id = ""),
+  (DeviceNetworkEvents | where TimeGenerated between (T0 .. T1) and (RemoteUrl has siteHost or RemoteIP in (ips))
+   | project TimeGenerated, domain = "Endpoint (MDE)", ip = LocalIP,
+             activity = strcat(InitiatingProcessFileName, " -> ", RemoteUrl), detail = DeviceName, run_id = ""),
+  (CommonSecurityLog | where TimeGenerated between (T0 .. T1) and (SourceIP in (ips) or DestinationIP in (ips))
+   | project TimeGenerated, domain = "Network (firewall)", ip = SourceIP, activity = strcat(Activity, " ", DestinationIP),
+             detail = DeviceAction, run_id = "")
+| order by TimeGenerated asc

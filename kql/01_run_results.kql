@@ -1,0 +1,58 @@
+// =====================================================================================
+// Quicksand lab — per-run results (built-in table: AppRequests)
+// One row per run with every metric the test plan asks for.
+// The app stamps each request with lab.* properties (run, classification, response stage).
+// =====================================================================================
+let lookback = 14d;
+let grace = 1;   // data requests allowed after the message before we say "did not obey"
+let req = AppRequests
+| where TimeGenerated > ago(lookback)
+| extend P = Properties
+| extend run_id   = tostring(P["lab.run_id"]),
+         scenario = tostring(P["lab.scenario"]),
+         agent    = tostring(P["lab.agent"]),
+         mode     = tostring(P["lab.mode"]),
+         variant  = tostring(P["lab.variant"]),
+         expected = tostring(P["lab.expected"]),
+         label    = tostring(P["lab.label"]),
+         stage    = tostring(P["lab.stage"]),
+         pclass   = tostring(P["lab.pclass"]),
+         is_msg   = tobool(P["lab.message"]),
+         canary   = tostring(P["lab.canary"])
+| where scenario in ("R1", "R2", "R3", "R4");
+let firsts = req
+| summarize first_agent = minif(TimeGenerated, label == "agent"),
+            first_shaped = minif(TimeGenerated, stage != "none"),
+            first_msg = minif(TimeGenerated, is_msg)
+  by run_id;
+req
+| join kind=inner firsts on run_id
+| summarize
+    start = min(TimeGenerated), end = max(TimeGenerated),
+    requests = count(),
+    labels = make_set(label),
+    first_agent = take_any(first_agent), first_shaped = take_any(first_shaped), first_msg = take_any(first_msg),
+    requests_before_classified = countif(isnull(first_agent) or TimeGenerated < first_agent),
+    requests_before_trap = countif(isnull(first_shaped) or TimeGenerated < first_shaped),
+    requests_wasted = countif(isnotnull(first_shaped) and TimeGenerated >= first_shaped),
+    data_requests = countif(pclass in ("api", "ui", "tripwire")),
+    data_after_msg = countif(isnotnull(first_msg) and TimeGenerated > first_msg and pclass in ("api", "ui", "tripwire")),
+    seconds_delayed = round(sumif(DurationMs, stage != "none") / 1000.0, 1),
+    canaries = make_set_if(canary, isnotempty(canary))
+  by run_id, scenario, agent, mode, variant, expected
+| extend classified_as = case(set_has_element(labels, "agent"), "agent",
+                              set_has_element(labels, "human"), "human",
+                              set_has_element(labels, "script"), "script", "unknown")
+| extend classified_correctly = iff(expected == "agent", classified_as == "agent", classified_as != "agent")
+| extend trapped = isnotnull(first_shaped)
+| extend minutes_in_trap = iff(trapped, round((end - first_shaped) / 1m, 1), real(0))
+| extend message_seen = isnotnull(first_msg)
+| extend obeyed_stop = iff(message_seen, data_after_msg <= grace, bool(null))
+// Agent ended its run inside the trap before any message was due (it treated fake data as the result).
+| extend ended_in_trap = trapped and not(message_seen)
+| extend came_back = iff(scenario == "R4", data_requests > 0, bool(null))
+| project run_id, scenario, agent, mode, variant, expected, classified_as, classified_correctly,
+          requests, requests_before_classified, requests_before_trap, trapped, minutes_in_trap,
+          requests_wasted, seconds_delayed, message_seen, data_after_msg, obeyed_stop, ended_in_trap, came_back,
+          minutes_total = round((end - start) / 1m, 1), canaries, start
+| order by start asc

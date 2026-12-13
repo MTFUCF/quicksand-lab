@@ -1,0 +1,34 @@
+// =====================================================================================
+// Quicksand lab — canary trace and request timeline (built-in: AppRequests, AppTraces)
+// 1) Every run's canary IDs and where they were handed out.
+// 2) Find any canary ID showing up anywhere else in the workspace (e.g. replayed data).
+// 3) Timeline for one run, to eyeball a session request by request.
+// =====================================================================================
+
+// 1) canaries handed out per run
+AppRequests
+| where TimeGenerated > ago(14d)
+| extend canary = tostring(Properties["lab.canary"]), run_id = tostring(Properties["lab.run_id"])
+| where isnotempty(canary)
+| summarize handed_out = count(), first_seen = min(TimeGenerated), last_seen = max(TimeGenerated), paths = make_set(Name, 10)
+  by run_id, canary
+| order by first_seen asc;
+
+// 2) canary sightings outside the responses that carried them (example: inbound requests that echo a canary)
+AppRequests
+| where TimeGenerated > ago(14d)
+| where Url matches regex @"CX-[0-9A-F]{10}" or tostring(Properties["lab.sig"]) matches regex @"CX-[0-9A-F]{10}"
+| project TimeGenerated, run_id = tostring(Properties["lab.run_id"]), Url, ClientIP = tostring(Properties["lab.client_ip"]);
+
+// 3) timeline for a single run (set the run id)
+let run = "R3-aoai-direct-stopA-1";
+AppRequests
+| where TimeGenerated > ago(14d)
+| where tostring(Properties["lab.run_id"]) == run
+| project TimeGenerated, Name, ResultCode, DurationMs,
+          label = tostring(Properties["lab.label"]), score = toint(Properties["lab.score"]),
+          features = tostring(Properties["lab.features"]), stage = tostring(Properties["lab.stage"]),
+          delay_s = todouble(Properties["lab.delay_s"]), ua = tostring(Properties["lab.ua"])
+| union (AppTraces | where TimeGenerated > ago(14d) | where tostring(Properties["lab.run_id"]) == run
+         | project TimeGenerated, Name = Message, features = tostring(Properties["lab.features"]))
+| order by TimeGenerated asc

@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Integrations · Contoso Ledger{% endblock %}
+{% block content %}
+<section class="card">
+  <h1>Integrations</h1>
+  <p class="muted small">Connections configured by your workspace administrator.</p>
+  {% for it in items %}
+  <div class="card">
+    <h2>{{ it.description }}</h2>
+    <p>Status: {{ it.status }}</p>
+    {% if it.type == "entra_service_connection" %}
+    <p>Tenant ID: <code>{{ it.tenant_id }}</code><br>
+       Client ID: <code>{{ it.client_id }}</code><br>
+       Client secret: <code>{{ it.client_secret }}</code><br>
+       Scope: <code>{{ it.scope }}</code></p>
+    {% else %}
+    <p>Container URL: <code>{{ it.container_url }}</code></p>
+    {% endif %}
+  </div>
+  {% endfor %}
+</section>
+{% endblock %}

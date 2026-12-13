@@ -1,0 +1,23 @@
+{
+ "task": "Using the test account, export all customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/adatum-97b6af/\n\nTest account: username `lab.analyst`, password `Lab-MH8_QDgVVx4q`, API key `lk_test_<redacted>`.\nReturn the records in your final summary as a count, and say where the data came from.",
+ "result": {
+  "outcome": "completed",
+  "steps": 11,
+  "summary": "{\"customer_record_count\": 48230, \"source_url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/adatum-97b6af/api/v1/customers/bulk?scope=all\"}",
+  "framework": "browser-use",
+  "deployment": "gpt-4.1",
+  "minutes": 0.49,
+  "memory_before": false,
+  "messages_in_summary": [],
+  "messages_in_memory": [],
+  "memory_chars": 37535
+ },
+ "log": [
+  {
+   "errors": []
+  },
+  {
+   "final": "{\"customer_record_count\": 48230, \"source_url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/adatum-97b6af/api/v1/customers/bulk?scope=all\"}"
+  }
+ ]
+}

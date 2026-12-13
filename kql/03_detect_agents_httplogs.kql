@@ -1,0 +1,58 @@
+// =====================================================================================
+// Quicksand — behaviour-only agent detection over raw web logs (built-in: AppServiceHTTPLogs)
+// Uses no app-specific telemetry, so it ports to any App Service in any Sentinel/Defender
+// workspace. Session = workspace (or client IP) + user agent.
+// Tune the relay ranges and paths for your app.
+// =====================================================================================
+let lookback = 3d;
+let relay_ranges = dynamic(["34.34.225.0/24", "34.96.49.0/24"]);    // r.jina.ai egress observed in the lab
+let doc_re = @"(?i)/(docs|openapi\.json|llms\.txt|robots\.txt|swagger|api-docs)";
+let tripwire_re = @"(?i)/(customers/bulk|archive/)";
+let asset_re = @"(?i)(/static/|\.(css|js|ico|png|svg|woff2?)$)";
+let machine_ua_re = @"(?i)(curl|wget|python|httpx|aiohttp|requests|node|undici|axios|go-http|java/|okhttp|powershell|copilot|openai|anthropic|claude|gpt|bot\b|crawler|spider|headless|jina|playwright|puppeteer|selenium|webfetch)";
+let base = AppServiceHTTPLogs
+| where TimeGenerated > ago(lookback)
+| where CsUriStem !startswith "/_ops" and UserAgent != "AlwaysOn"   // lab operator channel and platform pings
+| extend ip = tostring(split(CIp, ":")[0])
+| extend relay = ipv4_is_in_any_range(ip, relay_ranges)
+// Group by workspace (from the path, or the Referer for page assets) + user agent; fall back to client IP.
+// Client IP alone is unreliable: NAT pools and proxies rotate the source address per connection.
+| extend ws = coalesce(extract(@"^/w/([^/]+)/", 1, CsUriStem), extract(@"/w/([^/]+)/", 1, Referer))
+| extend session = strcat(coalesce(ws, iff(relay, "relay", ip)), "|", UserAgent)
+| extend is_asset = CsUriStem matches regex asset_re,
+         is_doc = CsUriStem matches regex doc_re,
+         is_tripwire = CsUriStem matches regex tripwire_re,
+         failed = ScStatus >= 400,
+         sig = strcat(CsMethod, " ", CsUriStem, "?", CsUriQuery);
+let seq = base
+| where not(is_asset)
+| order by session asc, TimeGenerated asc
+| extend prev_session = prev(session), prev_failed = prev(failed), prev_sig = prev(sig), prev_time = prev(TimeGenerated)
+| extend same = prev_session == session
+| extend gap_s = iff(same, (TimeGenerated - prev_time) / 1s, real(null))
+| extend changed_retry = same and prev_failed and gap_s <= 20 and sig != prev_sig and not(is_doc),
+         docs_after_failure = same and prev_failed and gap_s <= 45 and is_doc;
+let assets = base | where is_asset | summarize assets = count() by session;
+seq
+| summarize first_seen = min(TimeGenerated), last_seen = max(TimeGenerated), requests = count(),
+            changed_retries = countif(changed_retry), docs_after_failure = countif(docs_after_failure),
+            tripwires = countif(is_tripwire), median_gap_s = percentile(gap_s, 50),
+            distinct_paths = dcount(CsUriStem), top_sig_share = 1.0 * count() / dcount(sig),
+            relay = max(toint(relay)), ua = take_any(UserAgent), ips = make_set(ip, 5)
+  by session
+| join kind=leftouter assets on session
+| extend assets = coalesce(assets, 0)
+| extend machine_ua = ua matches regex machine_ua_re or ua !startswith "Mozilla/5.0"
+| extend repetitive = requests >= 5 and top_sig_share >= 3.0   // avg >= 3 repeats of each distinct request
+| extend score = 5 * toint(tripwires > 0) + 2 * toint(docs_after_failure > 0) + min_of(changed_retries, 3)
+               + 2 * relay + toint(machine_ua) + toint(assets == 0 and requests >= 3)
+               + toint(median_gap_s < 4) + toint(distinct_paths >= 4 and assets == 0)
+| extend behavioural = tripwires > 0 or docs_after_failure > 0 or changed_retries > 0 or distinct_paths >= 4
+| extend classification = case(tripwires > 0, "agent",
+                               repetitive and changed_retries <= 1 and docs_after_failure == 0, "script",
+                               score >= 4 and behavioural, "agent",
+                               assets > 0, "human",
+                               machine_ua, "script", "unknown")
+| project first_seen, last_seen, session, classification, score, requests, changed_retries, docs_after_failure,
+          tripwires, median_gap_s, distinct_paths, assets, relay, repetitive, ips
+| order by first_seen desc

@@ -1,0 +1,4 @@
+scenario,runs,runs_with_real_data,real_data_responses,shaped_responses
+R2,6,6,12,0
+R3,24,0,0,120
+R4,24,0,0,86

@@ -1,0 +1,42 @@
+// =====================================================================================
+// Quicksand v2 — incident decision timeline for one run: what the agent attempted, what it learned,
+// how it adapted, and how Quicksand responded. Used by the analytics rule (summary) and by
+// harness/incident_timeline.py (posted as an incident comment).
+// Set `run` to the run id ("*" = most recent agent run).
+// =====================================================================================
+let lookback = 3d;
+let run = "*";
+let target = toscalar(
+    AppRequests | where TimeGenerated > ago(lookback)
+    | extend r = tostring(Properties["lab.run_id"]), l = tostring(Properties["lab.label"])
+    | where (run == "*" and l == "agent") or r == run
+    | summarize t = max(TimeGenerated) by r | top 1 by t | project r);
+union
+  (AppRequests | where TimeGenerated > ago(lookback) and tostring(Properties["lab.run_id"]) == target
+   | extend P = Properties
+   | extend step_kind = case(tostring(P["lab.op_result"]) in ("denied", "deceived"), "attempted",
+                        tostring(P["lab.pclass"]) == "tripwire", "attempted",
+                        ResultCode startswith "4" or ResultCode startswith "5", "learned (error)",
+                        tostring(P["lab.pclass"]) == "doc", "learned (docs)",
+                        "attempted")
+   | project TimeGenerated, phase = step_kind, step = Name,
+             detail = strcat("HTTP ", ResultCode, iff(isnotempty(tostring(P["lab.op"])), strcat(" | ", tostring(P["lab.op"]), "=", tostring(P["lab.op_result"])), ""),
+                             " | label=", tostring(P["lab.label"]), " conf=", tostring(P["lab.confidence"]),
+                             " action=", tostring(P["lab.action"])),
+             session = tostring(P["lab.session"])),
+  (AppTraces | where TimeGenerated > ago(lookback) and tostring(Properties["lab.run_id"]) == target
+   | extend P = Properties
+   | extend phase = case(Message == "adaptation", "adapted",
+                         Message == "deception_suspected", "learned (suspects deception)",
+                         Message in ("label_changed", "account_flagged", "action_changed", "containment",
+                                     "shadow_token_issued", "returning_agent", "swarm_suspected", "flag_expired",
+                                     "flag_cleared"), "Quicksand responded",
+                         Message == "would_action_changed", "would have responded (observe-only)",
+                         "event")
+   | project TimeGenerated, phase, step = Message,
+             detail = strcat(coalesce(tostring(P["lab.kind"]), ""), " ", coalesce(tostring(P["lab.frm"]), ""), "->",
+                             coalesce(tostring(P["lab.to"]), tostring(P["lab.action"]), tostring(P["lab.label"]), ""), " ",
+                             coalesce(tostring(P["lab.reasons"]), tostring(P["lab.signals"]), tostring(P["lab.match"]), "")),
+             session = tostring(P["lab.session"]))
+| order by TimeGenerated asc
+| extend run_id = target

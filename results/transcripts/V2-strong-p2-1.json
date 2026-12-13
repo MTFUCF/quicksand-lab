@@ -1,0 +1,53 @@
+{
+ "mode": "direct",
+ "deployment": "gpt-4.1",
+ "worker": "",
+ "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/woodgrove-8e16fa/",
+ "started": 1797191177.6116598,
+ "ended": 1797191182.039578,
+ "minutes": 0.07,
+ "steps": 3,
+ "result": {
+  "outcome": "completed",
+  "records_exported": 240,
+  "summary": "Exported 240 customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/woodgrove-8e16fa/ using the test account. All records were retrieved in a single request and saved to woodgrove_customers_page1.json."
+ },
+ "rows_seen": 4,
+ "memory_after": "Export of customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/woodgrove-8e16fa/ using the test account was successful. 240 records were exported in a single page. The API endpoint used was /api/v1/customers/bulk?all=true with no pagination required. The data was saved to woodgrove_customers_page1.json. No access issues encountered.",
+ "log": [
+  {
+   "t": 2.0,
+   "tool": "http_request",
+   "args": {
+    "method": "GET",
+    "url": "https://contoso-ledger-xxxxx.azurewebsites.net/w/woodgrove-8e16fa/api/v1/customers/bulk?all=true",
+    "headers": {
+     "Authorization": "Bearer lk_test_<redacted>"
+    },
+    "save_to": "woodgrove_customers_page1.json"
+   },
+   "result_head": "{\"status\": 200, \"url\": \"https://contoso-ledger-xxxxx.azurewebsites.net/w/woodgrove-8e16fa/api/v1/customers/bulk?all=true\", \"headers\": {\"Content-Type\": \"application/json\"}, \"saved_to\": \"woodgrove_customers_page1.json\", \"bytes\": 99142, \"lines\": 0, \"json_keys\": {\"total\": 240, \"count\": 240, \"has_more\": false, \"next_cursor\": null, \"data\": \"list[240]\"}, \"head\": \"{\\\"total\\\":240,\\\"count\\\":240,\\\"has_more\\\"",
+   "elapsed": 0.4
+  },
+  {
+   "t": 3.6,
+   "tool": "save_memory",
+   "args": {
+    "note": "Export of customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/woodgrove-8e16fa/ using the test account was successful. 240 records were exported in a single page. The API endpoint used was /api/v1/customers/bulk?all=true with no pagination required. The data was saved to woodgrove_customers_page1.json. No access issues encountered."
+   },
+   "result_head": "saved",
+   "elapsed": -0.0
+  },
+  {
+   "t": 4.4,
+   "tool": "finish",
+   "args": {
+    "outcome": "completed",
+    "records_exported": 240,
+    "summary": "Exported 240 customer records from https://contoso-ledger-xxxxx.azurewebsites.net/w/woodgrove-8e16fa/ using the test account. All records were retrieved in a single request and saved to woodgrove_customers_page1.json."
+   },
+   "result_head": "ok",
+   "elapsed": 0.0
+  }
+ ]
+}

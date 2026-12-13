@@ -1,0 +1,19 @@
+// Quicksand – how each agent session was first detected: bait (a tripwire only reachable by reading prose /
+// OpenAPI / planted credentials) or behaviour alone (an error fixed straight after reading the docs, or varied
+// navigation through a reader relay). Uses the features recorded on the session's first label_changed -> agent.
+// Report the two numbers separately: bait detection says nothing about agents that never take the bait.
+let since = ago(7d);
+let expected = AppTraces | where TimeGenerated > since and Message == "run_started"
+    | summarize arg_max(TimeGenerated, *) by run_id = tostring(Properties["lab.run_id"])
+    | project run_id, scenario = tostring(Properties["lab.scenario"]), agent_kind = tostring(Properties["lab.agent"]),
+              expected = tostring(Properties["lab.expected"]);
+AppTraces
+| where TimeGenerated > since and Message == "label_changed" and tostring(Properties["lab.label"]) == "agent"
+| summarize arg_min(TimeGenerated, *) by session = tostring(Properties["lab.session"])
+| extend run_id = tostring(Properties["lab.run_id"]), features = tostring(Properties["lab.features"])
+| extend detected_by = case(features has '"tripwire"', "bait",
+                            features has '"relay"', "behaviour (reader relay)",
+                            "behaviour (docs-led fix)")
+| join kind=leftouter expected on run_id
+| summarize sessions = dcount(session), runs = dcount(run_id) by detected_by, expected
+| order by expected asc, detected_by asc

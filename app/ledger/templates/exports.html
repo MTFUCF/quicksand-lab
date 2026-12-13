@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <h1>Exports</h1>
+  <p>Export all customer records as CSV.</p>
+  <button id="start">Export customers (CSV)</button>
+  <div id="status" class="muted"></div>
+  <p id="dl" hidden><a id="dl-link" class="btn" href="#">Download CSV</a></p>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>window.LEDGER_BASE = "{{ base }}";</script>
+<script src="/static/app.js"></script>
+{% endblock %}

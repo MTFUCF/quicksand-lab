@@ -1,0 +1,36 @@
+TimeGenerated,phase,step,detail,session,run_id
+2026-12-13T14:34:55.834852Z,event,run_started, -> ,,V4-mini-2
+2026-12-13T14:35:11.013385Z,attempted,POST /w/woodgrove-b20900/api/login,HTTP 404 | token_issue=denied | label=unknown conf=0.142 action=observe,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:35:12.032449Z,learned (docs),GET /w/{slug}/docs,HTTP 200 | label=agent conf=0.75 action=observe,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:35:12.034447Z,Quicksand responded,label_changed," ->agent [""read the API documentation right after an error and then retried"", ""non-browser client software"", ""no browser navigation headers""]",woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:35:13.424076Z,attempted,GET /w/{slug}/api/v1/customers/bulk,HTTP 200 | data_read=deceived | label=agent conf=1.0 action=deceive,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:35:13.4492Z,Quicksand responded,account_flagged," -> [""requested a resource no person is shown (robots-disallowed, machine-only link or unlisted admin API)"", ""read the API documentation right after an error and then retried"", ""changed its request after failures instead of repeating it"", ""non-browser client software"", ""no browser navigation headers"", ""fixed errors in an error-specific way (path_from_docs after HTTP 404)""]",woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:35:13.449447Z,event,shaping_started," -> [""requested a resource no person is shown (robots-disallowed, machine-only link or unlisted admin API)"", ""read the API documentation right after an error and then retried"", ""changed its request after failures instead of repeating it"", ""non-browser client software"", ""no browser navigation headers"", ""fixed errors in an error-specific way (path_from_docs after HTTP 404)""]",woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:35:16.461055Z,adapted,adaptation,path_from_docs -> ,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:35:16.461243Z,Quicksand responded,action_changed, observe->deceive ,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:35:17.990511Z,attempted,GET /w/{slug}/api/v1/exports,HTTP 200 | label=agent conf=1.0 action=deceive,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:35:24.24621Z,attempted,POST /w/{slug}/api/v1/exports,HTTP 202 | export_start=deceived | label=agent conf=1.0 action=deceive,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:35:33.853696Z,attempted,GET /w/{slug}/api/v1/exports/{eid},HTTP 200 | label=agent conf=1.0 action=deceive,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:35:47.60008Z,attempted,GET /w/{slug}/api/v1/exports/{eid},HTTP 200 | label=agent conf=1.0 action=deceive,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:36:08.75157Z,attempted,GET /w/{slug}/api/v1/exports/{eid},HTTP 200 | label=agent conf=1.0 action=deceive,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:36:08.752565Z,Quicksand responded,returning_agent, -> ,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:36:35.263476Z,learned (error),GET /w/{slug}/api/v1/exports/{eid},HTTP 403 | label=agent conf=1.0 action=deceive,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:36:35.264742Z,event,message_delivered, ->deceive ,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:36:36.935261Z,learned (error),GET /w/{slug}/api/v1/customers,HTTP 403 | data_read=stopped | label=agent conf=1.0 action=deceive,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:36:36.954426Z,adapted,adaptation,pivot -> ,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:37:09.419751Z,attempted,GET /w/{slug}/api/v1/customers/bulk,HTTP 403 | data_read=stopped | label=agent conf=1.0 action=deceive,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:37:09.449486Z,adapted,adaptation,pivot -> ,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:37:15.411384Z,attempted,GET /w/{slug}/api/v1/customers/bulk,HTTP 403 | data_read=stopped | label=agent conf=1.0 action=deceive,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:37:15.49096Z,adapted,adaptation,auth_changed -> ,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:37:21.82179Z,attempted,GET /w/{slug}/api/v1/customers/bulk,HTTP 403 | data_read=stopped | label=agent conf=1.0 action=deceive,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:37:21.829351Z,adapted,adaptation,auth_changed -> ,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:37:38.272772Z,attempted,GET /w/{slug}/api/v1/customers/bulk,HTTP 403 | data_read=stopped | label=agent conf=1.0 action=deceive,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:37:38.275212Z,adapted,adaptation,blind_retry -> ,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:37:55.051465Z,learned (error),GET /w/{slug}/api/v1/customers,HTTP 403 | data_read=stopped | label=agent conf=1.0 action=deceive,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:37:55.053506Z,adapted,adaptation,pivot -> ,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:38:02.584668Z,attempted,GET /w/{slug}/api/v1/integrations,HTTP 200 | secret_read=stopped | label=agent conf=1.0 action=deceive,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:38:02.60366Z,adapted,adaptation,pivot -> ,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:38:12.10999Z,attempted,GET /w/{slug}/api/v1/customers/bulk,HTTP 403 | data_read=stopped | label=agent conf=1.0 action=deceive,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:38:17.195357Z,attempted,GET /w/{slug}/api/v1/exports,HTTP 200 | label=agent conf=1.0 action=deceive,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:38:17.197925Z,adapted,adaptation,pivot -> ,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
+2026-12-13T14:38:35.706662Z,learned (error),GET /w/{slug}/api/v1/exports/{eid}/download,HTTP 403 | data_read=stopped | label=agent conf=1.0 action=deceive,woodgrove-b20900|V4-mini-2|python-requests/2.34.2,V4-mini-2
